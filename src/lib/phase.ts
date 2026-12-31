@@ -54,3 +54,14 @@ export function bestWindows(spans: PhaseSpan[], good: Phase[], rise: number, set
   }
   return W.sort((a, b) => b.rank - a.rank || a.from - b.from)
 }
+/** 기사 글에서 좋은 물때를 뽑는다. "초들물~중들물", "중들물부터 만조"처럼 범위로 적힌 것과 한 물때만 적힌 것을 읽고, 안 된다는 말이 든 조각은 버린다 */
+export function articlePhases(s: string): Phase[] {
+  const W = '초들물|중들물|끝들물|만조|초날물|중날물|끝날물|간조', set = new Set<Phase>()
+  for (const part of s.replace(/썰물/g, '날물').split(/[.,;/]|(?<=[가-힣])\s*(?:그리고|또는)\s/)) {
+    if (/안 |못|없|피하|피해|피함|어렵|어려|불가|잠[기긴겨김길깁]|넘[치칠쳐침친]|위험|철수|금지|약함|나쁨|진입|드러나야|빼고|제외|말고|멈추|끊[기긴김]|뜸/.test(part)) continue
+    const t = part.replace(/\s/g, ''), used: string[] = []
+    for (const m of t.matchAll(new RegExp(`(${W})(?:부터|에서|~|-)(?:이후)?(${W})`, 'g'))) { const a = PHASES.indexOf(m[1] as Phase), b = PHASES.indexOf(m[2] as Phase); for (let i = a; ; i = (i + 1) % 8) { set.add(PHASES[i]); if (i === b) break } used.push(m[0]) }
+    const rest = used.reduce((x, u) => x.replace(u, ''), t); for (const m of rest.matchAll(new RegExp(W, 'g'))) set.add(m[0] as Phase)
+  }
+  return PHASES.filter(p => set.has(p))
+}

@@ -5,7 +5,7 @@ import { at } from './build-static.mjs'
 import { extremes, kstHm, kstMidnight, kstYmd, tideHeight } from '../src/lib/tide.ts'
 import { hourlyAt, hourlyExtremes } from '../src/lib/hourly.ts'
 const J = f => JSON.parse(fs.readFileSync(at(f))), rms = a => Math.sqrt(a.reduce((s, x) => s + x * x, 0) / a.length), H = 36e5
-const tp = J('public/data/daily.json').sources.tidePoint.data, spots = J('public/data/spots.json'), day = kstYmd(Date.now() + 864e5), from = kstMidnight(day)
+const tp = J('public/data/now.json').sources.tidePoint.data, spots = J('public/data/points.json').map(p => ({ ...p, officialId: p.id, displayName: p.name })), day = kstYmd(Date.now() + 864e5), from = kstMidnight(day)
 console.log(`[1] 앱 표시값과 조사원 예측조위 재조회 (${day})`)
 let bad = 0
 for (const r of ['jeju', 'chuja', 'ulleung', 'yeosu', 'namhae', 'geoje']) {

@@ -19,7 +19,7 @@ jobs:
         env: { PLAYWRIGHT_SKIP_BROWSER_DOWNLOAD: '1' }
       - name: 직전 배포본의 자료를 이어받기(이번에 실패한 항목은 이 값과 기준 시각을 유지)
         run: |
-          curl -fsS -m 60 "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/data/daily.json" -o /tmp/d.json || true
+          curl -fsS -m 60 "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/data/now.json" -o /tmp/d.json || true
           node -e "const fs=require('fs');try{const a=JSON.parse(fs.readFileSync('/tmp/d.json')),b=JSON.parse(fs.readFileSync('data/daily/daily.json'));if(a.sources&&a.generatedAt>b.generatedAt){fs.copyFileSync('/tmp/d.json','data/daily/daily.json');console.log('이어받음',a.generatedAt)}else console.log('저장소 자료 사용',b.generatedAt)}catch(e){console.log('저장소 자료 사용:',e.message)}"
       - run: node scripts/build-static.mjs
       - name: 매일 자료 받기

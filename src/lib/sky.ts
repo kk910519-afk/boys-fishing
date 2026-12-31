@@ -41,3 +41,10 @@ export function tidePower(rangeCm: number, m2: number, s2: number): TidePower {
   const sp = 2 * (m2 + s2), np = 2 * Math.abs(m2 - s2), k = (rangeCm - np) / (sp - np || 1)
   return k > 0.66 ? 'spring' : k < 0.33 ? 'neap' : 'mid'
 }
+/** 그 시각 해의 높이와 방위(도). 지도 빛을 정하는 데 쓴다 */
+export function sunPos(t: number, lat: number, lon: number): { alt: number; az: number } {
+  const d = t / 86400000 + 2440587.5 - 2451545, g = (357.529 + 0.98560028 * d) * D, q = 280.459 + 0.98564736 * d, l = (q + 1.915 * Math.sin(g) + 0.02 * Math.sin(2 * g)) * D, e = 23.439 * D
+  const ra = Math.atan2(Math.cos(e) * Math.sin(l), Math.cos(l)), dec = Math.asin(Math.sin(e) * Math.sin(l)), h = (280.46061837 + 360.98564736629 * d + lon) * D - ra, f = lat * D
+  const alt = Math.asin(Math.sin(f) * Math.sin(dec) + Math.cos(f) * Math.cos(dec) * Math.cos(h)), az = Math.atan2(-Math.sin(h), Math.tan(dec) * Math.cos(f) - Math.sin(f) * Math.cos(h))
+  return { alt: alt / D, az: ((az / D) + 360) % 360 }
+}

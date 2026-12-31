@@ -1,7 +1,8 @@
-import type { Closure, Daily, Guide, Point, Regs, SpeciesId, Spot, SeaRow, Buoy } from './types.ts'
+import type { Closure, Daily, Guide, Point, Regs, SpeciesId, SeaRow, Buoy } from './types.ts'
 import { speciesName } from './types.ts'
 import { blockingFor } from './warnings.ts'
 import { angDiff, dirDeg, dirName } from './geo.ts'
+import { cellOf } from './sea.ts'
 import { warningAreas, type RegionId } from './regions.ts'
 import { kstMidnight, kstYmd } from './tide.ts'
 import { lunarDay, mulName, type TidePower } from './sky.ts'
@@ -16,7 +17,7 @@ export interface Verdict {
   /** 물때·시즌·수온만 본 값. 예보가 없는 날 순서를 매길 때만 쓴다 */
   partial: number
 }
-export interface Input { point: Point; spot?: Spot; date: string; species?: SpeciesId | null; daily: Daily | null; regs: Regs; guide: Guide | null; power: TidePower; now: number }
+export interface Input { point: Point; date: string; species?: SpeciesId | null; daily: Daily | null; regs: Regs; guide: Guide | null; power: TidePower; now: number }
 
 const inSeason = (ymd: string, c: { from: string; to: string }) => { const m = ymd.slice(5); return c.from <= c.to ? m >= c.from && m <= c.to : m >= c.from || m <= c.to }
 export const isClosed = (regs: Regs, s: SpeciesId, ymd: string) => { const c = regs.species[s]?.closed; return !!c && inSeason(ymd, c) }
@@ -48,7 +49,7 @@ export const tempRange = (g: Guide | null, s: SpeciesId): { min: number; max: nu
 export function judge(i: Input): Verdict {
   const { point: p, date, daily: d, regs, guide, now } = i
   const R: Reason[] = [], today = kstYmd(now), ahead = Math.round((kstMidnight(date) - kstMidnight(today)) / 864e5)
-  const area = i.spot ?? (p.region ? warningAreas(p.region, p.lat, p.lon) : null)
+  const area = p.region ? warningAreas(p.region, p.lat, p.lon) : null
   const out = (kind: Verdict['kind'], title: string, label: string, score: number | null, partial = 0): Verdict => ({ kind, title, label, score, reasons: R, partial })
 
   // 1. 막는 것부터
@@ -102,7 +103,7 @@ export function judge(i: Input): Verdict {
   if (wsMax >= 14) cap = Math.min(cap, 34); else if (wsMax >= 10 && head) cap = Math.min(cap, 54)
   R.splice(1 + +!!c?.partial, 0, { tone: wind >= 0.7 ? 'good' : wind >= 0.4 ? 'mid' : 'bad', text: `${[...new Set(rows.map(r => r.wind))].join(', ')}풍 최대 ${wsMax}m/s${p.face === null ? '' : head ? `, 이 자리에는 맞바람(${dirName(p.face)}쪽 바다)` : ', 맞바람은 아님'}.`, src })
   let swell = 0.5
-  const m = d!.sources.marine, a = m.data?.at[p.id] ?? m.data?.at[p.region]
+  const m = d!.sources.marine, a = cellOf(m.data, p.lat, p.lon)
   if (m.data && a) {
     const s0 = (kstMidnight(date) - m.data.t0) / (m.data.stepH * 3600e3), k = [...Array(8).keys()].map(x => x + s0).filter(x => a.swell[x] != null)
     if (k.length) { const h = Math.max(...k.map(x => a.swell[x]!)), t = Math.max(...k.map(x => a.period[x] ?? 0)); swell = h < 0.5 ? 1 : h < 1 ? 0.75 : h < 1.5 ? 0.4 : 0.1; if (h >= 1.5 && t >= 8) cap = Math.min(cap, 34); R.splice(2 + +!!c?.partial, 0, { tone: swell >= 0.75 ? 'good' : swell >= 0.4 ? 'mid' : 'bad', text: `너울 최대 ${h.toFixed(1)}m, 주기 ${t.toFixed(0)}초(모델 추정).${h >= 1.5 && t >= 8 ? ' 잔잔해 보여도 큰 물결이 올라올 수 있습니다.' : ''}`, src: 'Open-Meteo 모델, 참고용' }) }

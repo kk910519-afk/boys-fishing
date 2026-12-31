@@ -1,48 +1,39 @@
-import 'leaflet/dist/leaflet.css'
 import './styles.css'
 import { DB, loadAll } from './lib/data.ts'
+import { applyTheme } from './lib/theme.ts'
 import { $, WAPPEN, esc, icon, toast } from './ui.ts'
+import { initStage, stage } from './map/stage.ts'
+import { initStrip, stripFor } from './strip.ts'
 import { mapView } from './views/map.ts'
 import { spotView } from './views/spot.ts'
 import { planView } from './views/plan.ts'
 import { guideView } from './views/guide.ts'
 import { logView } from './views/log.ts'
-import { dataStatus } from './views/common.ts'
 
-const TABS = [['map', '지도'], ['plan', '출조 계획'], ['guide', '도감'], ['log', '내 기록']] as const
+const TABS = [['map', '지도'], ['plan', '계획'], ['guide', '도감'], ['log', '기록']] as const
 const ICON = { map: 'map', plan: 'plan', guide: 'fish', log: 'log' } as const
-type Theme = 'auto' | 'day' | 'night'
-const theme = (): Theme => (localStorage.getItem('bf.theme') as Theme) || 'auto'
-function applyTheme() {
-  const t = theme(), h = new Date().getHours()
-  document.documentElement.dataset.theme = t === 'auto' ? (matchMedia('(prefers-color-scheme:dark)').matches || h >= 18 || h < 6 ? 'night' : 'day') : t
-  $('meta[name=theme-color]')!.setAttribute('content', document.documentElement.dataset.theme === 'night' ? '#04141f' : '#08283b')
-}
-function header() {
-  const s = dataStatus(), t = theme()
-  $('#top')!.innerHTML = `<a class="brand" href="#/map" aria-label="BOYS FISHING 지도로">${WAPPEN()}<b>BOYS FISHING</b></a>
-    <button class="stat ${s.tone}" id="stat">${esc(s.short)}</button>
-    <button class="ib" id="theme" aria-label="화면 밝기: ${{ auto: '자동', day: '주간', night: '야간' }[t]}. 누르면 바뀜">${icon(t === 'night' ? 'night' : 'day')}<small>${{ auto: '자동', day: '주간', night: '야간' }[t]}</small></button>`
-  $('#theme')!.onclick = () => { const n = ({ auto: 'day', day: 'night', night: 'auto' } as const)[theme()]; localStorage.setItem('bf.theme', n); applyTheme(); header(); dispatchEvent(new Event('bf:theme')) }
-  $('#stat')!.onclick = () => { const d = document.createElement('dialog'); d.className = 'sheet'; d.innerHTML = `<h2>자료 상태</h2>${s.html}<form method="dialog"><button class="btn">닫기</button></form>`; document.body.append(d); d.onclose = () => d.remove(); d.showModal() }
-}
-let leave: (() => void) | void
+const VIEW: Record<string, (a: HTMLElement, id: string) => unknown> = { map: mapView, spot: spotView, plan: planView, guide: guideView, log: logView }
+let leave: unknown, turn = 0
 async function route() {
-  leave?.(); leave = undefined
-  const [, v = 'map', id] = (location.hash || '#/map').split('?')[0].split('/'), app = $('#app')!
-  app.className = `v-${v}`; app.innerHTML = ''; app.scrollTop = 0
-  const cur = v === 'spot' ? 'map' : v
-  $('#tabs')!.innerHTML = TABS.map(([k, n]) => `<a href="#/${k}" ${k === cur ? 'aria-current="page"' : ''}>${icon(ICON[k])}<span>${n}</span></a>`).join('')
-  try { leave = await ({ map: () => mapView(app), spot: () => spotView(app, decodeURIComponent(id ?? '')), plan: () => planView(app), guide: () => guideView(app), log: () => logView(app) }[v] ?? (() => mapView(app)))() }
-  catch (e) { console.error(e); app.innerHTML = `<div class="empty"><h2>화면을 열지 못했습니다</h2><p>${esc((e as Error).message)}</p><a class="btn" href="#/map">지도로 가기</a></div>` }
+  const me = ++turn; if (typeof leave === 'function') leave(); leave = undefined
+  const [, v = 'map', id = ''] = (location.hash || '#/map').split('?')[0].split('/'), key = VIEW[v] ? v : 'map', old = $('#app')!, app = document.createElement('main')
+  document.querySelectorAll<HTMLDialogElement>('dialog[open]').forEach(d => d.close())
+  app.id = 'app'; app.tabIndex = -1; app.className = `v-${key}`; old.replaceWith(app); document.body.dataset.view = key
+  $('#tabs')!.innerHTML = TABS.map(([k, n]) => `<a href="#/${k}" ${k === (key === 'spot' ? 'map' : key) ? 'aria-current="page"' : ''}>${icon(ICON[k])}<span>${n}</span></a>`).join('')
+  try { const l = await VIEW[key](app, decodeURIComponent(id)); if (me === turn) leave = l; else if (typeof l === 'function') l() }
+  catch (e) { console.error(e); stage.show(false); stripFor(null); app.innerHTML = `<div class="page"><div class="empty"><h2>화면을 열지 못했습니다</h2><p>${esc((e as Error).message)}</p><a class="btn main" href="#/map">지도로 가기</a></div></div>` }
 }
-applyTheme(); matchMedia('(prefers-color-scheme:dark)').addEventListener('change', applyTheme)
+applyTheme()
 try {
-  await loadAll(); header()
-  if (DB.sample) { const b = document.createElement('p'); b.className = 'sample'; b.textContent = '샘플 자료입니다. 실제 값이 아닙니다.'; $('#top')!.after(b) }
-  addEventListener('hashchange', route); await route()
-} catch (e) { console.error(e); $('#app')!.innerHTML = `<div class="empty">${WAPPEN()}<h2>자료를 불러오지 못했습니다</h2><p>인터넷에 연결된 곳에서 한 번 열면 그다음부터는 신호가 없어도 열립니다.</p><button class="btn" onclick="location.reload()">다시 열기</button></div>` }
+  await Promise.all([loadAll(), document.fonts.load('600 14px "BF Sans"', '갯바위0').catch(() => {}), document.fonts.load('700 20px "BF Head"', '갯바위').catch(() => {})])
+  void initStage($('#stage')!, '"BF Sans","Malgun Gothic",sans-serif').catch(e => console.error('지도', e)); initStrip($('#strip')!)
+  document.addEventListener('click', e => { if ((e.target as Element).closest('a[href^="#/spot/"]')) queueMicrotask(() => setTimeout(() => history.replaceState({ in: 1 }, ''))) })
+  addEventListener('hashchange', route); await route(); document.body.classList.add('up')
+} catch (e) { console.error(e); $('#app')!.innerHTML = `<div class="page"><div class="empty">${WAPPEN()}<h2>자료를 불러오지 못했습니다</h2><p>인터넷에 연결된 곳에서 한 번 열면 그다음부터는 신호가 없어도 열립니다.</p><button class="btn main" onclick="location.reload()">다시 열기</button></div></div>` }
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   const had = !!navigator.serviceWorker.controller
-  navigator.serviceWorker.register('./sw.js').then(r => { r?.addEventListener('updatefound', () => { const w = r.installing; w?.addEventListener('statechange', () => { if (w.state === 'activated' && had) toast('새 자료로 바뀌었습니다. 다시 열면 보입니다') }) }) })
+  // 첫 화면이 뜬 뒤 지형을 마저 담아 신호 없는 갯바위에서도 지도가 열리게 한다. 데이터 절약 모드면 본 지역만 담는다
+  const lite = (navigator as { connection?: { saveData?: boolean } }).connection?.saveData; if (!lite) void navigator.serviceWorker.ready.then(r => setTimeout(() => r.active?.postMessage('geo'), 6000))
+  navigator.serviceWorker.register('./sw.js').then(r => { r?.addEventListener('updatefound', () => { const w = r.installing; w?.addEventListener('statechange', () => { if (w.state === 'activated' && had) toast('새 자료로 바뀌었습니다. 다시 열면 보입니다') }) }) }).catch(() => {})
 }
+export { DB }

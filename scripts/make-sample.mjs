@@ -4,12 +4,12 @@ import fs from 'node:fs'
 import { apiItems, parseCurrent, parseTideHL } from './fetch-daily.mjs'
 import { at } from './build-static.mjs'
 import { kstYmd } from '../src/lib/tide.ts'
-const points = JSON.parse(fs.readFileSync(at('public/data/points.json'))), spots = JSON.parse(fs.readFileSync(at('public/data/spots.json'))), now = Date.now(), H = 36e5
+const points = JSON.parse(fs.readFileSync(at('public/data/points.json'))), spots = points.filter(p => p.pos === 'official').sort((a, b) => b.n - a.n).slice(0, 41), now = Date.now(), H = 36e5
 const wrap = item => JSON.stringify({ response: { header: { resultCode: '00', resultMsg: 'NORMAL_SERVICE' }, body: { items: { item } } } })
 const stamp = t => { const d = new Date(t + 9 * H).toISOString(); return `${d.slice(0, 10)} ${d.slice(11, 16)}` }, t0 = Date.parse(kstYmd(now) + 'T00:00:00+09:00'), P = 12.42 * H
 const tides = {}, stations = {}, series = {}, near = {}, depth = {}
 spots.forEach((s, n) => {
-  const p = points.find(x => x.id === s.officialId), code = `SAMPLE${n + 1}`, far = n % 2 // 절반은 5km 밖에 두어 '참고용' 표시도 시험한다
+  const p = s, code = `SAMPLE${n + 1}`, far = n % 2 // 절반은 5km 밖에 두어 '참고용' 표시도 시험한다
   tides[p.station] ??= parseTideHL(apiItems(wrap(Array.from({ length: 40 }, (_, i) => ({ predcDt: stamp(t0 + 2 * H + i * P / 2), predcTdlvVl: i % 2 ? 60 : 240, extrSe: i % 2 ? (i % 4 === 1 ? 2 : 4) : (i % 4 ? 3 : 1) })))))
   stations[code] = { name: `샘플 지점 ${n + 1}`, lat: p.lat + (far ? 0.07 : 0.02), lon: p.lon }
   series[code] = parseCurrent(apiItems(wrap(Array.from({ length: 73 }, (_, i) => { const v = 45 * Math.cos((2 * Math.PI * i * H) / P); return { predcDt: stamp(t0 + i * H), crdir: v > 0 ? 'ENE' : 'WSW', crsp: Math.abs(v).toFixed(1) } })))).map(x => [x.t, x.dir, x.cms])

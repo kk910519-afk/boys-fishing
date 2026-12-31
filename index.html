@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>BOYS FISHING 갯바위 찌낚시</title>
-<meta name="description" content="감성돔·벵에돔·참돔·돌돔 갯바위 포인트, 물때, 채비를 1분 안에 정하는 앱">
-<meta name="theme-color" content="#08283b">
+<meta name="description" content="제주, 추자도, 울릉도, 여수, 남해, 거제의 갯바위 포인트와 물때를 입체 바다 지도에서 봅니다">
+<meta name="theme-color" content="#0b3a49">
 <link rel="manifest" href="./manifest.webmanifest">
 <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png">
 <!-- fonts: src/fonts -->
-<script>try{var t=localStorage.getItem('bf.theme')||'auto',h=new Date().getHours();document.documentElement.dataset.theme=t==='auto'?(matchMedia('(prefers-color-scheme:dark)').matches||h>=18||h<6?'night':'day'):t}catch(e){document.documentElement.dataset.theme='day'}</script>
 </head>
 <body>
-<header id="top"></header>
-<main id="app" tabindex="-1"><p class="boot">자료를 여는 중입니다</p></main>
+<div id="stage" class="off" aria-hidden="true"></div>
+<main id="app" tabindex="-1"><div class="boot"><svg viewBox="-14 -34 28 52" aria-hidden="true"><path class="fs" d="M0 -28V-15"/><path class="fa" d="M-11 0C-11 -10 -7 -16 0 -16S11 -10 11 0Z"/><path class="fb" d="M-11 0H11C11 8 5 13 0 13S-11 8 -11 0Z"/></svg><p>바다를 불러오는 중입니다</p></div></main>
+<div id="strip" hidden></div>
 <nav id="tabs" aria-label="주 메뉴"></nav>
 <script type="module" src="/src/main.ts"></script>
 </body>

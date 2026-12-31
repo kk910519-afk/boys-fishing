@@ -7,16 +7,19 @@ import { extremes, kstHm, kstMidnight, tideHeight } from '../src/lib/tide.ts'
 import { hourlyAt, hourlyExtremes } from '../src/lib/hourly.ts'
 import { lunarDay, mulName, sun } from '../src/lib/sky.ts'
 import { bestWindows, parseOfficialPhases, phaseSpans } from '../src/lib/phase.ts'
-import { decodeRing, inRing, ringDistKm } from '../src/lib/geo.ts'
+import { inRing, ringDistKm } from '../src/lib/geo.ts'
 import { REGIONS, warningAreas } from '../src/lib/regions.ts'
-import type { Daily, Point, Regs, Spot, Warning } from '../src/lib/types.ts'
+import { FIELD_KEYS, type Daily, type Point, type Regs, type Spot, type Warning } from '../src/lib/types.ts'
+import { articlePhases } from '../src/lib/phase.ts'
+import { depthCols } from '../src/lib/depth.ts'
+import { nationalPoint } from '../src/lib/grid.ts'
 // @ts-expect-error 자바스크립트 모듈
-import { apiItems, hide, parseCurrent, parseIndexLayer, parseSea, parseTideHL, parseTidePoint } from '../scripts/fetch-daily.mjs'
+import { apiItems, hide, parseCurrent, parseIndexLayer, parseSea, parseTideHL, parseTidePoint, sameTide } from '../scripts/fetch-daily.mjs'
 // @ts-expect-error 자바스크립트 모듈
-import { build } from '../scripts/build-static.mjs'
+import { blocks, build } from '../scripts/build-static.mjs'
 
 const J = <T,>(f: string): T => JSON.parse(fs.readFileSync(new URL('../' + f, import.meta.url), 'utf8'))
-const points = J<Point[]>('public/data/points.json'), spots = J<Spot[]>('public/data/spots.json'), regs = J<Regs>('public/data/regs.json'), guide = J<any>('public/data/guide.json')
+const points = J<Point[]>('public/data/points.json'), detail: Record<string, Spot> = Object.assign({}, ...['jeju', 'chuja', 'ulleung', 'yeosu', 'namhae', 'geoje'].map(r => J(`public/data/detail-${r}.json`))), etc = J<Point[]>('public/data/etc.json'), regs = J<Regs>('public/data/regs.json'), guide = J<any>('public/data/guide.json')
 const P = (id: string) => points.find(p => p.id === id)!, NOW = Date.parse('2027-01-20T09:00:00+09:00')
 const src = <T,>(data: T, h = 1) => ({ source: '', url: '', grade: 'A' as const, ok: true, fetchedAt: new Date(NOW - h * 36e5).toISOString(), data })
 const daily = (warn: Warning[] = [], o: { warnH?: number; wave?: [number, number]; ws?: [number, number]; seaH?: number } = {}): Daily => ({
@@ -25,12 +28,12 @@ const daily = (warn: Warning[] = [], o: { warnH?: number; wave?: [number, number
     buoys: src([]), marine: src(null as any), tides: src(null as any), tidePoint: src(null as any), tideSeries: src(null as any), currents: src(null as any), depth: src(null as any), fishingIndex: src([]),
   },
 })
-const J0 = (id: string, o: Partial<Input> = {}) => judge({ point: P(id), spot: spots.find(s => s.officialId === id), date: '2027-01-20', species: null, daily: daily(), regs, guide, power: 'mid', now: NOW, ...o })
+const J0 = (id: string, o: Partial<Input> = {}) => judge({ point: P(id), date: '2027-01-20', species: null, daily: daily(), regs, guide, power: 'mid', now: NOW, ...o })
 
 describe('특보', () => {
   const W = (s: string) => parseWarningText(s)
   it('발효 중이면 점수 대신 출조 금지', () => { const v = J0('208', { daily: daily(W('o 풍랑주의보 : 남해동부앞바다')) }); expect(v.kind).toBe('ban'); expect(v.title).toBe('출조 금지'); expect(v.score).toBeNull() })
-  it('6개 지역 모두 자기 해역 특보에 막힌다', () => { for (const [r, a] of [['jeju', '제주도앞바다'], ['chuja', '남해서부서쪽먼바다'], ['ulleung', '동해중부안쪽먼바다'], ['yeosu', '남해서부앞바다'], ['namhae', '남해동부앞바다'], ['geoje', '남해동부앞바다']]) for (const s of spots.filter(x => x.region === r)) expect(J0(s.officialId, { daily: daily(W(`o 풍랑경보 : ${a}`)) }).kind, `${r} ${s.displayName}`).toBe('ban') })
+  it('6개 지역 모두 자기 해역 특보에 막힌다', () => { for (const [r, a] of [['jeju', '제주도앞바다'], ['chuja', '남해서부서쪽먼바다'], ['ulleung', '동해중부안쪽먼바다'], ['yeosu', '남해서부앞바다'], ['namhae', '남해동부앞바다'], ['geoje', '남해동부앞바다']]) for (const p of points.filter(x => x.region === r)) expect(J0(p.id, { daily: daily(W(`o 풍랑경보 : ${a}`)) }).kind, `${r} ${p.name}`).toBe('ban') })
   it('괄호 안에 우리 구역이 없으면 막지 않는다', () => { const z = warningAreas('geoje', 34.8, 128.6); expect(covers('남해동부앞바다(부산앞바다, 울산앞바다)', z.zones, z.lands)).toBe(false); expect(covers('남해동부앞바다(거제시동부앞바다, 부산앞바다)', z.zones, z.lands)).toBe(true) })
   it('전해상은 그 바다를 모두 덮는다', () => { const z = warningAreas('ulleung', 37.5, 130.9); expect(covers('동해중부전해상', z.zones, z.lands)).toBe(true); expect(covers('서해중부전해상', z.zones, z.lands)).toBe(false) })
   it('먼바다 특보는 앞바다 포인트를 막지 않지만 거문도는 막는다', () => { const w = W('o 풍랑주의보 : 남해서부동쪽먼바다'), a = warningAreas('yeosu', 34.05, 127.3), b = warningAreas('yeosu', 34.6, 127.8); expect(blockingFor(w, a.zones, a.lands)).toHaveLength(1); expect(blockingFor(w, b.zones, b.lands)).toHaveLength(0) })
@@ -41,8 +44,10 @@ describe('특보', () => {
 })
 describe('금지구역과 통제', () => {
   it('해도 금지구역 안이면 출조 금지', () => { const v = judge({ point: { ...P('208'), ban: ['1'] }, date: '2027-01-20', daily: daily(), regs, guide, power: 'mid', now: NOW }); expect(v.kind).toBe('ban'); expect(v.reasons[0].text).toMatch(/낚시금지구역/) })
+  it('통제 문구는 문장으로 끝나고 같은 말을 두 번 적지 않는다', () => { for (const c of regs.closures) { expect(c.text, c.pointId).not.toMatch(/기사: \d{4}년[^:]{0,12}기사:/); expect(c.text, c.pointId).not.toMatch(/[가-힣)] 지금도 그런지/) } })
+  it('야영·야간 금지나 이웃 섬 이야기로 자리를 막지 않는다', () => { for (const t of ['섬 전체: 야영낚시 금지, 소형 고무보트 상륙 금지', '밤에는 출입 금지, 일출 후와 일몰 직전에 낚시', '이웃한 갈곶도는 상륙금지(2004년 기사 기준)', '인명사고 뒤 한동안 일부 자리 출입이 막힌 적 있음']) expect(blocks(t), t).toBe(false); for (const t of ['소관탈도는 갯바위 하선 금지, 대관탈도만 가능', '안전을 위해 하선 금지(2022년 기사). 선상낚시만', '방파제 앞 갯바위는 마을 어장이라 출입 금지', '외항 테트라포드와 이어진 갯바위는 낚시통제']) expect(blocks(t), t).toBe(true) })
   it('금지구역 다각형 거리 계산', () => { const r: [number, number][] = [[34, 128], [34, 128.01], [34.01, 128.01], [34.01, 128]]; expect(inRing([34.005, 128.005], r)).toBe(true); expect(ringDistKm([34.005, 128.005], r)).toBe(0); expect(ringDistKm([34.02, 128.005], r)).toBeCloseTo(1.11, 1) })
-  it('절대보전·준보전 무인도서 위 포인트는 모두 금지', () => { const q = points.filter(p => p.isl); expect(q.length).toBeGreaterThan(90); for (const p of q) expect(judge({ point: p, date: '2027-01-20', daily: daily(), regs, guide, power: 'mid', now: NOW }).kind, p.name).toBe('ban') })
+  it('절대보전·준보전 무인도서 위 포인트는 모두 금지', () => { const q = [...points, ...etc].filter(p => p.isl && p.isl.sure !== false); expect(q.length).toBeGreaterThan(120); for (const p of q) expect(judge({ point: p, date: '2027-01-20', daily: daily(), regs, guide, power: 'mid', now: NOW }).kind, p.name).toBe('ban') })
   it('남해군 통제구역(가천)은 금지, 기간이 있는 통제는 기간에만', () => { expect(J0('543').kind).toBe('ban'); expect(J0('71').reasons.some(r => /산책로/.test(r.text))).toBe(true); const later = J0('71', { date: '2027-03-05' }); expect(later.reasons.some(r => /산책로/.test(r.text))).toBe(false) })
   it('확인 전 통제(partial)는 34점을 넘지 못한다', () => { for (const id of ['71', '555', '174', '750']) { const v = J0(id); expect(v.kind).toBe('score'); expect(v.score!).toBeLessThanOrEqual(34) } })
 })
@@ -56,7 +61,7 @@ describe('자료 누락', () => {
   it('특보가 12시간 넘게 오래되면 점수를 내지 않는다', () => { expect(J0('208', { daily: daily([], { warnH: 11 }) }).kind).toBe('score'); const v = J0('208', { daily: daily([], { warnH: 13 }) }); expect(v.kind).toBe('unknown'); expect(v.label).toBe('특보 확인 필요') })
   it('오래된 특보라도 발효 중이었으면 금지를 유지한다', () => { expect(J0('208', { daily: daily(parseWarningText('o 풍랑주의보 : 남해동부앞바다'), { warnH: 30 }) }).kind).toBe('ban') })
   it('바다예보가 하루 넘게 멈추거나 그 날짜가 없으면 판단 보류', () => { expect(J0('208', { daily: daily([], { seaH: 25 }) }).kind).toBe('unknown'); expect(J0('208', { date: '2027-01-27' }).kind).toBe('unknown') })
-  it('모든 이유에서 자료가 없을 때 안전하다고 말하지 않는다', () => { for (const s of spots) for (const r of J0(s.officialId, { daily: null }).reasons) expect(r.text).not.toMatch(/안전합니다|안전하다$/) })
+  it('모든 이유에서 자료가 없을 때 안전하다고 말하지 않는다', () => { for (const p of points) for (const r of J0(p.id, { daily: null }).reasons) expect(r.text).not.toMatch(/안전합니다|안전하다$/) })
   it('파고 3m 이상이면 30점을 넘지 못한다', () => { expect(J0('208', { daily: daily([], { wave: [2, 3.5] }) }).score!).toBeLessThanOrEqual(30) })
 })
 describe('수심 환산 손계산', () => {
@@ -70,13 +75,31 @@ describe('수심 환산 손계산', () => {
 describe('적재', () => {
   const { report } = build()
   it('원본 1,076건 = 적재 + 제외', () => { expect(report.total).toBe(1076); expect(report.loaded + report.excluded).toBe(1076); expect(report.list).toHaveLength(report.excluded); expect(report.list.every((e: any) => e.reason && e.detail)).toBe(true) })
-  it('지역마다 상세 6곳 이상, 칸 19개, 채운 칸은 등급과 출처가 있다', () => { for (const r of REGIONS) expect(spots.filter(s => s.region === r.id).length).toBeGreaterThanOrEqual(6); for (const s of spots) { const f = Object.entries(s.fields); expect(f).toHaveLength(19); for (const [k, v] of f) if (v) { expect(['A', 'B', 'C']).toContain(v.grade); expect(v.sources.length, `${s.displayName} ${k}`).toBeGreaterThan(0); if (v.grade === 'B') expect(new Set(v.sources).size).toBeGreaterThan(1) } } })
-  it('상세 지역 포인트가 해안선(12m 단순화) 안쪽 30m 넘게 들어간 것이 없다', () => { for (const r of REGIONS) { const c = J<number[][]>(`public/data/coast-${r.id}.json`).map(decodeRing); for (const p of points.filter(x => x.region === r.id)) for (const q of c) if (inRing([p.lat, p.lon], q)) { const edge = q.reduce((m, a, i) => { const b = q[(i + 1) % q.length], kx = 111.32 * Math.cos((p.lat * Math.PI) / 180), ax = (a[1] - p.lon) * kx, ay = (a[0] - p.lat) * 110.95, bx = (b[1] - p.lon) * kx, by = (b[0] - p.lat) * 110.95, l = (bx - ax) ** 2 + (by - ay) ** 2, k = l ? Math.max(0, Math.min(1, -(ax * (bx - ax) + ay * (by - ay)) / l)) : 0; return Math.min(m, Math.hypot(ax + k * (bx - ax), ay + k * (by - ay))) }, 9); expect(edge * 1000, `${p.id} ${p.name}`).toBeLessThan(30) } } })
+  it('지역마다 포인트 40곳 이상, 채운 칸은 모두 등급과 출처가 있고 B는 서로 다른 매체 2곳 이상', () => {
+    for (const r of REGIONS) expect(points.filter(p => p.region === r.id).length, r.name).toBeGreaterThanOrEqual(40)
+    expect(new Set(points.map(p => p.id)).size).toBe(points.length); expect(points.every(p => detail[p.id])).toBe(true)
+    const host = (u: string) => new URL(u).hostname.replace(/^(www|m)\./, '')
+    for (const [id, s] of Object.entries(detail)) for (const [k, v] of [...Object.entries(s.fields), ...s.seats.map((x, i) => [`자리${i}`, x] as const), ...s.rec.map(x => [`기록 ${x.id}`, x] as const)]) if (v) {
+      expect(['A', 'B', 'C'], `${id} ${k}`).toContain(v.grade); expect(v.sources.length, `${id} ${k}`).toBeGreaterThan(0); if (!s.curated && v.grade === 'B') expect(new Set(v.sources.map(host)).size, `${id} ${k}`).toBeGreaterThan(1)
+      if (!/^(자리|기록)/.test(k)) expect(FIELD_KEYS as readonly string[]).toContain(k)
+    }
+  })
+  it('섬·마을까지만 확인된 자리는 정확한 좌표처럼 다루지 않는다', () => { for (const p of points) if (p.pos === 'area' || p.pos === 'none') { expect(p.face, p.name).toBeNull(); expect(p.depth, p.name).toBeNull() } })
+  it('좌표가 있는 자리가 해안선 안쪽 30m 넘게 들어간 것이 없다', () => {
+    for (const r of REGIONS) {
+      const dec = (q: number[]) => { const o: [number, number][] = []; let x = 0, y = 0; for (let i = 0; i < q.length; i += 2) { x += q[i]; y += q[i + 1]; o.push([y / 1e6, x / 1e6]) } return o }
+      const L = J<{ land: number[][] }>(`public/data/geo/${r.id}.json`).land.map(dec).map(q => ({ q, b: [Math.min(...q.map(k => k[0])), Math.max(...q.map(k => k[0])), Math.min(...q.map(k => k[1])), Math.max(...q.map(k => k[1]))] }))
+      for (const p of points.filter(x => x.region === r.id && x.pos === 'official')) for (const { q, b } of L) if (p.lat > b[0] && p.lat < b[1] && p.lon > b[2] && p.lon < b[3] && inRing([p.lat, p.lon], q)) {
+        const kx = 111.32 * Math.cos((p.lat * Math.PI) / 180); let m = 9; for (let i = 0; i < q.length; i++) { const c = q[i], d = q[(i + 1) % q.length], ax = (c[1] - p.lon) * kx, ay = (c[0] - p.lat) * 110.95, bx = (d[1] - p.lon) * kx, by = (d[0] - p.lat) * 110.95, l = (bx - ax) ** 2 + (by - ay) ** 2, k = l ? Math.max(0, Math.min(1, -(ax * (bx - ax) + ay * (by - ay)) / l)) : 0; m = Math.min(m, Math.hypot(ax + k * (bx - ax), ay + k * (by - ay))) }
+        expect(m * 1000, `${p.id} ${p.name}`).toBeLessThan(30)
+      }
+    }
+  })
 })
 describe('출처', () => {
-  const all = () => JSON.stringify([J('public/data/guide.json'), J('public/data/spots.json'), J('public/data/regs.json')])
+  const all = () => JSON.stringify([J('public/data/guide.json'), detail, points, etc, J('public/data/regs.json')])
   it('자동 접속이 막혀 확인할 수 없는 나무위키를 근거로 쓰지 않는다', () => { expect(all()).not.toContain('namu.wiki') })
-  it('어항구역 관련 내용은 싣지 않는다(DECISIONS.md의 사용자 결정)', () => { expect(all()).not.toMatch(/어항구역|법정 어항|어촌·어항법/) })
+  it('어항구역 관련 내용은 싣지 않는다(DECISIONS.md의 사용자 결정)', () => { expect(all()).not.toMatch(/어항/) })
 })
 describe('조석과 하늘', () => {
   const press = J<{ name: string; date: string; time: string; josi: string; pred: [string, number][] }[]>('data/verify/press-2025-11.json')
@@ -96,4 +119,17 @@ describe('수집기', () => {
 })
 describe('키 노출', () => {
   it('앱 코드와 자료에 인증키나 키 호출 주소가 없다', () => { const walk = (d: string): string[] => fs.readdirSync(d, { withFileTypes: true }).flatMap(e => (e.isDirectory() ? walk(`${d}/${e.name}`) : [`${d}/${e.name}`])); for (const f of [...walk('src'), ...walk('public')].filter(f => /\.(ts|json|css|html|js|svg|webmanifest)$/.test(f))) { const s = fs.readFileSync(f, 'utf8'); expect(s, f).not.toMatch(/serviceKey=(?!\*\*\*)|apis\.data\.go\.kr|DATA_GO_KR_KEY/) } })
+})
+describe('기사 글 읽기', () => {
+  it('좋은 물때만 뽑고 안 된다는 말은 버린다', () => { expect(articlePhases('초들물~중들물, 만조')).toEqual(['초들물', '중들물', '만조']); expect(articlePhases('중썰물부터 간조')).toEqual(['간조', '중날물', '끝날물']); for (const t of ['만조에는 물에 잠김', '만조에 넘칠 수 있음', '중날물 이후는 낚시 어려움', '만조에 조류가 멈추면 입질 끊김', '조금 때는 만조 빼고 꾸준', '만조에는 갯바위가 잠김. 간조 전에 진입, 썰물에 갯바위가 드러나야 자리가 생김']) expect(articlePhases(t), t).toEqual([]); expect(articlePhases('만조 전후. 중날물 이후는 낚시 어려움')).toEqual(['만조']) })
+  it('수심에서 거리와 채비 깊이를 빼고 읽는다', () => { expect(depthCols('발밑 7m, 20m 거리 15m 이상').map(c => [c.lo, c.hi])).toEqual([[7, 7], [15, 15]]); expect(depthCols('발 앞 4~5m, 15m 전방 3m').map(c => [c.lo, c.hi])).toEqual([[4, 5], [3, 3]]); expect(depthCols('약 5m 가라앉으면 뺀찌')).toEqual([]) })
+  it('국가지점번호', () => { expect(nationalPoint(33.5, 126.5)).toMatch(/^[가-힣]{2} \d{4} \d{4}$/); expect(nationalPoint(10, 100)).toBeNull() })
+})
+
+describe('조사원 예측조위가 바뀌었는지', () => {
+  const o = { t0: 0, h: Array.from({ length: 72 }, (_, i) => 100 + i) }, day = (shift: number, add: number) => Array.from({ length: 24 }, (_, i) => [(24 + i) * 36e5 + shift, 124 + i + add] as [number, number])
+  it('같으면 그대로, 시각이나 높이가 달라지면 새로 받는다', () => {
+    expect(sameTide(o, day(0, 0), 24)).toBe(true); expect(sameTide(o, day(3e4, 0.4), 24)).toBe(true)
+    expect(sameTide(o, day(-4 * 6e4, 0), 24)).toBe(false); expect(sameTide(o, day(0, 9), 24)).toBe(false)
+  })
 })

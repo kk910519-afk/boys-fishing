@@ -3,13 +3,13 @@
 갯바위 찌낚시로 4대돔(감성돔, 벵에돔·긴꼬리벵에돔, 참돔, 돌돔)을 노리는 사람을 위한 포인트 앱입니다. 언제, 어느 자리에 내려, 어떤 채비로, 어디를 흘릴지 1분 안에 정하도록 만들었습니다.
 
 - 앱: https://kk910519-afk.github.io/boys-fishing/
-- 상세 지역: 제주, 추자도, 울릉도, 여수(거문도·금오도권), 남해, 거제. 그 밖은 지도에 공공데이터 기본 정보만 나옵니다.
+- 포인트 1,340곳: 제주 363, 추자도 203, 울릉도 49, 여수(거문도·금오도권) 429, 남해 116, 거제 180. 그 밖의 지역은 지도에 공공데이터 위치만 나옵니다.
 
 ## 휴대폰에 설치하기
 - **안드로이드(크롬):** 앱 주소를 열고 메뉴에서 "홈 화면에 추가"를 누릅니다.
 - **아이폰(사파리):** 앱 주소를 열고 공유 단추에서 "홈 화면에 추가"를 누릅니다.
 
-한 번 열면 신호가 없어도 저장한 포인트와 7일치 물때가 열립니다. 조과와 비공개 포인트는 기기에만 저장되니 가끔 내보내기로 백업하세요.
+한 번 열어 두면 신호가 없어도 지도, 모든 포인트, 7일치 물때가 열립니다. 처음에는 앱 7MB를 받고, 이어서 지형 15MB를 뒤에서 받으니 와이파이에서 여는 편이 좋습니다. 데이터 절약 모드에서는 본 지역의 지형만 받습니다. 조과와 비공개 포인트는 기기에만 저장되니 가끔 내보내기로 백업하세요.
 
 ## 인증키 등록(조류예보와 수심 격자)
 1. [공공데이터포털](https://www.data.go.kr)에서 다음 자료의 활용신청을 합니다: [15156018](https://www.data.go.kr/data/15156018/openapi.do), [15156022](https://www.data.go.kr/data/15156022/openapi.do), [15156024](https://www.data.go.kr/data/15156024/openapi.do), [15142498](https://www.data.go.kr/data/15142498/openapi.do), [15142486](https://www.data.go.kr/data/15142486/openapi.do), [기상특보 15000415](https://www.data.go.kr/data/15000415/openapi.do).
@@ -24,7 +24,9 @@ npm ci
 node scripts/build-static.mjs   # 고정 자료 만들기
 node scripts/fetch-daily.mjs    # 매일 자료 받기
 npm test && npm run build && npm run preview
-node scripts/shots.mjs          # 390px 화면 점검(ALL=1이면 41곳 모두)
+node scripts/combos.mjs         # 지역 × 어종 × 가는 법 단추를 모두 눌러 자료와 대조
+node scripts/shots.mjs          # 390px 화면 점검
+node scripts/shots.mjs http://localhost:4173/ sweep 0/3   # 포인트 상세 전부(셋으로 나눈 첫째)
 node scripts/offline.mjs        # 오프라인 시험
 node scripts/verify-tides.mjs   # 조사원 값과 대조
 node scripts/report.mjs --links # 채움률과 출처 링크
@@ -37,7 +39,10 @@ node scripts/report.mjs --links # 채움률과 출처 링크
 ## 출처와 이용 조건
 - 국립해양조사원 갯바위낚시포인트, 조석, 바다낚시지수, 해양수산부 낚시금지구역과 무인도서 자료: 공공데이터포털과 각 기관이 정한 이용 조건
 - 기상청 특보, 해상예보, 부이 관측: 기상청
-- 해안선: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)
+- 해안선, 길, 지명, 주차장: © OpenStreetMap contributors, [ODbL](https://www.openstreetmap.org/copyright)
+- 지형: Copernicus DEM GLO-30(© DLR, Airbus, ESA 제공)과 AWS Terrain Tiles(Mapzen). 바다 깊이: NOAA ETOPO 2022
+- 포인트 기록: 디낚, 낚시춘추 등의 공개 기사를 요약하고 칸마다 원문을 연결했습니다
 - 너울·바람·조류 모델: [Open-Meteo](https://open-meteo.com), CC BY 4.0
-- 글꼴: Black Han Sans, Bungee(SIL Open Font License 1.1)
-- 지도 라이브러리: Leaflet(BSD-2-Clause)
+- 글꼴: IBM Plex Sans KR, 함렛(SIL Open Font License 1.1)
+- 물고기 그림: `scripts/paint-fish.py`가 계산으로 그린 것
+- 지도 라이브러리: MapLibre GL JS(BSD-3-Clause)

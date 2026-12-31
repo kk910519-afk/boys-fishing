@@ -48,9 +48,11 @@ export function covers(area: string, zones: string[], lands: string[]): boolean 
   if (inner.some(x => x.endsWith('제외'))) return hit(head) && !inner.some(x => hit(x.replace(/제외$/, '')) && inner.length === 1)
   return inner.some(hit)
 }
-/** 화면에 띄울, 이 자리를 막는 특보 */
-export const blockingFor = (w: Warning[], zones: string[], lands: string[]) =>
-  w.filter(x => x.level !== '예비특보' && BLOCKING.includes(x.kind) && x.areas.some(a => covers(a, zones, lands)))
+/** 화면에 띄울, 이 자리를 막는 특보. 같은 종류가 경보와 주의보로 함께 걸리면 경보만 남긴다 */
+export function blockingFor(w: Warning[], zones: string[], lands: string[]): Warning[] {
+  const hit = w.filter(x => x.level !== '예비특보' && BLOCKING.includes(x.kind) && x.areas.some(a => covers(a, zones, lands)))
+  return hit.filter(x => x.level === '경보' || !hit.some(y => y.kind === x.kind && y.level === '경보'))
+}
 /** HTML에서 발효 중인 특보만 꺼낸다. 주석에 남은 옛 문구를 읽지 않도록 주석부터 지운다 */
 export function warningsFromHtml(html: string): { announced: string | null; effective: string | null; items: Warning[]; preliminary: string[] } | null {
   const t = html.replace(/<!--[\s\S]*?-->/g, '').replace(/<(script|style)[\s\S]*?<\/\1>/g, '').replace(/<br\s*\/?>/g, '\n').replace(/<\/(p|div|li|h\d)>/g, '\n').replace(/<[^>]+>/g, '').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&nbsp;/g, ' ').replace(/[ \t]+/g, ' ')

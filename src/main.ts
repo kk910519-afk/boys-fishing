@@ -1,5 +1,9 @@
 import './styles.css'
 import { DB, loadAll } from './lib/data.ts'
+import { initLive, onData, refresh, watchRegion } from './lib/live.ts'
+import { T, setTime } from './lib/clock.ts'
+import { resetDays } from './lib/day.ts'
+import { S, resetVerdicts } from './views/common.ts'
 import { applyTheme } from './lib/theme.ts'
 import { $, WAPPEN, esc, icon, toast } from './ui.ts'
 import { initStage, stage } from './map/stage.ts'
@@ -24,11 +28,15 @@ async function route() {
   catch (e) { console.error(e); stage.show(false); stripFor(null); app.innerHTML = `<div class="page"><div class="empty"><h2>화면을 열지 못했습니다</h2><p>${esc((e as Error).message)}</p><a class="btn main" href="#/map">지도로 가기</a></div></div>` }
 }
 applyTheme()
+onData(() => { resetVerdicts(); resetDays() }) // 화면들이 다시 그리기 전에 셈해 둔 값을 비운다
 try {
-  await Promise.all([loadAll(), document.fonts.load('600 14px "BF Sans"', '갯바위0').catch(() => {}), document.fonts.load('700 20px "BF Head"', '갯바위').catch(() => {})])
+  await Promise.all([loadAll().then(initLive), document.fonts.load('600 14px "BF Sans"', '갯바위0').catch(() => {}), document.fonts.load('700 20px "BF Head"', '갯바위').catch(() => {})])
   void initStage($('#stage')!, '"BF Sans","Malgun Gothic",sans-serif').catch(e => console.error('지도', e)); initStrip($('#strip')!)
   document.addEventListener('click', e => { if ((e.target as Element).closest('a[href^="#/spot/"]')) queueMicrotask(() => setTimeout(() => history.replaceState({ in: 1 }, ''))) })
   addEventListener('hashchange', route); await route(); document.body.classList.add('up')
+  // 열 때, 다시 볼 때, 신호가 돌아왔을 때, 화면을 옮겼을 때, 켜 둔 동안 5분마다 새 값이 있는지 본다
+  watchRegion(() => S.region); onData(() => stage.data()); void refresh(); setInterval(refresh, 3e5)
+  document.addEventListener('visibilitychange', () => { if (document.hidden) return; if (T.live) setTime(Date.now(), true); void refresh() }); for (const k of ['online', 'pageshow', 'hashchange']) addEventListener(k, () => void refresh())
 } catch (e) { console.error(e); $('#app')!.innerHTML = `<div class="page"><div class="empty">${WAPPEN()}<h2>자료를 불러오지 못했습니다</h2><p>인터넷에 연결된 곳에서 한 번 열면 그다음부터는 신호가 없어도 열립니다.</p><button class="btn main" onclick="location.reload()">다시 열기</button></div></div>` }
 if ('serviceWorker' in navigator && import.meta.env.PROD) {
   const had = !!navigator.serviceWorker.controller

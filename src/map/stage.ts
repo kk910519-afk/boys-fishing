@@ -93,6 +93,8 @@ export const stage = {
   flat() { if (!this.is3d) draw3(false) },
   pan(p: { lat: number; lon: number }, z: number, pad: Partial<PaddingOptions>) { go({ center: [p.lon, p.lat], zoom: Math.max(map.getZoom(), z), pitch: this.is3d ? map.getPitch() : 0, bearing: map.getBearing(), padding: pad, ms: 700 }) },
   zoom: () => map.getZoom(),
+  /** 새 자료가 들어오면 해류를 다시 얹는다 */
+  data() { if (flow) light() },
   current(on: boolean) { if (on) flow?.start(); else flow?.stop() }, hasFlow: () => !!flow?.has,
   async ban(on: boolean) { await loadLate(); src('ban')?.setData(FC(on ? DB.ban.map(b => ({ type: 'Feature', geometry: { type: 'MultiPolygon', coordinates: b.rings.map(r => [[...r, r[0]].map(q => [q[1], q[0]])]) }, properties: { n: b.name } })) : [])) },
   async etc() { await loadLate(); src('etc')?.setData(FC(DB.etc.map(p => ({ type: 'Feature', geometry: { type: 'Point', coordinates: [p.lon, p.lat] }, properties: {} })))) },

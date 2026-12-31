@@ -10,10 +10,11 @@ import { currentAt, weatherAt } from '../lib/sea.ts'
 import { saved, toggleSaved } from '../lib/store.ts'
 import { PHASES, type Phase } from '../lib/phase.ts'
 import { T, onTime } from '../lib/clock.ts'
+import { onData } from '../lib/live.ts'
 import { speciesName, type FieldKey, type Point, type Spot, type SpeciesId } from '../lib/types.ts'
 import { stage } from '../map/stage.ts'
 import { stripFor } from '../strip.ts'
-import { $, $$, badge, depthText, dialog, esc, fact, fishMark, hm, icon, md, row, srcLine, toast } from '../ui.ts'
+import { $, $$, badge, depthText, dialog, esc, fact, fishMark, hm, icon, keepPlace, md, row, srcLine, toast } from '../ui.ts'
 import { ACCESS, POS, S, at, kindOf, nextWindow, now, pinKind, place, verdict } from './common.ts'
 import { compass } from './compass.ts'
 import { driftView } from './drift.ts'
@@ -97,7 +98,7 @@ export async function spotView(app: HTMLElement, id: string) {
   const io = new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) btn.forEach(x => { const on = x.dataset.go === e.target.id; if (on) { x.setAttribute('aria-current', 'true'); const n = x.parentElement!; n.scrollLeft = x.offsetLeft - n.clientWidth / 2 + x.offsetWidth / 2 } else x.removeAttribute('aria-current') }) }, { root: app, rootMargin: '-20% 0px -70% 0px' }); NAV.forEach(([k]) => io.observe($('#' + k, app)!))
   const st = new IntersectionObserver(e => { const on = !e[0].isIntersecting && e[0].boundingClientRect.top < 40; $('.secnav', app)?.classList.toggle('stuck', on); $('.fbar', app)?.classList.toggle('stuck', on) }, { root: app }); st.observe($('.snt', app)!)
   const hole = $('.hole', app)!.offsetHeight; stripFor(p); stage.show(true); stage.interactive(true)
-  const off = onTime((_, day) => { if (day) drawDay(); else drawTime() }); let dead = false
+  const off = onTime((_, day) => { if (day) drawDay(); else drawTime() }), offData = onData(() => { keepPlace(app, drawDay); stripFor(p); stage.pins(pinsOf(DB.points.filter(q => q.region === p.region))); if (p.pos !== 'none' && p.pos !== 'area') stage.select(p, pinKind(verdict(p))) }); let dead = false
   void stage.ready().then(() => { if (dead) return; if (!stage.pinsNow().some(x => x.id === id)) stage.pins(pinsOf(DB.points.filter(q => q.region === p.region))); stage.select(p.pos === 'none' || p.pos === 'area' ? null : p, pinKind(verdict(p))); stage.spot(p, hole, innerHeight); stage.current(true) })
-  return () => { dead = true; io.disconnect(); st.disconnect(); off(); stage.current(false); stage.select(null) }
+  return () => { dead = true; io.disconnect(); st.disconnect(); off(); offData(); stage.current(false); stage.select(null) }
 }

@@ -7,6 +7,8 @@ import { speciesName, type Point, type SpeciesId } from '../lib/types.ts'
 import { dayInfo } from '../lib/day.ts'
 import type { Verdict } from '../lib/score.ts'
 import { onTime } from '../lib/clock.ts'
+import { onData, refresh } from '../lib/live.ts'
+import { stormOf, stormText } from '../lib/storm.ts'
 import { stage, type Pin } from '../map/stage.ts'
 import { stripFor } from '../strip.ts'
 import { $, $$, WAPPEN, depthText, dialog, esc, hm, icon, toast } from '../ui.ts'
@@ -55,12 +57,12 @@ export function mapView(app: HTMLElement) {
 
   const item = (p: Point) => { const v = verdict(p), d = M.me && p.pos !== 'none' ? `${distKm(M.me, [p.lat, p.lon]).toFixed(1)}km` : ''; return `<li><a href="#/spot/${encodeURIComponent(p.id)}"><b>${esc(p.name)}</b><span class="sub">${[place(p), ACCESS[p.access], p.depthRaw ? depthText(p.depthRaw) : '', d].filter(Boolean).map(x => `<span>${esc(x)}</span>`).join('')}</span><span class="fs">${fishRow(p)}${p.pos === 'none' ? '<small>지도 위치 확인 필요</small>' : ''}</span></a>${verdictTag(v)}</li>` }
   const sorted = (a: Point[]) => { const s = (p: Point) => { const v = verdict(p); return v.score ?? (v.kind === 'ban' ? -100 : v.partial - 100) }; return M.sort === 'near' && M.me ? [...a].sort((p, q) => (p.pos === 'none' ? 1e6 : distKm(M.me!, [p.lat, p.lon])) - (q.pos === 'none' ? 1e6 : distKm(M.me!, [q.lat, q.lon]))) : M.sort === 'info' ? [...a].sort((p, q) => q.n - p.n) : [...a].map(p => [s(p), p] as const).sort((p, q) => q[0] - p[0] || q[1].n - p[1].n).map(x => x[1]) }
-  const listHtml = (a: Point[]) => {
+  const listHtml = (a: Point[], keepN = 1) => {
     more?.disconnect(); let n = 0; body.innerHTML = '<ul class="pl"></ul><div class="end"></div>'; const ul = $('.pl', body)!, add = () => { ul.insertAdjacentHTML('beforeend', a.slice(n, n + 40).map(item).join('')); n += 40; if (n >= a.length) more?.disconnect() }
     // 붙인 뒤에도 끝이 화면 안에 있으면 관찰자가 다시 알리지 않으므로, 붙일 때마다 새로 관찰한다(빠르게 내리면 목록이 중간에 멈추던 원인)
-    const end = $('.end', body)!, io = new IntersectionObserver(e => { if (!e.at(-1)!.isIntersecting) return; io.unobserve(end); add(); if (n < a.length) io.observe(end) }, { root: body, rootMargin: '400px' }); more = io; add(); if (n < a.length) io.observe(end)
+    const end = $('.end', body)!, io = new IntersectionObserver(e => { if (!e.at(-1)!.isIntersecting) return; io.unobserve(end); add(); if (n < a.length) io.observe(end) }, { root: body, rootMargin: '400px' }); more = io; do add(); while (n < Math.min(keepN, a.length)); if (n < a.length) io.observe(end)
   }
-  const drawSheet = () => {
+  const drawSheet = (keepN = 1) => {
     const p = point(M.sel)
     if (p) {
       const v = verdict(p), d = dayInfo(p, S.date), w = nextWindow(d)
@@ -73,7 +75,7 @@ export function mapView(app: HTMLElement) {
     const name = g?.length ? areaName(g) : [S.region ? regionName(S.region) : '전 지역', S.species ? speciesName(S.species) : ''].filter(Boolean).join(' ')
     head.innerHTML = `<div class="ph"><h2><span>${esc(name)}</span><em>${a.length.toLocaleString()}곳</em></h2><p>${g?.length ? '섬이나 마을까지만 확인된 자리입니다' : S.q ? `이름에 “${esc(S.q)}”가 든 곳` : off ? `지도에 ${a.length - off}곳, 목록에만 ${off}곳` : '모두 지도에 표시'}</p></div>${g?.length ? `<button class="ib act" id="un" aria-label="지역 전체 목록으로">${icon('close')}</button>` : `<button class="act lb" id="tg">${M.snap ? '접기' : '목록'}</button>`}`
     const flt = `<select id="acc" aria-label="가는 법">${[['', '가는 법 전체'], ['walk', '걸어서'], ['boat', '배로']].map(([k, n]) => `<option value="${k}" ${S.access === k ? 'selected' : ''}>${n}</option>`).join('')}</select><select id="so" aria-label="순서">${[['score', '점수순'], ['info', '정보 많은 순'], ['near', '가까운 순']].map(([k, n]) => `<option value="${k}" ${M.sort === k ? 'selected' : ''}>${n}</option>`).join('')}</select>`
-    if (a.length) { listHtml(sorted(a)); if (!g?.length) body.insertAdjacentHTML('afterbegin', `<div class="flt">${flt}</div>`) }
+    if (a.length) { listHtml(sorted(a), keepN); if (!g?.length) body.insertAdjacentHTML('afterbegin', `<div class="flt">${flt}</div>`) }
     else { const w = [S.q && '이름', S.species && '어종', S.access && '가는 법', S.region && '지역'].filter(Boolean); body.innerHTML = `<div class="empty"><h3>조건에 맞는 자리가 없습니다</h3><p>${w.length ? `${w.join(', ')} 조건을 풀어 보세요.` : ''}</p><button class="btn" id="clr">조건 모두 풀기</button></div>`; $('#clr', body)!.onclick = () => { S.q = ''; S.species = ''; S.access = ''; input.value = ''; keep(); draw(true) } }
     const tg = $('#tg', head); if (tg) tg.onclick = () => snap(M.snap ? 0 : 1); const un = $('#un', head); if (un) un.onclick = () => { M.group = ''; drawSheet() }
     const so = $<HTMLSelectElement>('#so', body); if (so) so.onchange = async () => { M.sort = so.value as Sort; if (M.sort === 'near' && !M.me) await locate(); drawSheet() }
@@ -84,9 +86,11 @@ export function mapView(app: HTMLElement) {
     list = DB.points.filter(p => matches(p, S)); if (M.sel && !list.some(p => p.id === M.sel)) { M.sel = ''; stage.select(null) } if (M.group && !groupsOf(list).some(x => x.id === M.group)) M.group = ''
     const n = (r: string) => DB.points.filter(p => matches(p, { ...S, region: r as RegionId | '' })).length
     $('.rg', app)!.innerHTML = `<button class="chip" data-r="" aria-pressed="${!S.region}">전체 <em>${n('').toLocaleString()}</em></button>${regionTabs(S.region, r => ` <em>${n(r)}</em>`)}`; $$('.sp [data-s]', app).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.s === S.species)))
-    for (const c of $$('.chips', app)) reveal(c); stage.pins(pinsOf(list)); stage.regions(REGIONS.map(r => ({ id: r.id, name: r.name, count: n(r.id) }))); drawSheet(); snap(M.snap); stripFor(anchor(list)); status(); if (move) stage.region(S.region, pad())
+    for (const c of $$('.chips', app)) reveal(c); stage.pins(pinsOf(list)); stage.regions(REGIONS.map(r => ({ id: r.id, name: r.name, count: n(r.id) }))); drawSheet(); snap(M.snap); stripFor(anchor(list)); status(); if (move) { stage.region(S.region, pad()); void refresh() }
   }
-  const status = () => { const s = dataStatus(), b = $('.stat', app)!, r0 = S.region ? list.find(p => p.region === S.region) : null, storm = r0 ? verdict(r0).reasons.filter(r => /발효 중/.test(r.text)).map(r => r.text.split(' ')[0]) : []; b.textContent = DB.sample ? '샘플 자료, 실제 값 아님' : storm.length ? `${[...new Set(storm)].join(', ')} 발효 중` : s.short; b.className = `stat ${DB.sample || storm.length ? 'bad' : s.tone}`; b.onclick = $('.logo', app)!.onclick = () => { dialog('자료 상태', dataStatus().html) } }
+  /** 새 날씨가 들어오면 보던 목록 자리를 그대로 두고 점수와 특보만 바꾼다 */
+  const fresh = () => { if (drag) return void setTimeout(() => { if (app.isConnected) fresh() }, 1000); const y = body.scrollTop, n = $$('.pl li', body).length, p = point(M.sel); stage.pins(pinsOf(list)); if (p && p.pos !== 'none') stage.select(p, pinKind(verdict(p))); drawSheet(n); body.scrollTop = y; stripFor(anchor(list)); status() }
+  const status = () => { const s = dataStatus(), b = $('.stat', app)!, storm = stormText(stormOf(DB.points.filter(p => !S.region || p.region === S.region), DB.daily?.sources.warnings.data?.items)); b.textContent = DB.sample ? '샘플 자료, 실제 값 아님' : storm || s.short; b.className = `stat ${DB.sample || storm ? 'bad' : s.tone}`; b.onclick = $('.logo', app)!.onclick = () => { dialog('자료 상태', dataStatus().html) } }
   const locate = () => new Promise<boolean>(ok => { if (!navigator.geolocation) { toast('이 브라우저는 위치를 알려 주지 않습니다'); return ok(false) } navigator.geolocation.getCurrentPosition(g => { M.me = [g.coords.latitude, g.coords.longitude]; stage.me(...M.me); ok(true) }, () => { toast('위치를 받지 못했습니다. 위치 권한을 확인하세요'); ok(false) }, { enableHighAccuracy: true, timeout: 12000 }) })
 
   app.addEventListener('click', async e => {
@@ -104,6 +108,6 @@ export function mapView(app: HTMLElement) {
     if (p && p.pos !== 'none') { stage.select(p, pinKind(verdict(p))); stage.pan(p, 12.4, pad()) } else stage.region(S.region, pad(), M.seen ? 900 : 0)
     if (!M.seen) { M.seen = true; void stage.etc() } if (M.layers.ban) void stage.ban(true); stage.mine((await all<MySpot>('spots')).map(s => ({ name: s.name, lat: s.lat, lon: s.lon })))
   })
-  const off = onTime((_, day) => { if (day) draw() }), rs = () => snap(M.snap, false); addEventListener('resize', rs)
-  return () => { off(); more?.disconnect(); removeEventListener('resize', rs); stage.current(false); stage.select(null) }
+  const off = onTime((_, day) => { if (day) draw() }), offData = onData(fresh), rs = () => snap(M.snap, false); addEventListener('resize', rs)
+  return () => { off(); offData(); more?.disconnect(); removeEventListener('resize', rs); stage.current(false); stage.select(null) }
 }

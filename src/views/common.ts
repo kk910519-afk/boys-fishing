@@ -3,6 +3,7 @@ import type { Point, Pos, SpeciesId } from '../lib/types.ts'
 import { SPECIES, speciesName } from '../lib/types.ts'
 import { judge, WARN_MAX_AGE_H, type Verdict } from '../lib/score.ts'
 import { dayInfo, type DayInfo } from '../lib/day.ts'
+import { seaAt } from '../lib/live.ts'
 import { S, today } from '../lib/pick.ts'
 import { REGIONS, regionName } from '../lib/regions.ts'
 import { esc, fishMark, md } from '../ui.ts'
@@ -45,7 +46,7 @@ export function dataStatus(): { short: string; tone: string; html: string } {
   const w = d.sources.warnings, h = w.fetchedAt ? (now() - Date.parse(w.fetchedAt)) / 3600e3 : Infinity, old = h > WARN_MAX_AGE_H
   return {
     short: old ? '예보가 오래됐습니다' : `${at(w.fetchedAt)} 예보`, tone: old ? 'bad' : '',
-    html: `${old ? '<p class="warnline">특보 자료가 오래돼 점수를 내지 않습니다. 기상청 특보를 직접 확인하세요.</p>' : ''}<table class="t"><thead><tr><th>자료</th><th>받은 시각</th></tr></thead><tbody>${Object.entries(d.sources).map(([k, s]) => `<tr><td>${LABEL[k] ?? k}<small>${esc(s.source)}</small></td><td>${s.data ? at(s.fetchedAt) : '없음'}${s.ok ? '' : `<small>${s.data ? '이번 갱신 실패, 이전 자료' : esc(s.error?.includes('인증키') ? '인증키 등록 전' : '받지 못함')}</small>`}</td></tr>`).join('')}</tbody></table>
+    html: `${old ? '<p class="warnline">특보 자료가 오래돼 점수를 내지 않습니다. 기상청 특보를 직접 확인하세요.</p>' : ''}<table class="t"><thead><tr><th>자료</th><th>받은 시각</th></tr></thead><tbody>${Object.entries(d.sources).map(([k, s]) => `<tr><td>${LABEL[k] ?? k}<small>${esc(s.source)}</small></td><td>${s.data ? at(k === 'marine' ? seaAt(S.region) : s.fetchedAt) : '없음'}${s.ok ? '' : `<small>${s.data ? '이번 갱신 실패, 이전 자료' : esc(s.error?.includes('인증키') ? '인증키 등록 전' : '받지 못함')}</small>`}</td></tr>`).join('')}</tbody></table><p class="note">바람·너울·해류는 앱을 열거나 다시 볼 때 새 값을 받습니다. 특보와 바다예보는 한 시간쯤마다 받아 두며, 더 늦어질 때도 있습니다. 출조 전에 기상청 특보를 한 번 더 확인하세요.</p>
       <h3>점수 읽는 법</h3><p>파고, 바람, 너울, 수온, 시즌, 물때를 합친 0~100점입니다. 75점부터 좋음, 55점부터 무난, 35점부터 까다로움입니다. 특보나 통제가 있으면 점수 대신 출조 금지로 표시합니다.</p>
       <h3>지도와 자료</h3><p class="cred">지형: Copernicus DEM GLO-30 © DLR·Airbus, ESA 제공. AWS Terrain Tiles(Mapzen). 바다 깊이: NOAA ETOPO 2022. 해안선·길·이름: © OpenStreetMap 기여자(ODbL). 바람·파도·해류: Open-Meteo. 포인트: 해양수산부 갯바위낚시포인트, 디낚, 낚시춘추. 예측조위·낚시금지구역: 국립해양조사원, 해양수산부. 특보·예보: 기상청. 글꼴: IBM Plex Sans KR, 함렛(OFL). 지도 엔진: MapLibre GL.</p>`,
   }

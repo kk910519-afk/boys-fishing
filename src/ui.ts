@@ -23,6 +23,8 @@ export const fact = (f: Fact | null | undefined) => (f ? `<p>${esc(f.value)}</p>
 export const row = (k: string, f: Fact | null | undefined) => `<div class="row"><dt>${k}</dt><dd>${fact(f)}</dd></div>`
 export const $ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => r.querySelector<T>(s)
 export const $$ = <T extends Element = HTMLElement>(s: string, r: ParentNode = document) => [...r.querySelectorAll<T>(s)]
+/** 새 값으로 다시 그려도 읽던 자리, 펼쳐 둔 칸, 표시한 준비물이 그대로이게 한다 */
+export function keepPlace(app: HTMLElement, draw: () => void) { const y = app.scrollTop, q = () => $$<HTMLDetailsElement>('details', app), o = q().map(d => d.open), c = new Set($$<HTMLInputElement>('input:checked', app).map(x => x.name)); draw(); const n = q(); if (n.length === o.length) n.forEach((d, i) => { d.open = o[i] }); for (const x of $$<HTMLInputElement>('input[type=checkbox]', app)) if (c.has(x.name)) x.checked = true; app.scrollTop = y }
 export function toast(t: string) { $('.toast')?.remove(); const e = document.createElement('div'); e.className = 'toast'; e.setAttribute('role', 'status'); e.textContent = t; document.body.append(e); setTimeout(() => e.remove(), 2800) }
 export function dialog(title: string, html: string) { const d = document.createElement('dialog'); d.className = 'dlg'; d.innerHTML = `<header><h2>${esc(title)}</h2><button class="ib" aria-label="닫기">${icon('close')}</button></header><div class="dlgb">${html}</div>`; document.body.append(d); d.onclose = () => d.remove(); d.onclick = e => { if (e.target === d || (e.target as Element).closest('header .ib')) d.close() }; d.showModal(); return d }
 /** 와펜: 글자 B의 두 배가 구멍찌 위아래 몸통이고, 두 구멍으로 원줄이 지난다 */

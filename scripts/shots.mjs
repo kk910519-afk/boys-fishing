@@ -3,7 +3,7 @@
 // node scripts/shots.mjs [주소] sweep 0/3       포인트 상세를 모두 열어 본다(셋으로 나눈 것 가운데 첫째)
 import fs from 'node:fs'
 import path from 'node:path'
-import { launch } from './browser.mjs'
+import { launch, quiet } from './browser.mjs'
 import { at } from './build-static.mjs'
 const U = process.argv[2] ?? 'http://localhost:4173/', SWEEP = process.argv[3] === 'sweep' ? process.argv[4].split('/').map(Number) : null, OUT = SWEEP ? '' : process.argv[3] ?? at('.shots'); if (OUT) fs.mkdirSync(OUT, { recursive: true })
 const pts = JSON.parse(fs.readFileSync(at('public/data/points.json')))
@@ -25,7 +25,7 @@ export const audit = () => {
   const seen = new Set(); for (const e of T) { let b = e, bg; while (b) { if (getComputedStyle(b).backgroundImage !== 'none') break; const c = rgb(getComputedStyle(b).backgroundColor); if (c.length && (c[3] === undefined || c[3] > 0.6)) { bg = c; break } b = b.parentElement } if (!bg ) continue; if (e.matches(':disabled') || e.closest('.st-sea,.wc,.col')) continue; const f = rgb(getComputedStyle(e).color), a = lum(f), z = lum(bg), k = (Math.max(a, z) + 0.05) / (Math.min(a, z) + 0.05); if (k < 4.5) { const n = `대비 ${k.toFixed(1)} ${e.className || e.tagName}`; if (!seen.has(n)) { seen.add(n); bad.push(n + ': ' + e.textContent.trim().slice(0, 16)) } } }
   return bad
 }
-const open = async (b, mode, w = 390) => { const c = await b.newContext({ viewport: { width: w, height: 844 }, deviceScaleFactor: SWEEP ? 1 : 2, hasTouch: true, isMobile: true, reducedMotion: 'reduce', locale: 'ko-KR', timezoneId: 'Asia/Seoul' }); await c.addInitScript(m => localStorage.setItem('bf.theme', m), mode); const p = await c.newPage(), E = []; p.on('console', m => { if (/error|warning/.test(m.type()) && !/GPU stall|GL Driver/.test(m.text())) E.push(m.text().slice(0, 200)) }); p.on('pageerror', e => E.push(String(e))); p.on('response', r => { if (r.status() >= 400) E.push(`${r.status()} ${r.url()}`) }); await p.goto(U + '#/map'); await p.waitForSelector('.shh h2'); await p.evaluate(() => document.fonts.ready); return { c, p, E } }
+const open = async (b, mode, w = 390) => { const c = await b.newContext({ viewport: { width: w, height: 844 }, deviceScaleFactor: SWEEP ? 1 : 2, hasTouch: true, isMobile: true, reducedMotion: 'reduce', locale: 'ko-KR', timezoneId: 'Asia/Seoul' }); await quiet(c); await c.addInitScript(m => localStorage.setItem('bf.theme', m), mode); const p = await c.newPage(), E = []; p.on('console', m => { if (/error|warning/.test(m.type()) && !/GPU stall|GL Driver/.test(m.text())) E.push(m.text().slice(0, 200)) }); p.on('pageerror', e => E.push(String(e))); p.on('response', r => { if (r.status() >= 400) E.push(`${r.status()} ${r.url()}`) }); await p.goto(U + '#/map'); await p.waitForSelector('.shh h2'); await p.evaluate(() => document.fonts.ready); return { c, p, E } }
 const b = await launch(); let total = 0, errs = 0, seen = 0
 const end = async msg => { console.log(msg); process.exitCode = total + errs ? 1 : 0; await Promise.race([b.close(), new Promise(r => setTimeout(r, 4000))]); process.exit() }
 if (SWEEP) {

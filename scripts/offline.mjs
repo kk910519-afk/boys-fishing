@@ -1,7 +1,7 @@
 // 서비스워커가 앱과 지형을 받아 둔 뒤 네트워크를 끊고 다시 여는 시험. node scripts/offline.mjs [주소]
-import { launch } from './browser.mjs'
+import { launch, quiet } from './browser.mjs'
 const U = process.argv[2] ?? 'http://localhost:4173/', ID = '4', b = await launch(), c = await b.newContext({ viewport: { width: 390, height: 844 }, locale: 'ko-KR', timezoneId: 'Asia/Seoul', reducedMotion: 'reduce' }), p = await c.newPage(), E = []
-p.on('pageerror', e => E.push(String(e))); const ok = (n, v) => { console.log(v ? '통과' : '실패', n); if (!v) process.exitCode = 1 }, w = ms => p.waitForTimeout(ms)
+await quiet(c); p.on('pageerror', e => E.push(String(e))); const ok = (n, v) => { console.log(v ? '통과' : '실패', n); if (!v) process.exitCode = 1 }, w = ms => p.waitForTimeout(ms)
 await p.goto(U + '#/spot/' + ID); await p.waitForSelector('.spot h1'); await p.click('#sv'); await p.evaluate(() => navigator.serviceWorker.ready)
 let geo = 0; for (let i = 0; i < 90 && geo < 14; i++) { await w(500); geo = await p.evaluate(async () => { const g = (await caches.keys()).find(x => x.startsWith('bf-geo')); return navigator.serviceWorker.controller && g ? (await (await caches.open(g)).keys()).length : 0 }) }
 const n = await p.evaluate(async () => { const o = {}; for (const x of await caches.keys()) o[x.replace(/-[0-9a-f]{12}$/, '')] = (await (await caches.open(x)).keys()).length; return o }); ok(`캐시 ${JSON.stringify(n)}`, n.bf > 20 && n['bf-geo'] >= 14)

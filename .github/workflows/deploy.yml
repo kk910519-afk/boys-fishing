@@ -2,12 +2,23 @@ name: 자료 갱신과 배포
 on:
   push: { branches: [main] }
   workflow_dispatch:
-  # 한국 시각 05:17, 11:17, 17:17, 23:17. 특보 자료는 12시간이 지나면 앱이 판단을 보류하므로 하루 네 번 받는다
-  schedule: [{ cron: '17 2,8,14,20 * * *' }]
+  # 특보를 한 시간마다 새로 받는다. GitHub 예약은 몇 시간씩 늦거나 빠지는 일이 있어 20분마다 부르고,
+  # check가 배포본의 특보를 받은 지 45분이 지났을 때만 나머지를 돌린다(scripts/due.mjs)
+  schedule: [{ cron: '7,27,47 * * * *' }]
 permissions: { contents: write, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: false }
 jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs: { run: '${{ steps.due.outputs.run }}' }
+    steps:
+      - uses: actions/checkout@v4
+      - id: due
+        run: node scripts/due.mjs
   build:
+    needs: check
+    if: needs.check.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 25
     environment: { name: github-pages, url: '${{ steps.deploy.outputs.page_url }}' }
@@ -22,7 +33,7 @@ jobs:
           curl -fsS -m 60 "https://${GITHUB_REPOSITORY_OWNER}.github.io/${GITHUB_REPOSITORY#*/}/data/now.json" -o /tmp/d.json || true
           node -e "const fs=require('fs');try{const a=JSON.parse(fs.readFileSync('/tmp/d.json')),b=JSON.parse(fs.readFileSync('data/daily/daily.json'));if(a.sources&&a.generatedAt>b.generatedAt){fs.copyFileSync('/tmp/d.json','data/daily/daily.json');console.log('이어받음',a.generatedAt)}else console.log('저장소 자료 사용',b.generatedAt)}catch(e){console.log('저장소 자료 사용:',e.message)}"
       - run: node scripts/build-static.mjs
-      - name: 매일 자료 받기
+      - name: 자료 받기
         run: node scripts/fetch-daily.mjs || echo "::warning::자료 갱신 실패. 이전 자료로 배포합니다"
         env: { DATA_GO_KR_KEY: '${{ secrets.DATA_GO_KR_KEY }}' }
       - run: npm test
@@ -30,9 +41,10 @@ jobs:
       - run: node scripts/scan-keys.mjs
         env: { DATA_GO_KR_KEY: '${{ secrets.DATA_GO_KR_KEY }}' }
       - name: 하루 한 번 자료를 저장소에 남기기
-        if: github.event_name == 'schedule' && github.event.schedule != '' && github.ref == 'refs/heads/main'
+        if: github.event_name == 'schedule' && github.ref == 'refs/heads/main'
         run: |
-          [ "$(date -u +%H)" -ge 20 ] || exit 0
+          git show HEAD:data/daily/daily.json > /tmp/head.json || true
+          node -e "import('./scripts/due.mjs').then(m=>{let g;try{g=JSON.parse(require('fs').readFileSync('/tmp/head.json')).generatedAt}catch{}process.exit(m.saveToday(g)?0:1)})" || exit 0
           git config user.name github-actions; git config user.email github-actions@users.noreply.github.com
           git add data/daily/daily.json && git commit -m "자료 $(TZ=Asia/Seoul date +%F)" && git push || true
       - uses: actions/upload-pages-artifact@v3

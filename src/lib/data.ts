@@ -3,10 +3,12 @@ import type { TideStation } from './tide.ts'
 import type { RegionId } from './regions.ts'
 export const DB = { points: [] as Point[], etc: [] as Point[], stations: [] as TideStation[], ban: [] as { id: string; name: string; date: string; rings: [number, number][][] }[], daily: null as Daily | null, regs: null as unknown as Regs, guide: null as Guide | null, sample: false }
 const load = async <T>(n: string): Promise<T> => { const r = await fetch(`./data/${n}`); if (!r.ok) throw new Error(`${n} ${r.status}`); return r.json() }
+/** 서버가 받아 둔 특보·예보. 휴대폰에 남은 옛 응답 대신 늘 새로 묻는다 */
+export const loadNow = async (): Promise<Daily | null> => { const r = await fetch('./data/now.json', { cache: 'no-cache' }); if (!r.ok) throw new Error(`now.json ${r.status}`); return r.json() }
 const byId = new Map<string, Point>()
 export async function loadAll() {
   DB.sample = new URLSearchParams(location.search).has('sample')
-  const [points, stations, regs, guide, daily] = await Promise.all([load<Point[]>('points.json'), load<TideStation[]>('stations.json'), load<Regs>('regs.json'), load<Guide>('guide.json').catch(() => null), load<Daily>('now.json').catch(() => null)])
+  const [points, stations, regs, guide, daily] = await Promise.all([load<Point[]>('points.json'), load<TideStation[]>('stations.json'), load<Regs>('regs.json'), load<Guide>('guide.json').catch(() => null), loadNow().catch(() => null)])
   Object.assign(DB, { points, stations, regs, guide, daily }); for (const p of points) byId.set(p.id, p)
   if (DB.sample) { const s = await load<Daily>('sample.json'); DB.daily = { ...(DB.daily ?? s), sample: true, sources: { ...(DB.daily?.sources ?? s.sources), ...s.sources } } }
 }

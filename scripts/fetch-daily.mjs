@@ -1,4 +1,5 @@
-// 매일 자료를 받아 data/daily/daily.json을 만든다. 실패한 항목은 이전 자료와 기준 시각을 그대로 둔다.
+// 바뀌는 자료를 받아 data/daily/daily.json을 만든다. 실패한 항목은 이전 자료와 기준 시각을 그대로 둔다.
+// 특보·바다예보·부이는 부를 때마다 받고, 천천히 바뀌는 자료는 KEEP_H 시간이 지난 것만 다시 받는다.
 // 키는 환경변수 DATA_GO_KR_KEY(또는 .env)에서만 읽고, 결과 파일과 로그에 절대 쓰지 않는다.
 import fs from 'node:fs'
 import { at } from './build-static.mjs'
@@ -6,6 +7,7 @@ import { parseWarningText, warningsFromHtml } from '../src/lib/warnings.ts'
 import { DIR16, distKm } from '../src/lib/geo.ts'
 import { kstYmd } from '../src/lib/tide.ts'
 import { REGIONS } from '../src/lib/regions.ts'
+import { cellsOf, marineUrls, parseMarine } from '../src/lib/marine.ts'
 
 if (fs.existsSync(at('.env'))) for (const l of fs.readFileSync(at('.env'), 'utf8').split(/\r?\n/)) { const m = l.match(/^([A-Z_]+)=(.*)$/); if (m && !process.env[m[1]]) process.env[m[1]] = m[2].trim() }
 const KEY = process.env.DATA_GO_KR_KEY || ''
@@ -69,48 +71,25 @@ export const parseCurrent = items => items.map(i => ({ t: Date.parse(kst(i.predc
 
 /** 가진 1시간 값과 새로 받은 하루치가 같은지. 시각은 1분, 높이는 0.5cm까지 같다고 본다 */
 export const sameTide = (o, v, i) => Math.abs(v[0][0] - (o.t0 + i * 36e5)) <= 6e4 && v.every((x, k) => o.h[i + k] === undefined || Math.abs(x[1] - o.h[i + k]) <= 0.5)
-/** 포인트가 있는 바다 격자(1/12도, 약 8km)와 그 이웃 칸. 모든 자리가 값을 갖고 지도에 해류를 그릴 수 있다 */
-export function cellsOf(points) {
-  const K = 12, m = new Map()
-  for (const p of points) if (p.region && p.pos !== 'none') { const i = Math.floor(p.lat * K), j = Math.floor(p.lon * K); for (let a = -1; a <= 1; a++) for (let b = -1; b <= 1; b++) m.set(`${i + a},${j + b}`, [(i + a + .5) / K, (j + b + .5) / K]) }
-  return [...m.values()]
-}
+/** 특보·바다예보·부이를 뺀 자료를 다시 받는 간격(시간). 하루 네다섯 번이면 되고, 호출 한도와 조사원 서버 부담도 줄인다 */
+const KEEP_H = 5
+/** 지난번에 제대로 받았고 아직 정한 시간 안이면 그대로 쓴다 */
+export const keepFor = (p, h, now = Date.now()) => !!(h && p?.ok && p.data && p.fetchedAt && now - Date.parse(p.fetchedAt) < h * 36e5)
 async function main() {
   const now = new Date(), today = kstYmd(+now), OUT = at('data/daily/daily.json')
   const prev = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT)) : { sources: {} }, S = {}
-  const run = async (id, meta, fn) => {
+  const run = async (id, meta, fn, h = 0) => {
+    if (keepFor(prev.sources[id], h)) { S[id] = prev.sources[id]; return console.log(`그대로 ${id}: ${S[id].fetchedAt}에 받음`) }
     try { const data = await fn(); S[id] = { ...meta, ok: true, fetchedAt: new Date().toISOString(), data }; console.log(`받음   ${id}`) }
     catch (e) { const p = prev.sources[id]; S[id] = { ...meta, ...(p?.data ? { source: p.source, url: p.url, grade: p.grade } : {}), ok: false, error: hide(e.message).slice(0, 200), failedAt: new Date().toISOString(), fetchedAt: p?.fetchedAt ?? null, data: p?.data ?? null }; console.log(`실패   ${id}: ${S[id].error} → ${p?.data ? '이전 자료 유지 ' + p.fetchedAt : '자료 없음'}`) }
   }
   const need = () => { if (!KEY) throw new Error('공공데이터포털 인증키가 등록되지 않음') }
-  await run('warnings', { source: '기상청 기상특보 발효현황', url: `${WEB}/special-report/overall.do`, grade: 'A' }, async () => {
-    if (KEY) try {
-      const it = (await api('1360000/WthrWrnInfoService/getPwnStatus', { pageNo: 1, numOfRows: 10, dataType: 'JSON' }))[0]
-      if (it?.t6) { const f = s => { const x = String(s ?? ''); return x.length >= 12 ? `${x.slice(0, 4)}-${x.slice(4, 6)}-${x.slice(6, 8)}T${x.slice(8, 10)}:${x.slice(10, 12)}:00+09:00` : null }; const items = parseWarningText(it.t6); if (items.length || /없\s*음/.test(it.t6)) return { announced: f(it.tmFc), effective: f(it.tmEf), items, preliminary: String(it.t7 ?? '').split('\n').map(x => x.trim()).filter(x => x && !/없\s*음/.test(x)) } }
-    } catch (e) { console.log('특보 API 실패, 날씨누리로 대체:', hide(e.message)) }
-    const w = warningsFromHtml(await get(`${WEB}/wnuri-fct2021/weather/warning.do`)); if (!w) throw new Error('특보 문구를 해석하지 못함'); return w
-  })
-  const SEA = { jeju: ['12B30000', '12B30100', ''], chuja: ['12B10000', '12B10200', ''], ulleung: ['12C20000', '12C20200', ''], yeosu: ['12B10000', '12B10100', ''], namhae: ['12B20000', '12B20100', '12B20101'], geoje: ['12B20000', '12B20100', '12B20104'] }
-  const EXPECT = { jeju: '제주도앞바다', chuja: '남해서부서쪽먼바다', ulleung: '동해중부안쪽먼바다', yeosu: '남해서부앞바다', namhae: '경남서부남해앞바다', geoje: '거제시동부앞바다' }
-  await run('sea', { source: '기상청 해상 단기예보', url: `${WEB}/forecast/ocean/short-term.do`, grade: 'A' }, async () => {
-    const o = {}; for (const [k, [a, b, c]] of Object.entries(SEA)) { const r = parseSea(await get(`${WEB}/wnuri-sfct/today/short-term.do?topArea=${a}&midArea=${b}&btmArea=${c}&unit=m/s`), today); if (r.zone !== EXPECT[k]) throw new Error(`${k} 예보 구역이 ${r.zone}로 바뀜`); o[k] = r } return o
-  })
-  await run('buoys', { source: '기상청 해양기상부이 관측', url: `${WEB}/ocean/we-fax/we-fax01.do`, grade: 'A' }, async () => {
-    const m = new Map(); for (const [a, b] of [['12B10000', '12B10200'], ['12B20000', '12B20100'], ['12B30000', '12B30100'], ['12C20000', '12C20200']]) for (const x of parseBuoys(await get(`${WEB}/wnuri-sfct/today/near-obs.do?topArea=${a}&midArea=${b}`))) if (!m.has(x.name)) m.set(x.name, x)
-    if (!m.size) throw new Error('부이 관측값 없음'); return [...m.values()]
-  })
   const points = JSON.parse(fs.readFileSync(at('public/data/points.json'))), cells = cellsOf(points)
   await run('marine', { source: 'Open-Meteo 해양·기상 모델(CC BY 4.0)', url: 'https://open-meteo.com/en/docs/marine-weather-api', grade: 'C' }, async () => {
-    const pick = a => a.filter((_, i) => i % 3 === 0), r1 = a => pick(a).map(x => x === null ? null : Math.round(x * 10) / 10), r0 = a => pick(a).map(x => x === null ? null : Math.round(x)), out = []; let t0 = 0
-    for (let k = 0; k < cells.length; k += 60) {
-      const L = cells.slice(k, k + 60), q = `latitude=${L.map(p => p[0].toFixed(3))}&longitude=${L.map(p => p[1].toFixed(3))}&timezone=Asia%2FSeoul&forecast_days=7&cell_selection=sea`
-      const [w, s] = (await Promise.all([get(`https://api.open-meteo.com/v1/forecast?${q}&hourly=wind_speed_10m,wind_direction_10m,wind_gusts_10m&wind_speed_unit=ms`), get(`https://marine-api.open-meteo.com/v1/marine?${q}&hourly=wave_height,swell_wave_height,swell_wave_period,swell_wave_direction,sea_surface_temperature,ocean_current_velocity,ocean_current_direction`)])).map(JSON.parse)
-      t0 = Date.parse(w[0].hourly.time[0] + ':00+09:00')
-      L.forEach((p, i) => { const a = w[i].hourly, b = s[i].hourly; if (!b.wave_height.some(x => x !== null)) return; out.push({ lat: +p[0].toFixed(3), lon: +p[1].toFixed(3), ws: r1(a.wind_speed_10m), wd: r0(a.wind_direction_10m), gust: r1(a.wind_gusts_10m), wave: r1(b.wave_height), swell: r1(b.swell_wave_height), period: r1(b.swell_wave_period), sdir: r0(b.swell_wave_direction), sst: r1(b.sea_surface_temperature), cv: b.ocean_current_velocity.slice(0, 96).map(x => x === null ? null : Math.round(x / 3.6 * 100) / 100), cd: b.ocean_current_direction.slice(0, 96) }) })
-      await sleep(400)
-    }
+    const out = []; let t0 = 0
+    for (let k = 0; k < cells.length; k += 60) { const L = cells.slice(k, k + 60), [w, x] = (await Promise.all(marineUrls(L).map(u => get(u)))).map(JSON.parse), m = parseMarine(w, x, L); t0 = m.t0; out.push(...m.cells); await sleep(400) }
     if (!out.length) throw new Error('해양모델 값 없음'); console.log(`       바다 격자 ${out.length}/${cells.length}칸`); return { t0, stepH: 3, cells: out }
-  })
+  }, KEEP_H)
   await run('tidePoint', { source: '국립해양조사원 예측조위(해양수산부 무인도서종합정보 공개 화면)', url: 'https://uii.mof.go.kr/UII/mn/map/view.do', grade: 'A' }, async () => {
     const near = JSON.parse(fs.readFileSync(at('data/static/tide-points.json'))), old = prev.sources.tidePoint?.data?.series ?? {}, series = {}, t0 = Date.parse(today + 'T00:00:00+09:00') - 864e5, N = 10, miss = [], changed = [], until = Date.now() + 8 * 6e4; let asked = 0
     for (const u of new Set(Object.values(near).map(x => x.uii))) {
@@ -137,15 +116,15 @@ async function main() {
       series[u] = { name, base, t0: t0 + off, h }
     }
     console.log(`       예측조위 ${Object.keys(series).length}지점, 새로 받은 날 ${asked}${changed.length ? `, 조사원 값이 바뀐 지점 ${changed.join(' / ')}` : ''}${miss.length ? `, 받지 못함 ${miss.join(' / ')}` : ''}`); if (!Object.keys(series).length) throw new Error(miss[0]); return { series, near }
-  })
+  }, KEEP_H)
   // 아래는 인증키가 있어야 받는다(바다낚시지수는 없으면 공개 화면 값으로 대신한다)
   const st = [...new Set(points.map(p => p.station))], days = n => Array.from({ length: n }, (_, i) => kstYmd(+now + i * 864e5).replace(/-/g, ''))
   await run('tides', { source: '국립해양조사원 조석예보(고·저조) 15156018', url: 'https://www.data.go.kr/data/15156018/openapi.do', grade: 'A' }, async () => {
     need(); const o = {}; for (const c of st) { const m = new Map(); for (const d of days(10)) for (const x of parseTideHL(await api('1192136/tideFcstHghLw/GetTideFcstHghLwApiService', { pageNo: 1, numOfRows: 50, type: 'json', obsCode: c, reqDate: d }))) m.set(x.t, x); if (m.size) o[c] = [...m.values()].sort((a, b) => a.t - b.t) } if (!Object.keys(o).length) throw new Error('고·저조 값 없음'); return o
-  })
+  }, KEEP_H)
   await run('tideSeries', { source: '국립해양조사원 조석예보(시계열) 15156022', url: 'https://www.data.go.kr/data/15156022/openapi.do', grade: 'A' }, async () => {
     need(); const o = {}; for (const c of st) { const a = []; for (const d of days(3)) for (const x of await api('1192136/tideFcstTime/GetTideFcstTimeApiService', { pageNo: 1, numOfRows: 300, type: 'json', obsCode: c, reqDate: d, min: 30 })) a.push([Date.parse(kst(x.predcDt)), +x.tdlvHgt]); if (a.length) o[c] = a } if (!Object.keys(o).length) throw new Error('조위 시계열 없음'); return o
-  })
+  }, KEEP_H)
   await run('currents', { source: '국립해양조사원 조류예보(시계열) 15156024', url: 'https://www.data.go.kr/data/15156024/openapi.do', grade: 'A' }, async () => {
     need(); const cache = prev.sources.currents?.data?.stations ?? {}, list = JSON.parse(fs.readFileSync(at('data/static/current-stations.json'))), stations = { ...cache }, q = (c, d) => api('1192136/crntFcstTime/GetCrntFcstTimeApiService', { pageNo: 1, numOfRows: 300, type: 'json', obsCode: c, reqDate: d, min: 60 })
     for (const s of list) if (!stations[s.code]) { const it = (await q(s.code, days(1)[0]))[0]; if (it) stations[s.code] = { name: it.obsvtrNm ?? s.name, lat: +it.lat, lon: +it.lot } }
@@ -153,18 +132,36 @@ async function main() {
     for (const p of points) { const [d, c] = Object.entries(stations).map(([c, s]) => [distKm([p.lat, p.lon], [s.lat, s.lon]), c]).sort((a, b) => a[0] - b[0])[0] ?? []; if (c && d < 15) { near[p.id] = { code: c, km: +d.toFixed(1) }; need1.add(c) } }
     for (const c of need1) { series[c] = []; for (const d2 of days(3)) series[c].push(...parseCurrent(await q(c, d2)).map(x => [x.t, x.dir, x.cms])) }
     if (!Object.keys(series).length) throw new Error('조류 값 없음'); return { stations, series, near }
-  })
+  }, KEEP_H)
   await run('depth', { source: '국립해양조사원 수심 150m 격자 15142498(평균해면 기준)', url: 'https://www.data.go.kr/data/15142498/openapi.do', grade: 'A' }, async () => {
     need(); const o = { ...(prev.sources.depth?.data ?? {}) }
     let n = 0; for (const p of points.filter(p => /official|exact|side/.test(p.pos))) { if (o[p.id]) continue; if (++n > 400) break; // 하루 호출 한도를 넘지 않게 나눠 받는다(한 번 받으면 바뀌지 않는다)
       const it = await api('1192136/waterDepth/GetWaterDepthApiService', { type: 'json', ymin: p.lat - 0.004, ymax: p.lat + 0.004, xmin: p.lon - 0.005, xmax: p.lon + 0.005, pageNo: 1, numOfRows: 300 }); const g = it.map(i => ({ m: Math.abs(+i.dpwt), lat: +i.lat, lon: +i.lot })).filter(x => x.m > 0).map(x => ({ ...x, km: distKm([p.lat, p.lon], [x.lat, x.lon]) })).sort((a, b) => a.km - b.km); if (g[0]) o[p.id] = { near: { ...g[0], km: +g[0].km.toFixed(2) }, grid: g.slice(0, 25).map(x => [x.lat, x.lon, x.m]) } }
     if (!Object.keys(o).length) throw new Error('수심 값 없음'); return o
-  })
+  }, KEEP_H)
   await run('fishingIndex', { source: '국립해양조사원 바다낚시지수(갯바위) 15142486', url: 'https://www.data.go.kr/data/15142486/openapi.do', grade: 'A' }, async () => {
     if (!KEY) { const a = []; for (const d of [0, 1, 2]) { a.push(...parseIndexLayer(await uii('marineForecastLayer', { type: 'FISHING', mode: 'ROCK', date: kstYmd(+now + d * 864e5) }))); await sleep(500) } if (!a.length) throw new Error('낚시지수 없음'); return a }
     const a = []; for (let pg = 1; pg < 20; pg++) { const it = await api('1192136/fcstFishingv2/GetFcstFishingApiServicev2', { type: 'json', gubun: '갯바위', pageNo: pg, numOfRows: 300 }); a.push(...it.map(i => ({ place: i.seafsPstnNm, lat: +i.lat, lon: +i.lot, date: i.predcYmd, half: i.predcNoonSeCd, fish: i.seafsTgfshNm, index: i.totalIndex, cur: i.maxCrsp == null ? null : [+i.minCrsp, +i.maxCrsp], wt: i.maxWtem == null ? null : [+i.minWtem, +i.maxWtem] }))); if (it.length < 300) break } if (!a.length) throw new Error('낚시지수 없음'); return a
+  }, KEEP_H)
+  // 특보는 맨 나중에 받는다. 예측조위를 받는 데 몇 분 걸리는 날에도 배포할 때 새것이게 한다
+  await run('warnings', { source: '기상청 기상특보 발효현황', url: `${WEB}/special-report/overall.do`, grade: 'A' }, async () => {
+    if (KEY) try {
+      const it = (await api('1360000/WthrWrnInfoService/getPwnStatus', { pageNo: 1, numOfRows: 10, dataType: 'JSON' }))[0]
+      if (it?.t6) { const f = s => { const x = String(s ?? ''); return x.length >= 12 ? `${x.slice(0, 4)}-${x.slice(4, 6)}-${x.slice(6, 8)}T${x.slice(8, 10)}:${x.slice(10, 12)}:00+09:00` : null }; const items = parseWarningText(it.t6); if (items.length || /없\s*음/.test(it.t6)) return { announced: f(it.tmFc), effective: f(it.tmEf), items, preliminary: String(it.t7 ?? '').split('\n').map(x => x.trim()).filter(x => x && !/없\s*음/.test(x)) } }
+    } catch (e) { console.log('특보 API 실패, 날씨누리로 대체:', hide(e.message)) }
+    const w = warningsFromHtml(await get(`${WEB}/wnuri-fct2021/weather/warning.do`)); if (!w) throw new Error('특보 문구를 해석하지 못함'); return w
   })
-  const out = { generatedAt: now.toISOString(), sources: S }, s = JSON.stringify(out)
+  const SEA = { jeju: ['12B30000', '12B30100', ''], chuja: ['12B10000', '12B10200', ''], ulleung: ['12C20000', '12C20200', ''], yeosu: ['12B10000', '12B10100', ''], namhae: ['12B20000', '12B20100', '12B20101'], geoje: ['12B20000', '12B20100', '12B20104'] }
+  const EXPECT = { jeju: '제주도앞바다', chuja: '남해서부서쪽먼바다', ulleung: '동해중부안쪽먼바다', yeosu: '남해서부앞바다', namhae: '경남서부남해앞바다', geoje: '거제시동부앞바다' }
+  await run('sea', { source: '기상청 해상 단기예보', url: `${WEB}/forecast/ocean/short-term.do`, grade: 'A' }, async () => {
+    const o = {}; for (const [k, [a, b, c]] of Object.entries(SEA)) { const r = parseSea(await get(`${WEB}/wnuri-sfct/today/short-term.do?topArea=${a}&midArea=${b}&btmArea=${c}&unit=m/s`), today); if (r.zone !== EXPECT[k]) throw new Error(`${k} 예보 구역이 ${r.zone}로 바뀜`); o[k] = r } return o
+  })
+  await run('buoys', { source: '기상청 해양기상부이 관측', url: `${WEB}/ocean/we-fax/we-fax01.do`, grade: 'A' }, async () => {
+    const m = new Map(); for (const [a, b] of [['12B10000', '12B10200'], ['12B20000', '12B20100'], ['12B30000', '12B30100'], ['12C20000', '12C20200']]) for (const x of parseBuoys(await get(`${WEB}/wnuri-sfct/today/near-obs.do?topArea=${a}&midArea=${b}`))) if (!m.has(x.name)) m.set(x.name, x)
+    if (!m.size) throw new Error('부이 관측값 없음'); return [...m.values()]
+  })
+  const ORDER = ['warnings', 'sea', 'buoys', 'marine', 'tidePoint', 'tides', 'tideSeries', 'currents', 'depth', 'fishingIndex']
+  const out = { generatedAt: now.toISOString(), sources: Object.fromEntries(ORDER.map(k => [k, S[k]])) }, s = JSON.stringify(out)
   if (KEY && (s.includes(KEY) || s.includes(encodeURIComponent(KEY)))) throw new Error('결과에 키가 섞여 저장하지 않음')
   fs.mkdirSync(at('data/daily'), { recursive: true }); fs.writeFileSync(OUT, s); fs.copyFileSync(OUT, at('public/data/now.json'))
   const ok = Object.values(S).filter(x => x.ok).length; console.log(`\n${today} 갱신: ${ok}/${Object.keys(S).length} 성공, ${(s.length / 1024).toFixed(0)}KB`)

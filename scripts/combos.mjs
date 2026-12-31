@@ -1,7 +1,7 @@
 // 실제 앱에서 지역 × 어종 × 가는 법 단추를 모두 눌러, 자료에 있는 자리가 목록과 지도에 빠짐없이 나오는지 본다.
 // node scripts/combos.mjs [주소] [지역 id,…]   기대값은 앱의 필터를 쓰지 않고 자료 파일에서 따로 센다.
 import fs from 'node:fs'
-import { launch } from './browser.mjs'
+import { launch, quiet } from './browser.mjs'
 import { at } from './build-static.mjs'
 const U = process.argv[2] ?? 'http://localhost:4173/', R = ['jeju', 'chuja', 'ulleung', 'yeosu', 'namhae', 'geoje'], ONLY = process.argv[3]?.split(',') ?? ['', ...R], SP = ['', 'gamseong', 'bengeo', 'ginkkori', 'chamdom', 'doldom'], AC = ['', 'walk', 'boat']
 const J = f => JSON.parse(fs.readFileSync(at('public/data/' + f))), pts = J('points.json'), det = Object.assign({}, ...R.map(r => J(`detail-${r}.json`)))
@@ -9,7 +9,7 @@ const J = f => JSON.parse(fs.readFileSync(at('public/data/' + f))), pts = J('poi
 const W = { gamseong: /감성돔/, bengeo: /(?<!긴꼬리)벵에돔|뱅[어에]돔/, ginkkori: /긴꼬리/, chamdom: /참돔/, doldom: /돌돔/ }
 const has = (p, s) => p.species.includes(s) || det[p.id].rec.some(r => r.id === s) || p.fish.some(f => W[s].test(f.fish))
 const want = (r, s, a) => pts.filter(p => (!r || p.region === r) && (!s || has(p, s)) && (!a || p.access === a || p.access === 'both')).map(p => p.id)
-const b = await launch(), p = await (await b.newContext({ viewport: { width: 390, height: 844 }, locale: 'ko-KR', timezoneId: 'Asia/Seoul', reducedMotion: 'reduce' })).newPage(), E = []; p.on('pageerror', e => E.push(String(e)))
+const b = await launch(), c = await b.newContext({ viewport: { width: 390, height: 844 }, locale: 'ko-KR', timezoneId: 'Asia/Seoul', reducedMotion: 'reduce' }), p = await c.newPage(), E = []; await quiet(c); p.on('pageerror', e => E.push(String(e)))
 await p.goto(U + '#/map'); await p.waitForSelector('.shh h2'); await p.waitForFunction(() => window.__map?.isStyleLoaded?.(), null, { timeout: 60000 }).catch(() => {})
 await p.evaluate(() => document.querySelector('.grab').dispatchEvent(new KeyboardEvent('keydown', { key: 'Enter', bubbles: true })))
 let n = 0, bad = 0, zero = []; const rows = {}

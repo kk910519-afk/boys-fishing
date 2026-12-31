@@ -2,12 +2,14 @@ import { DB, details } from '../lib/data.ts'
 import { matches } from '../lib/find.ts'
 import { dayInfo, type DayInfo } from '../lib/day.ts'
 import { onTime, setDay } from '../lib/clock.ts'
+import { onData, refresh } from '../lib/live.ts'
+import { stormOf } from '../lib/storm.ts'
 import { regionName, type RegionId } from '../lib/regions.ts'
 import { isClosed, type Verdict } from '../lib/score.ts'
 import { speciesName, type Point, type SpeciesId, type Spot } from '../lib/types.ts'
 import { stage } from '../map/stage.ts'
 import { stripFor } from '../strip.ts'
-import { $, $$, depthText, esc, eun, hm, md, row } from '../ui.ts'
+import { $, $$, depthText, esc, eun, hm, keepPlace, md, row } from '../ui.ts'
 import { ACCESS, S, addDays, keep, kindOf, nextWindow, place, regionTabs, reveal, speciesTabs, today, verdict, verdictTag } from './common.ts'
 import { pageHead } from './chrome.ts'
 import { g } from './species.ts'
@@ -35,7 +37,7 @@ export function planView(app: HTMLElement) {
   const run = () => {
     if (isClosed(DB.regs, sp, S.date)) { out.innerHTML = `<div class="stop"><div><h2>${speciesName(sp)} 금어기</h2><p>${esc(DB.regs.species[sp].text)}. ${esc(DB.regs.law.name)} 별표 1. 다른 어종을 고르면 계획을 다시 짭니다.</p></div></div>`; return }
     const { ok, banned, total } = choose(S.date, S.region, sp, S.access), bl = banned.length ? `<details class="fold"><summary>금지라서 뺀 곳 ${banned.length}곳</summary><ul class="bl">${banned.slice(0, 40).map(b => `<li><a href="#/spot/${encodeURIComponent(b.p.id)}">${esc(b.p.name)}</a><small>${esc(b.v.reasons[0].text)}</small></li>`).join('')}${banned.length > 40 ? `<li><small>외 ${banned.length - 40}곳은 지도 목록에서 볼 수 있습니다</small></li>` : ''}</ul></details>` : ''
-    if (!ok.length) { const w = banned.find(b => b.v.reasons.some(r => /발효 중/.test(r.text))); out.innerHTML = w ? `<div class="stop"><div><h2>출조 금지</h2>${w.v.reasons.map(r => `<p>${esc(r.text)}<small>${esc(r.src)}</small></p>`).join('')}</div></div>${bestDay()}${bl}` : `<div class="empty"><h2>갈 만한 자리가 없습니다</h2><p>${esc(regionName(S.region || null))}에서 ${speciesName(sp)} 기록이 있는 자리가 없습니다. 어종이나 지역을 바꿔 보세요.</p></div>${bl}`; return }
+    if (!ok.length) { const w = banned.find(b => b.v.reasons.some(r => /발효 중/.test(r.text))); out.innerHTML = w ? `<div class="stop"><div><h2>출조 금지</h2>${stormOf(DB.points.filter(p => p.region === S.region), DB.daily?.sources.warnings.data?.items).map(x => `<p>${x.some ? '일부 해역 ' : ''}${x.kind}${x.level} 발효 중${S.date === today() ? '' : '. 해제를 확인하기 전에는 계획하지 마세요'}.<small>${esc(w.v.reasons.find(r => /발효 중/.test(r.text))!.src)}</small></p>`).join('')}</div></div>${bestDay()}${bl}` : `<div class="empty"><h2>갈 만한 자리가 없습니다</h2><p>${esc(regionName(S.region || null))}에서 ${speciesName(sp)} 기록이 있는 자리가 없습니다. 어종이나 지역을 바꿔 보세요.</p></div>${bl}`; return }
     const m = S.date.slice(5, 7), list = ['구명조끼, 갯바위 신발, 헤드랜턴', '휴대폰 방수팩과 보조배터리', '신분증(낚싯배 승선명부)', '쓰레기봉투, 두레박', m <= '03' || m >= '11' ? '방한복과 여벌 옷' : '물 2리터 이상, 햇빛 가리개']
     out.innerHTML = `<h2 class="ph2">${md(S.date)}, ${esc(regionName(S.region || null))} ${speciesName(sp)}</h2><p class="note">${eun(speciesName(sp))} 기록이 있는 ${total}곳 가운데 고른 세 곳입니다.</p>${ok.every(x => x.v.kind === 'unknown') ? `<p class="warnline">${esc(ok[0].v.reasons[0].text)} 순서는 물때, 시즌, 수온만으로 정했습니다. 안전하다는 뜻이 아닙니다.</p>` : ''}${ok.every(x => x.v.score !== null && x.v.score < 35) ? '<p class="warnline">모두 권하지 않는 날입니다. 날짜를 바꿔 보세요.</p>' + bestDay() : ''}
       ${ok.map((x, i) => { const s = info[x.p.id], f = s?.fields, r0 = s?.rec.find(r => r.id === sp), se = f?.season && f.season.value.includes(speciesName(sp)) ? f.season : null, tip = f?.feature ?? (r0 ? { value: `${speciesName(sp)} 기록: ${r0.text}` } : se ?? f?.tide); return `<article class="ch"><header><b class="rk">${i + 1}</b><div><h3><a href="#/spot/${encodeURIComponent(x.p.id)}">${esc(x.p.name)}</a></h3><p>${esc(place(x.p))}, ${ACCESS[x.p.access]}${x.p.depthRaw ? `, ${esc(depthText(x.p.depthRaw))}` : ''}</p></div>${verdictTag(x.v)}</header>${tip ? `<p class="tip">${esc(tip.value)}</p>` : ''}<ul class="rs">${x.v.reasons.slice(0, 3).map(r => `<li class="${r.tone}">${esc(r.text)}</li>`).join('')}</ul>${timeline(x)}</article>` }).join('')}
@@ -44,6 +46,6 @@ export function planView(app: HTMLElement) {
   }
   const all = () => { $$('.rg [data-r]', app).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.r === S.region))); $$('.sp [data-s]', app).forEach(b => b.setAttribute('aria-pressed', String(b.dataset.s === sp))); $$('.chips', app).forEach(reveal); drawWeek(); run() }
   const load = () => { const r = S.region; if (r) void details(r).then(d => { if (S.region === r && out.isConnected) { info = d; run() } }).catch(() => {}) }
-  app.addEventListener('click', e => { const b = (e.target as Element).closest<HTMLElement>('[data-r],[data-s],[data-d]'); if (!b) return; if (b.dataset.r) { S.region = b.dataset.r as RegionId; load() } else if (b.dataset.s) sp = S.species = b.dataset.s as SpeciesId; else return setDay(b.dataset.d!); keep(); all() })
-  all(); load(); return onTime((_, day) => { if (day) all() })
+  app.addEventListener('click', e => { const b = (e.target as Element).closest<HTMLElement>('[data-r],[data-s],[data-d]'); if (!b) return; if (b.dataset.r) { S.region = b.dataset.r as RegionId; load(); void refresh() } else if (b.dataset.s) sp = S.species = b.dataset.s as SpeciesId; else return setDay(b.dataset.d!); keep(); all() })
+  all(); load(); const a = onTime((_, day) => { if (day) all() }), c = onData(() => keepPlace(app, () => { drawWeek(); run() })); return () => { a(); c() }
 }

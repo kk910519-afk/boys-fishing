@@ -11,6 +11,8 @@
 
 한 번 열어 두면 신호가 없어도 지도, 모든 포인트, 7일치 물때가 열립니다. 처음에는 앱 7MB를 받고, 이어서 지형 15MB를 뒤에서 받으니 와이파이에서 여는 편이 좋습니다. 데이터 절약 모드에서는 본 지역의 지형만 받습니다. 조과와 비공개 포인트는 기기에만 저장되니 가끔 내보내기로 백업하세요.
 
+바람·파도·해류는 앱을 열거나 다시 볼 때 휴대폰이 새 값을 바로 받습니다. 기상특보와 바다예보는 서버가 한 시간쯤마다 받아 두고, 더 늦어질 때도 있습니다. 앱 왼쪽 위 와펜을 누르면 자료마다 받은 시각이 나옵니다.
+
 ## 인증키 등록(조류예보와 수심 격자)
 1. [공공데이터포털](https://www.data.go.kr)에서 다음 자료의 활용신청을 합니다: [15156018](https://www.data.go.kr/data/15156018/openapi.do), [15156022](https://www.data.go.kr/data/15156022/openapi.do), [15156024](https://www.data.go.kr/data/15156024/openapi.do), [15142498](https://www.data.go.kr/data/15142498/openapi.do), [15142486](https://www.data.go.kr/data/15142486/openapi.do), [기상특보 15000415](https://www.data.go.kr/data/15000415/openapi.do).
 2. 저장소의 Settings → Secrets and variables → Actions에 `DATA_GO_KR_KEY` 이름으로 인증키를 넣습니다.
@@ -22,12 +24,13 @@
 ```
 npm ci
 node scripts/build-static.mjs   # 고정 자료 만들기
-node scripts/fetch-daily.mjs    # 매일 자료 받기
+node scripts/fetch-daily.mjs    # 바뀌는 자료 받기
 npm test && npm run build && npm run preview
 node scripts/combos.mjs         # 지역 × 어종 × 가는 법 단추를 모두 눌러 자료와 대조
 node scripts/shots.mjs          # 390px 화면 점검
 node scripts/shots.mjs http://localhost:4173/ sweep 0/3   # 포인트 상세 전부(셋으로 나눈 첫째)
 node scripts/offline.mjs        # 오프라인 시험
+node scripts/fresh.mjs          # 다시 볼 때 새 날씨가 들어오는지
 node scripts/verify-tides.mjs   # 조사원 값과 대조
 node scripts/report.mjs --links # 채움률과 출처 링크
 ```

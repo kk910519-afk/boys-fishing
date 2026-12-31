@@ -1,0 +1,769 @@
+[
+ {
+  "officialId": "174",
+  "displayName": "거문도 배치바위",
+  "aliases": [
+   "배치바위 안통"
+  ],
+  "access": "boat",
+  "matchNote": "낚시춘추는 배치바위를 서도 남서쪽 구간의 끝, 바로 다음을 거문도등대 밑 자리로 설명한다. 공공데이터 좌표(34.0064, 127.3230)도 서도 남단이라 맞는다. 바낚포의 자리 설명은 '배치바위 안통' 기준이다.",
+  "fields": {
+   "bottom": {
+    "value": "1번 자리 가까이에 수중턱이 있다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "footing": {
+    "value": "자리 사이를 걸어서 오갈 수 있다. 바위 가장자리로 갈수록 미끄럽다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "parking": null,
+   "path": null,
+   "seat": {
+    "value": "안통에 1번과 2번 자리가 있고 1번 조황이 앞선다. 오른쪽으로 돌면 큰 홈통이 있다. 2013년 취재 때도 먼저 온 사람들이 차지하고 있던 인기 자리다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023"
+    ],
+    "date": "2016-02-13"
+   },
+   "port": {
+    "value": "섬 전체 일반: 여수 국동항에서 낚싯배로 2시간 남짓 가서 거문도 현지 배로 갈아탄다(2013년 기사).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023"
+    ],
+    "date": "2013-10"
+   },
+   "landing": {
+    "value": "섬 전체 일반: 낚시가 허용된 유어장 구간에만, 거문도 어촌계 관리선을 타고 내린다. 다른 낚싯배로는 유어장에 못 내린다. 이용료는 1인 5만 원으로 알려졌다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90742",
+     "https://kfem.or.kr/ocean/?bmode=view&idx=17912565",
+     "https://www.innak.kr/bbs/board.php?bo_table=Q01&wr_id=561045"
+    ],
+    "date": "2026-08"
+   },
+   "withdraw": {
+    "value": "섬 전체 일반: 2013년 기사의 여수 당일 출조는 밤 12시 출발, 오후 1시 철수였다. 지금은 관리선으로 갈아타므로 철수 시각을 배에 따로 확인한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023"
+    ],
+    "date": "2013-10"
+   },
+   "hazard": {
+    "value": "본류를 바로 받는 자리다. 바위 가장자리로 옮길 때 미끄러지지 않게 조심한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023",
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "restriction": {
+    "value": "지금 출입금지일 수 있다. 2023년 공단 지도를 눈으로 대조하면 배치바위 일대는 체험구간(낚시 가능)이나, 2026년부터 휴식구간(출입금지)과 맞바꿔 운영 중이다. 2026년 구간도는 못 찾음. 출조 전 다도해해상국립공원사무소에 확인. 위반 과태료 20만~50만 원.",
+    "grade": "B",
+    "sources": [
+     "https://www.korea.kr/common/download.do?fileId=197533503&tblKey=GMN",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90742",
+     "https://www.ytn.co.kr/_ln/0134_202610101553052924"
+    ],
+    "date": "2026-10-10"
+   },
+   "species": {
+    "value": "벵에돔이 대표 어종이다. 감성돔과 밤 볼락은 한 자료에서만 확인했다.",
+    "grade": "B",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023"
+    ],
+    "date": "2016-02-13"
+   },
+   "season": {
+    "value": "섬 전체 일반: 벵에돔은 11월까지, 긴꼬리벵에돔은 9~10월이 가장 좋다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023"
+    ],
+    "date": "2013-10"
+   },
+   "size": {
+    "value": "욧등~배치바위 구간에서 두 사람이 하루 벵에돔 50~100마리를 낚은 사례가 있다(2013년 기사).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023"
+    ],
+    "date": "2013-10"
+   },
+   "tide": null,
+   "drift": {
+    "value": "1번 자리는 조류가 왼쪽 홈통으로 흐를 때 입질이 잦다. 2번 자리는 멀리 던져 1번 쪽으로 흘리면 1번 앞 수중턱에서 입질한다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "depth": {
+    "value": "벵에돔 입질 수심은 장마철까지 8~10m, 수온이 오르면 3~4m(기준면 모름).",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "rig": null,
+   "chum": null,
+   "headwind": {
+    "value": "섬 전체 일반: 서도는 서풍에 약하다. 강한 서풍이 이어져 한 달 동안 서도에 못 들어간 사례가 있고, 서풍 부는 날은 동도로 간다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4694"
+    ],
+    "date": "2014-05"
+   }
+  }
+ },
+ {
+  "officialId": "377",
+  "displayName": "거문도 코바위",
+  "aliases": [],
+  "access": "boat",
+  "matchNote": "바낚포가 서도 북쪽 직벽 자리로 설명하고, 낚시춘추도 서도 북서쪽 홍합여의 북쪽에 코바위가 있다고 한다. 공공데이터 좌표(34.0602, 127.2799)가 서도 북서단이라 맞는다. 안도 코바위, 홍합여(코바위 똥여)와는 다른 곳이다.",
+  "fields": {
+   "bottom": {
+    "value": "대부분 직벽이다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "footing": {
+    "value": "발판이 넓지 않다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "parking": null,
+   "path": null,
+   "seat": {
+    "value": "1번부터 6번 자리까지 있다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "port": {
+    "value": "섬 전체 일반: 여수 국동항에서 낚싯배로 2시간 남짓 가서 거문도 현지 배로 갈아탄다(2013년 기사).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023"
+    ],
+    "date": "2013-10"
+   },
+   "landing": {
+    "value": "섬 전체 일반: 낚시가 허용된 유어장 구간에만, 거문도 어촌계 관리선을 타고 내린다. 다른 낚싯배로는 유어장에 못 내린다. 이용료는 1인 5만 원으로 알려졌다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90742",
+     "https://kfem.or.kr/ocean/?bmode=view&idx=17912565",
+     "https://www.innak.kr/bbs/board.php?bo_table=Q01&wr_id=561045"
+    ],
+    "date": "2026-08"
+   },
+   "withdraw": {
+    "value": "섬 전체 일반: 2013년 기사의 여수 당일 출조는 밤 12시 출발, 오후 1시 철수였다. 지금은 관리선으로 갈아타므로 철수 시각을 배에 따로 확인한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023"
+    ],
+    "date": "2013-10"
+   },
+   "hazard": {
+    "value": "직벽이고 발판이 좁다. 옆 홍합여(코바위 똥여)는 만조 때 두 사람도 비좁고 해초로 미끄러운 다른 자리이니 혼동하지 않는다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4694"
+    ],
+    "date": "2016-02-13"
+   },
+   "restriction": {
+    "value": "지금 출입금지일 수 있다. 2023년 공단 지도를 눈으로 대조하면 코바위 일대는 체험구간(낚시 가능)이나, 2026년부터 휴식구간(출입금지)과 맞바꿔 운영 중이다. 2026년 구간도는 못 찾음. 출조 전 다도해해상국립공원사무소에 확인. 위반 과태료 20만~50만 원.",
+    "grade": "B",
+    "sources": [
+     "https://www.korea.kr/common/download.do?fileId=197533503&tblKey=GMN",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90742",
+     "https://www.ytn.co.kr/_ln/0134_202610101553052924"
+    ],
+    "date": "2026-10-10"
+   },
+   "species": {
+    "value": "참돔이 대표 어종이다. 여름 돌돔은 한 자료에서만 확인했다.",
+    "grade": "B",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4694"
+    ],
+    "date": "2016-02-13"
+   },
+   "season": {
+    "value": "참돔은 연중, 돌돔은 여름에 원투로 노린다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "size": {
+    "value": "섬 전체 일반: 2014년 봄 참돔 평균 50~60cm, 70~80cm도 자주 낚였다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4694"
+    ],
+    "date": "2014-05"
+   },
+   "tide": {
+    "value": "사리 전후는 피하고 10~14물이 가장 좋다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "drift": null,
+   "depth": {
+    "value": "15~20m(기준면 모름). 조류 세기에 따라 찌매듭을 조절한다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "rig": {
+    "value": "반유동, 전유동, 잠길찌를 두루 쓸 수 있다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4225&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-13"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 참돔 밑밥은 한꺼번에 붓지 말고 같은 양을 일정한 간격으로 계속 준다. 조류가 멈추면 쉰다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4694"
+    ],
+    "date": "2014-05"
+   },
+   "headwind": {
+    "value": "섬 전체 일반: 서도는 서풍에 약하다. 강한 서풍이 이어져 한 달 동안 서도에 못 들어간 사례가 있고, 서풍 부는 날은 동도로 간다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4023",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=4694"
+    ],
+    "date": "2014-05"
+   }
+  }
+ },
+ {
+  "officialId": "27",
+  "displayName": "안도 벼락바위",
+  "aliases": [],
+  "access": "boat",
+  "matchNote": "낚시춘추가 안도 남고지만 왼쪽(들물이 흘러가는 쪽)을 벼락바위로 설명하고, 공공데이터 좌표(34.4762, 127.8211)도 안도 동남쪽이다. 거문도와 연도에도 같은 이름이 있어 구분했다. 공공데이터 수심(3.3~4m)은 기사 수심(15m 이상)과 크게 다르다.",
+  "fields": {
+   "bottom": {
+    "value": "깊은 직벽 지대다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": {
+    "value": "섬 전체 일반: 안도행 낚싯배가 돌산도 작금항에서 나간 사례가 있다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9235",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "landing": null,
+   "withdraw": null,
+   "hazard": {
+    "value": "조류를 바로 맞받는 깊은 자리라 사리 때는 낚시하기 힘들다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450"
+    ],
+    "date": "2013-02"
+   },
+   "restriction": {
+    "value": "섬 전체 일반: 감성돔은 5월 금어기(어기면 과태료 80만 원). 국립공원 갯바위는 야영·취사와 드릴·납 사용 금지. 이 자리가 공원 안인지는 확인 못 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156565450",
+     "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156658738",
+     "https://www.ytn.co.kr/_ln/0134_202610101553052924"
+    ],
+    "date": "2026-10-10"
+   },
+   "species": {
+    "value": "감성돔.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "season": {
+    "value": "한겨울 저수온기에도 감성돔이 입질한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "size": {
+    "value": "겨울에 큰 감성돔을 기대하는 자리로 꼽힌다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "tide": {
+    "value": "조금 물때가 유리하고 사리 때는 힘들다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450"
+    ],
+    "date": "2013-02"
+   },
+   "drift": {
+    "value": "바로 옆 남고지만에서 볼 때 들물은 벼락바위 쪽, 썰물은 남고지 쪽으로 흐른다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9235"
+    ],
+    "date": "2016-01"
+   },
+   "depth": {
+    "value": "15m 이상, 15~20m로 소개된다(기준면 모름).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "rig": {
+    "value": "섬 전체 일반: 금오열도에서 20m 안팎 깊은 자리는 2~3호 찌로 묵직하게 노린다. 30~40m 앞을 노릴 때는 1.5~2호 고부력찌를 쓴다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 금오열도 깊은 자리는 밑밥을 꾸준히 준다. 저수온기에는 고기를 발밑까지 끌어들이기 어렵다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "167",
+  "displayName": "안도 서고지 방파제",
+  "aliases": [
+   "서고지방파제"
+  ],
+  "access": "both",
+  "matchNote": "공공데이터 이름과 좌표(34.4824, 127.7966)가 안도 서쪽 서고지의 제방 끝이고, 낚시춘추도 서고지를 안도 서쪽 방파제로 설명한다. 북쪽 제방이 기사 속 외항 방파제인지는 확인하지 못했다. 갯바위 이야기는 값에 따로 적었다.",
+  "fields": {
+   "bottom": {
+    "value": "방파제 입구 갯바위 기준: 앞 40~50m까지 여밭이 고르게 깔려 있다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "footing": {
+    "value": "외항 쪽 테트라포드가 크고 위험하다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10037"
+    ],
+    "date": "2016-08"
+   },
+   "parking": null,
+   "path": {
+    "value": "돌산 신기항에서 차도선에 차를 싣고 금오도 여천항에 내린 뒤 안도대교를 건너 차로 들어간다.",
+    "grade": "B",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10037",
+     "https://yscms.yeosu.go.kr/tour/contents/106582/ando_info.pdf"
+    ],
+    "date": "2026"
+   },
+   "seat": {
+    "value": "감성돔은 외항 방파제 가운데가 좋다고 한다. 방파제와 이어진 갯바위에서도 낚시한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10037"
+    ],
+    "date": "2016-08"
+   },
+   "port": {
+    "value": "차로 갈 때는 돌산 신기항에서 금오도 여천항으로 가는 차도선을 탄다.",
+    "grade": "A",
+    "sources": [
+     "https://yscms.yeosu.go.kr/tour/contents/106582/geumodo_info.pdf"
+    ],
+    "date": "2026"
+   },
+   "landing": {
+    "value": "낚싯배로 방파제 입구 갯바위에 내린 사례가 있다(돌산 작금항 출항).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "withdraw": {
+    "value": "금오도 여천항에서 신기항으로 나오는 막배는 4/15~9/14 21:00, 9/15~4/14 20:00(2026년 책자). 시간이 바뀔 수 있으니 선사에 확인한다.",
+    "grade": "A",
+    "sources": [
+     "https://yscms.yeosu.go.kr/tour/contents/106582/geumodo_info.pdf"
+    ],
+    "date": "2026"
+   },
+   "hazard": {
+    "value": "외항 테트라포드가 크고 위험하다. 방파제 입구 갯바위 앞으로는 어선과 여객선이 지나다닌다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10037",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "restriction": {
+    "value": "감성돔은 5월 금어기(어기면 과태료 80만 원). 2027-04-22부터 법정 어항에서 수산동식물 포획이 금지된다. 낚시도 해당하는지, 서고지가 법정 어항인지는 확인 못 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156565450",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=91006"
+    ],
+    "date": "2027-01"
+   },
+   "species": {
+    "value": "감성돔, 벵에돔, 참돔. 밤에는 참돔과 농어가 낚인다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10037"
+    ],
+    "date": "2016-08"
+   },
+   "season": {
+    "value": "벵에돔은 여름. 감성돔은 11월 말에 낚였고, 당시 선장은 12월 중순을 절정으로 봤다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10037",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "size": {
+    "value": "방파제 입구 갯바위 기준: 11월 말 오전에 30~36cm 감성돔 3마리(2020년 1월호 기사).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "tide": {
+    "value": "방파제 입구 갯바위 기준: 들물과 썰물 모두 적당한 속도로 흐를 때 입질이 잦다. 너무 세거나 흐름이 오락가락하면 떨어진다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "drift": {
+    "value": "방파제 입구 갯바위 기준: 들물은 바깥쪽, 썰물은 방파제 안쪽으로 흐르고 세지면 둘 다 바깥쪽으로 간다. 30m 던져 30m 넘게 흘린 곳에서 첫 입질.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "depth": {
+    "value": "방파제 외항의 입질 수심은 6~7m, 방파제 입구 갯바위는 중들물에 9m쯤(기준면 모름).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10037",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "rig": {
+    "value": "방파제 입구 갯바위 기준: 원줄 2~2.5호, 구멍찌 1~1.5호, 감성돔바늘 4호로 멀리 던졌다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12951"
+    ],
+    "date": "2020-01"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "650",
+  "displayName": "연도 만작굴",
+  "aliases": [
+   "소리도 만작굴",
+   "만작굴 뒤통"
+  ],
+  "access": "boat",
+  "matchNote": "연도와 소리도는 같은 섬이다. 바낚포가 소리도 동쪽으로 설명하고 공공데이터 좌표(34.4172, 127.8080)도 연도 동쪽 해안이라 맞는다. 바낚포의 자리 설명은 '만작굴 뒤통' 기준이다.",
+  "fields": {
+   "bottom": {
+    "value": "갯바위를 조금 벗어나면 물이 갑자기 깊어진다. 4번 자리는 직벽이다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "footing": {
+    "value": "1번 자리는 뒤가 넓고 좌우로 움직일 수 있다. 5번 자리는 2~3명이 선다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "parking": null,
+   "path": null,
+   "seat": {
+    "value": "1~5번 자리가 있다. 만작굴에서 오른쪽으로 돌아 첫 곶부리가 1번이고, 1번과 5번이 가장 확실하다고 한다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "port": {
+    "value": "섬 전체 일반: 여수 국동항에서 낚싯배로 1시간쯤 걸렸다(2019년 기사).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12315"
+    ],
+    "date": "2019-04"
+   },
+   "landing": null,
+   "withdraw": null,
+   "hazard": null,
+   "restriction": {
+    "value": "섬 전체 일반: 감성돔은 5월 금어기(어기면 과태료 80만 원). 국립공원 갯바위는 야영·취사와 드릴·납 사용 금지. 만작굴이 공원 안인지는 확인 못 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156565450",
+     "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156658738",
+     "https://www.ytn.co.kr/_ln/0134_202610101553052924"
+    ],
+    "date": "2026-10-10"
+   },
+   "species": {
+    "value": "감성돔이 대표 어종이다. 돌돔은 한 자료에서만 확인했다.",
+    "grade": "B",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053",
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "season": {
+    "value": "1월 중순에도 감성돔이 낚였다(2013년 기사).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450"
+    ],
+    "date": "2013-02"
+   },
+   "size": {
+    "value": "섬 전체 일반: 감성돔 평균 35~45cm, 2월까지 50cm 넘는 것도 낚인다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2016-01-27"
+   },
+   "tide": {
+    "value": "사리 무렵이 좋다. 한 자료는 3~7물을 꼽고 조금은 나쁘다고 한다. 공공데이터의 '조금 전후'와 다르니 배에 확인한다.",
+    "grade": "B",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450"
+    ],
+    "date": "2016-02-16"
+   },
+   "drift": null,
+   "depth": {
+    "value": "깊은 자리로 꼽힌다. 한 자료는 갯바위 앞 10m 안팎, 조금 벗어나면 급히 깊어진다고 한다(기준면 모름).",
+    "grade": "B",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450"
+    ],
+    "date": "2016-02-16"
+   },
+   "rig": {
+    "value": "먼 곳은 전유동이나 전층 채비, 2·3번 자리는 잠길찌가 낫다. 4번 자리는 민장대를 직벽에 바짝 붙여 돌돔을 노린다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "619",
+  "displayName": "돌산 향일암 갯바위",
+  "aliases": [
+   "향일암 노랑바위",
+   "임포 갯바위"
+  ],
+  "access": "both",
+  "matchNote": "낚시춘추가 돌산도 끝 마을 임포의 방파제 옆 갯바위를 '향일암 갯바위'로 소개하고, 공공데이터 이름과 좌표(34.5968, 127.8076)도 돌산 남동쪽 끝이라 맞는다. 노랑바위와 공공데이터 지점이 같은 바위인지는 확인하지 못했다.",
+  "fields": {
+   "bottom": {
+    "value": "걸어서 들어갈 수 없는 직벽과 작은 여도 많다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2857"
+    ],
+    "date": "2012-06"
+   },
+   "footing": null,
+   "parking": null,
+   "path": {
+    "value": "방죽포를 지나 율림마을 삼거리에서 좌회전, 해안을 따라 끝 마을 임포까지 간다. 임포 방파제 옆이 갯바위다. 걷는 시간은 확인 못 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2857"
+    ],
+    "date": "2012-06"
+   },
+   "seat": {
+    "value": "향일암 아래 노랑바위가 이름난 자리다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9795"
+    ],
+    "date": "2016-06"
+   },
+   "port": null,
+   "landing": {
+    "value": "걸어서 못 가는 직벽과 작은 여는 동네 낚싯배로 들어간다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2857"
+    ],
+    "date": "2012-06"
+   },
+   "withdraw": null,
+   "hazard": {
+    "value": "섬 전체 일반: 2026-09-13 돌산 외치도 갯바위에서 간조 뒤 물이 차 나오는 길이 잠겨 2명이 고립됐다가 구조됐다. 향일암에서 난 사고는 아니다.",
+    "grade": "C",
+    "sources": [
+     "https://www.namdonews.com/news/articleView.html?idxno=923304"
+    ],
+    "date": "2026-09-14"
+   },
+   "restriction": {
+    "value": "섬 전체 일반: 감성돔은 5월 금어기(어기면 과태료 80만 원). 국립공원 갯바위는 야영·취사와 드릴·납 사용 금지. 이 자리가 공원 안인지는 확인 못 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156565450",
+     "https://www.korea.kr/briefing/pressReleaseView.do?newsId=156658738",
+     "https://www.ytn.co.kr/_ln/0134_202610101553052924"
+    ],
+    "date": "2026-10-10"
+   },
+   "species": {
+    "value": "감성돔, 볼락, 농어.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2857",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9795"
+    ],
+    "date": "2016-06"
+   },
+   "season": {
+    "value": "감성돔은 봄에 돌산도에서 먼저 입질이 붙는 곳이다. 2016년에는 4월 말~5월 초에 꾸준했지만 5월은 지금 금어기다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9795",
+     "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156565450"
+    ],
+    "date": "2023-05-01"
+   },
+   "size": {
+    "value": "2016년 4월 28일 노랑바위에서 52cm 감성돔이 낚였다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9795"
+    ],
+    "date": "2016-06"
+   },
+   "tide": {
+    "value": "섬 전체 일반: 돌산도 감성돔은 사리 때 씨알이 굵다. 들물에 40~50cm, 썰물에 40cm 이하가 여러 마리 낚인다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9795"
+    ],
+    "date": "2016-06"
+   },
+   "drift": null,
+   "depth": null,
+   "rig": null,
+   "chum": null,
+   "headwind": null
+  }
+ }
+]

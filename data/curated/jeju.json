@@ -1,0 +1,718 @@
+[
+ {
+  "officialId": "379",
+  "displayName": "차귀도 본섬 동쪽 갯바위(앞개)",
+  "aliases": [
+   "앞개",
+   "차귀도 등측 갯바위",
+   "차귀도 죽도 동쪽"
+  ],
+  "access": "boat",
+  "matchNote": "공공좌표가 지도(OSM)의 차귀도 본섬 동쪽 끝 해안선과 3m 거리이고, 낚시춘추는 본섬 죽도 동쪽 갯바위를 '앞개'로 소개함. 앞개가 정확히 이 끝부분인지는 지도로 확인하지 못함.",
+  "fields": {
+   "bottom": null,
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": {
+    "value": "본섬(죽도) 동쪽 갯바위인 앞개. 벵에돔을 노리는 사람이 가장 많은 자리로 소개됨.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14711"
+    ],
+    "date": "2022-11"
+   },
+   "port": {
+    "value": "제주시 한경면 고산 자구내포구(차귀도포구). 섬까지 뱃길 약 5분.",
+    "grade": "B",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759",
+     "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500612&menuId=DOM_000001718005000000"
+    ],
+    "date": "2022-11"
+   },
+   "landing": {
+    "value": "섬 전체 일반: 본섬 선착장에 내리는 것이 허용됐다고 함. 앞개에 배를 대는 자리는 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759"
+    ],
+    "date": "2022-11"
+   },
+   "withdraw": {
+    "value": "섬 전체 일반: 오전·오후로 나눠 출조하고 배 시각은 인원에 따라 바뀜. 야영낚시는 금지라 당일 철수해야 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759"
+    ],
+    "date": "2022-11"
+   },
+   "hazard": null,
+   "restriction": {
+    "value": "차귀도 천연보호구역(천연기념물, 2000년 지정) 안. 본섬 입도는 허용됐지만 야영낚시는 금지라는 기사가 있음. 낚시 허용 범위를 정한 고시 원문은 확인 못 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759",
+     "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?ccbaCpno=1363904220000&pageNo=1_1_1_1"
+    ],
+    "date": "2022-11"
+   },
+   "species": {
+    "value": "벵에돔(긴꼬리 여부 자료에 없음) 위주. 돌돔·부시리·농어도 노림.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14711"
+    ],
+    "date": "2022-11"
+   },
+   "season": {
+    "value": "섬 전체 일반: 벵에돔은 거의 1년 내내, 돌돔은 여름에 인기. 북서풍이 부는 11~12월에도 조과가 좋다고 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14711"
+    ],
+    "date": "2022-11"
+   },
+   "size": {
+    "value": "섬 전체 일반: 벵에돔 40cm 안팎이 거의 연중 낚인다고 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759"
+    ],
+    "date": "2022-11"
+   },
+   "tide": {
+    "value": "섬 전체 일반: 5~10물이 좋음. 조금 때는 조류가 약해 입질이 뜸함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14711"
+    ],
+    "date": "2022-11"
+   },
+   "drift": {
+    "value": "본류를 직접 노리기도 하고, 조류가 갯바위로 밀려들 때도 낚시함. 흐르는 방위는 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759"
+    ],
+    "date": "2022-11"
+   },
+   "depth": {
+    "value": "발밑 6~8m, 멀리 던지면 20m 넘게 깊어진다고 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14711"
+    ],
+    "date": "2022-11"
+   },
+   "rig": {
+    "value": "조류가 약하면 제로찌 계열, 본류를 노리면 3B 이상 고부력찌, 조류가 밀려들면 1호 안팎 구멍찌 반유동.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15759",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14711"
+    ],
+    "date": "2022-11"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "236",
+  "displayName": "가파도 큰아끈여",
+  "aliases": [
+   "큰악근여",
+   "악근여"
+  ],
+  "access": "boat",
+  "matchNote": "공공좌표가 가파도 서쪽 해안선에서 약 50m 떨어진 바다로, 낚시춘추의 '큰악근여'(배로만 가는 여)와 이름·지형이 맞음. 다만 기사는 악근여를 '동쪽 끝'이라 적음. 같은 기사가 동쪽 해안의 개엄주리코지를 '서쪽'이라 적어 동서를 뒤바꾼 것으로 판단.",
+  "fields": {
+   "bottom": null,
+   "footing": {
+    "value": "만조엔 밥상만 하고 간조엔 꽤 넓게 드러나는 여. 내리면 낚시하기 편하다고 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829"
+    ],
+    "date": "2022-12"
+   },
+   "parking": null,
+   "path": null,
+   "seat": {
+    "value": "큰아끈여 위. 옆의 작은아끈여는 간조에 물을 건너갈 수 있지만 큰아끈여는 배로만 들어감.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829"
+    ],
+    "date": "2022-12"
+   },
+   "port": {
+    "value": "섬 전체 일반: 모슬포 운진항에서 가파도 여로 가는 낚싯배가 나간 사례가 있음. 제주 출조점이나 가파도 민박 배로도 들어감.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15831",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829"
+    ],
+    "date": "2022-12"
+   },
+   "landing": {
+    "value": "낚싯배로 여에 바로 내림. 걸어서는 못 들어감.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829"
+    ],
+    "date": "2022-12"
+   },
+   "withdraw": {
+    "value": "만조 때 거의 잠겨 낚시할 수 없는 여이므로, 물이 차기 전에 나올 배를 먼저 정해 두어야 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829"
+    ],
+    "date": "2022-12"
+   },
+   "hazard": {
+    "value": "만조 때 거의 잠겨 고립 위험이 큼. 섬 전체 일반: 섬이 낮아 바람을 피할 곳이 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829"
+    ],
+    "date": "2022-12"
+   },
+   "restriction": null,
+   "species": {
+    "value": "주로 벵에돔(긴꼬리 여부 자료에 없음). 돌돔·농어도 낚임.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829"
+    ],
+    "date": "2022-12"
+   },
+   "season": {
+    "value": "섬 전체 일반: 벵에돔·농어는 11~2월, 긴꼬리벵에돔은 12~3월이 절정. 돌돔은 여름·가을.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15831"
+    ],
+    "date": "2022-12"
+   },
+   "size": {
+    "value": "섬 전체 일반: 10월 중순은 마릿수가 많고 씨알이 잘며, 12월에 들어서야 씨알이 좋아진다고 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15831"
+    ],
+    "date": "2022-12"
+   },
+   "tide": {
+    "value": "만조 직후 물이 빠지기 시작해야 낚시가 됨. 만조 때는 불가.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15829"
+    ],
+    "date": "2022-12"
+   },
+   "drift": {
+    "value": "섬 전체 일반: 주변이 얕아 30m 이상 멀리 던져 노리는 자리가 많음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=8369"
+    ],
+    "date": "2015-02"
+   },
+   "depth": null,
+   "rig": null,
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "90",
+  "displayName": "마라도 장군바위 앞 갯바위(장시덕)",
+  "aliases": [
+   "장시덕",
+   "장시덕방파제",
+   "장군바위 부근 갯바위"
+  ],
+  "access": "both",
+  "matchNote": "공공좌표가 마라도 남쪽 끝이고, 지도(OSM)의 장군바위에서 약 100m, 장시덕선착장에서 약 130m 거리. 낚시춘추의 '섬 남단 장시덕'과 같은 구역으로 봄. 여객선으로 들어가 걸어서 닿는 자리라 both로 적음.",
+  "fields": {
+   "bottom": {
+    "value": "장시덕 오른쪽 갯바위 앞에 수중여가 있어 목줄이 쓸려 끊긴 사례가 있음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1119"
+    ],
+    "date": "2009-01"
+   },
+   "footing": null,
+   "parking": {
+    "value": "운진항 여객선터미널 앞 무료 주차장. 오전 배 시간에는 일찍 차는 날이 많다고 함.",
+    "grade": "C",
+    "sources": [
+     "https://www.jeju.com/blog/trail-olle-course-10-1"
+    ],
+    "date": "2026-12-12"
+   },
+   "path": {
+    "value": "섬 전체 일반: 운진항에서 여객선으로 약 30분. 섬이 작아 걸어서 다니며, 민박집에서 자리까지 5~10분.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=419",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13333"
+    ],
+    "date": "2020-06"
+   },
+   "seat": {
+    "value": "섬 남단의 장시덕방파제와 그 오른쪽 갯바위.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1119"
+    ],
+    "date": "2009-01"
+   },
+   "port": {
+    "value": "서귀포시 대정읍 운진항(모슬포 남항)에서 마라도 정기여객선.",
+    "grade": "B",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13333",
+     "https://www.wonderfulis.co.kr/"
+    ],
+    "date": "2020-06"
+   },
+   "landing": null,
+   "withdraw": {
+    "value": "섬 전체 일반: 막배가 예정보다 1시간 당겨진 사례가 있음(2020년 16:30→15:30). 나가는 배 시각을 먼저 확인.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13333"
+    ],
+    "date": "2020-06"
+   },
+   "hazard": {
+    "value": "섬 전체 일반: 겨울 북서풍 때 모슬포 앞바다에 예보보다 센 바람이 불어 마라도까지 못 간 사례가 있음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3572"
+    ],
+    "date": "2013-01"
+   },
+   "restriction": {
+    "value": "마라도 천연보호구역(천연기념물, 2000년 지정) 구역에 속한 섬. 낚시 허용 범위는 이 자료에 없어 따로 확인해야 함.",
+    "grade": "A",
+    "sources": [
+     "https://www.heritage.go.kr/heri/cul/culSelectDetail.do?pageNo=1_1_2_0&ccbaCpno=1363904230000"
+    ],
+    "date": null
+   },
+   "species": {
+    "value": "벵에돔(긴꼬리 여부 자료에 없음), 돌돔.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1119"
+    ],
+    "date": "2009-01"
+   },
+   "season": {
+    "value": "섬 전체 일반: 12~3월이 긴꼬리벵에돔과 큰 벵에돔 시기.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15831",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3574"
+    ],
+    "date": "2022-12"
+   },
+   "size": {
+    "value": "11월 말 해질녘 장시덕 오른쪽 갯바위에서 56cm 돌돔이 낚인 기록 1건.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1119"
+    ],
+    "date": "2009-01"
+   },
+   "tide": {
+    "value": "섬 전체 일반: 굵은 벵에돔은 해질녘에 잘 낚임. 물때보다 바람이 잔잔한 날이 중요하고 조금은 피함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=419",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3572"
+    ],
+    "date": "2013-01"
+   },
+   "drift": null,
+   "depth": null,
+   "rig": {
+    "value": "장시덕 돌돔 사례는 원줄 3호에 목줄 4호. 섬 전체 일반: 낮에는 목줄 1.7~2호, 해질녘엔 3~5호.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1119",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=419"
+    ],
+    "date": "2011-02"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "917",
+  "displayName": "한림 비양도 치안센터 앞 갯바위",
+  "aliases": [
+   "비양도 초소 밑 갯바위",
+   "비양도 치안센터 앞"
+  ],
+  "access": "both",
+  "matchNote": "우도 옆 비양도가 아닌 한림읍 비양도. 공공좌표가 지도(OSM)의 비양도치안센터와 10m 이내로 겹쳐, 낚시춘추의 '비양도 치안센터 앞'과 같은 곳으로 봄. 여객선으로 들어가 걸어서 닿는 자리라 both로 적음.",
+  "fields": {
+   "bottom": {
+    "value": "간조에 갯바위가 넓게 드러나고, 앞쪽 멀리 여가 있음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "footing": {
+    "value": "발판이 좋은 편으로 소개됨. 높이는 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13945"
+    ],
+    "date": "2022-11"
+   },
+   "parking": null,
+   "path": {
+    "value": "섬 전체 일반: 차를 싣고 갈 수 없음. 섬 한 바퀴가 걸어서 약 40분이며 해안도로를 따라 자리로 들어감.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "seat": {
+    "value": "치안센터 앞 갯바위. 해안도로를 따라 여러 곳에서 노릴 수 있음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "port": {
+    "value": "제주시 한림읍 비양도매표소에서 여객선. 약 15분.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13945"
+    ],
+    "date": "2022-11"
+   },
+   "landing": null,
+   "withdraw": {
+    "value": "섬 전체 일반: 배는 비양도에 닿은 뒤 곧 되돌아감. 낚시하려면 선사에 미리 알리고 나올 배편을 정해야 함. 시간표는 새로 확인.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "hazard": {
+    "value": "섬 전체 일반: 들물에는 갯바위가 대부분 잠김. 간조에 드러난 곳에 들어갔다면 물이 돌기 전에 나와야 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "restriction": null,
+   "species": {
+    "value": "벵에돔(긴꼬리 여부 자료에 없음), 농어, 무늬오징어.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13945"
+    ],
+    "date": "2022-11"
+   },
+   "season": {
+    "value": "섬 전체 일반: 5~6월 조과가 가장 좋다고 함(주로 무늬오징어 기준). 겨울엔 조류 빠른 자리에 큰 고기가 붙음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "size": {
+    "value": "섬 전체 일반: 방파제 콧부리 주변에서 30~40cm 벵에돔이 낚임. 치안센터 앞 씨알은 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "tide": {
+    "value": "중썰물 이후에 들어가는 것이 좋음. 썰물에 조류가 강함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "drift": {
+    "value": "멀리 있는 여 사이로 조류가 흐름. 방위는 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13945"
+    ],
+    "date": "2022-11"
+   },
+   "depth": {
+    "value": "5m 안팎으로 얕은 편.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "rig": {
+    "value": "썰물 조류가 강해 채비를 무겁게 쓰라고 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15758"
+    ],
+    "date": "2022-11"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "660",
+  "displayName": "서건도(썩은섬) 갯바위",
+  "aliases": [
+   "썩은섬",
+   "써근섬"
+  ],
+  "access": "walk",
+  "matchNote": "공공좌표가 지도(OSM)의 서건도 북서쪽 해안선과 12m 거리로 섬 자체는 확실함. 다만 기사가 권하는 자리는 육지 반대쪽 홈통이라 공공좌표와 섬 안에서 위치가 다름.",
+  "fields": {
+   "bottom": {
+    "value": "육지와 섬 사이는 썰물 때 돌과 갯벌이 드러남. 섬의 육지 쪽은 얕음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13942",
+     "https://www.ijejutoday.com/news/articleView.html?idxno=223750"
+    ],
+    "date": "2021-01"
+   },
+   "footing": null,
+   "parking": null,
+   "path": {
+    "value": "서귀포시 강정동 해안에서 썰물 때 열리는 바닷길을 걸어 들어감. 육지와 약 300m, 하루 두 번 열림.",
+    "grade": "A",
+    "sources": [
+     "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500316",
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=fbbda33c-d44a-4dae-ac50-b91ee95d185a"
+    ],
+    "date": null
+   },
+   "seat": {
+    "value": "육지 쪽은 얕아 낚시가 안 됨. 반대편으로 넘어가면 나오는 홈통 주변.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13942"
+    ],
+    "date": "2021-01"
+   },
+   "port": null,
+   "landing": null,
+   "withdraw": {
+    "value": "썰물 때만 길이 열림. 들어가기 전에 바다갈라짐 시간표와 물때를 확인하고 길이 잠기기 전에 나와야 함.",
+    "grade": "A",
+    "sources": [
+     "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500316",
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=fbbda33c-d44a-4dae-ac50-b91ee95d185a"
+    ],
+    "date": null
+   },
+   "hazard": {
+    "value": "들물에 길이 잠겨 섬에 갇힐 수 있음. 들물에 조과가 좋다는 자리라 특히 주의. 바람에도 약해 날씨 좋은 날만 권함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13942",
+     "https://www.visitjeju.net/kr/detail/view?contentsid=CONT_000000000500316"
+    ],
+    "date": "2021-01"
+   },
+   "restriction": {
+    "value": "섬 앞에 해양보호구역 표지판이 있고, 전망대에서 바닷가로 내려가는 계단은 안전 문제로 막혀 있었음(2020년 11월). 낚시 제한 여부는 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://www.ijejutoday.com/news/articleView.html?idxno=223750"
+    ],
+    "date": "2020-11-22"
+   },
+   "species": {
+    "value": "기사에서 확인되는 것은 무늬오징어뿐. 4대돔은 이 자리 자료에서 확인하지 못함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13942"
+    ],
+    "date": "2021-01"
+   },
+   "season": null,
+   "size": null,
+   "tide": {
+    "value": "보통 중날물이면 건너갈 수 있고, 물이 차는 들물에 조과가 좋다고 함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13942"
+    ],
+    "date": "2021-01"
+   },
+   "drift": null,
+   "depth": {
+    "value": "섬 둘레가 깊지 않다고 함. 수치는 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13942"
+    ],
+    "date": "2021-01"
+   },
+   "rig": {
+    "value": "무늬오징어 기준: 얕은 곳용 에기, 조류가 빠르면 3호 일반형. 찌낚시 채비는 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13942"
+    ],
+    "date": "2021-01"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "4",
+  "displayName": "섭지코지 북쪽 갯바위(방두곶 좌측)",
+  "aliases": [
+   "방두곶 좌측 갯바위",
+   "섭지해녀의 집 앞"
+  ],
+  "access": "walk",
+  "matchNote": "공공좌표는 섭지코지 북쪽 해안으로 섭지방파제에서 약 100m, 섭지해녀의 집에서 동쪽으로 약 280m. 낚시춘추의 '섭지방파제 바로 아래 갯바위'와 같은 해안이지만 같은 자리인지는 확정하지 못해, 내용마다 기준 위치를 밝힘.",
+  "fields": {
+   "bottom": {
+    "value": "섭지해녀의 집 앞 기준: 모래 바닥에 수중여가 많고 갯바위와 해변이 붙어 있음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "footing": null,
+   "parking": {
+    "value": "섭지해녀의 집 앞 기준: 내비 주소는 성산읍 고성리 186-1. 주차 자리와 요금은 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "path": {
+    "value": "섭지해녀의 집 앞에서 섭지방파제 바로 아래 갯바위로 들어감. 걷는 시간은 자료에 없음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "seat": {
+    "value": "섭지해녀의 집 앞 기준: 섭지방파제 바로 아래, 길이 약 100m인 갯바위.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "port": null,
+   "landing": null,
+   "withdraw": null,
+   "hazard": null,
+   "restriction": null,
+   "species": {
+    "value": "섭지해녀의 집 앞 기준: 벵에돔, 긴꼬리벵에돔(밤), 농어, 무늬오징어, 문어, 광어.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "season": {
+    "value": "섭지해녀의 집 앞 기준: 봄부터 벵에돔·농어·무늬오징어·문어가 들어옴. 가을에는 주로 밤에 낚시함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "size": {
+    "value": "섭지해녀의 집 앞 기준: 낮 벵에돔은 30cm급, 밤에는 35cm 넘는 긴꼬리벵에돔. 섭지코지에서 67cm 돌돔 기록도 있으나 자리는 모름(2019년 5월).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798",
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20190530.22018013304"
+    ],
+    "date": "2024-09"
+   },
+   "tide": {
+    "value": "섭지해녀의 집 앞 기준: 중들물부터 중썰물까지, 만조 전후에 맞춤. 간조에는 바닥이 드러날 만큼 얕음.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "drift": {
+    "value": "섭지해녀의 집 앞 기준: 조류와 채비가 갯바위 쪽으로 밀려드는 곳. 벵에돔은 갯바위 앞 수중여 주변에서 입질.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "depth": {
+    "value": "섭지해녀의 집 앞 기준: 간조 1m 이하, 만조 평균 4m, 깊은 곳 6m.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "rig": {
+    "value": "섭지해녀의 집 앞 기준: B 구멍찌 반유동으로 수심을 고정해 씀. 현지인은 전유동보다 이쪽을 씀.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   },
+   "chum": null,
+   "headwind": {
+    "value": "섭지해녀의 집 앞 기준: 북동풍이 정면 맞바람. 풍향과 관계없이 바람이 잦은 곳.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18798"
+    ],
+    "date": "2024-09"
+   }
+  }
+ }
+]

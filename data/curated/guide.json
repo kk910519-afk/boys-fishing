@@ -1,0 +1,1416 @@
+{
+ "species": {
+  "gamseong": {
+   "habit": {
+    "value": "해조류가 있는 모래밭과 암초가 섞인 얕은 연안(수심 50m 이내)에 산다. 바닥 가까이를 다니며 조개·갯지렁이류와 해초까지 먹는다.",
+    "grade": "B",
+    "sources": [
+     "https://www.incheon.go.kr/fish/FI010201/1549",
+     "https://www.fishbase.se/summary/Acanthopagrus-schlegelii.html",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+    ],
+    "date": "2021-11"
+   },
+   "idTip": null,
+   "migration": {
+    "value": "가을에는 내만과 가까운 섬에서 낚이고, 물이 차가워지면 중거리를 거쳐 추자·거문도 같은 먼바다 섬으로 어장이 옮겨 간다.",
+    "grade": "B",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341",
+     "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916"
+    ],
+    "date": "2010-10-07"
+   },
+   "tempRange": {
+    "value": {
+     "min": 10,
+     "max": null,
+     "note": "18℃ 안팎을 좋아하고 9℃ 아래에서는 거의 먹지 않는다는 낚시인 문답 글이 근거. 상한은 근거를 못 찾음."
+    },
+    "grade": "C",
+    "sources": [
+     "https://www.innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6429"
+    ],
+    "date": "2012-12-07"
+   },
+   "months": {
+    "value": [
+     2,
+     2,
+     2,
+     1,
+     1,
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     2
+    ],
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341",
+     "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1243"
+    ],
+    "date": "2010-10-07"
+   },
+   "monthsUlleung": null,
+   "sizeSeason": {
+    "value": "가장 추운 1~3월(영등철). 마릿수는 적어도 먼바다 섬에서 연중 가장 큰 씨알을 노린다.",
+    "grade": "B",
+    "sources": [
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1243"
+    ],
+    "date": "2009-03"
+   },
+   "countSeason": {
+    "value": "9월 말~10월 말. 남해동부 가까운 섬에서 두 자릿수가 나오기도 한다. 주로 35cm급.",
+    "grade": "C",
+    "sources": [
+     "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837"
+    ],
+    "date": "2010-10-07"
+   },
+   "layer": {
+    "value": "바닥층. 미끼를 바닥에서 50cm~1m 띄워 흘린다. 수온이 낮을수록 바닥을 더 고집한다.",
+    "grade": "B",
+    "sources": [
+     "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15316",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+    ],
+    "date": "2022-05"
+   },
+   "mainMethod": {
+    "value": "구멍찌 반유동. 입질 수심을 정해 놓고 바닥층을 흘린다.",
+    "grade": "B",
+    "sources": [
+     "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10585",
+     "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100"
+    ],
+    "date": "2019-01-16"
+   },
+   "rig": {
+    "floatType": {
+     "value": "반유동 구멍찌가 기본. 멀리 던지거나 너울이 있으면 막대찌도 쓴다.",
+     "grade": "B",
+     "sources": [
+      "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10585",
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=3780"
+     ],
+     "date": "2010-10-07"
+    },
+    "buoyancy": {
+     "value": "수심 5~7m 0.5호, 8~12m 1호, 12~15m 1.5~2호. 깊은 본류는 2~3호.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10585",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858",
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791"
+     ],
+     "date": "2021-11"
+    },
+    "sinker": {
+     "value": "찌와 같은 호수의 수중찌(1호찌에 -1호). 목줄에는 조류가 느리면 B, 조금 빠르면 2B~3B.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13998"
+     ],
+     "date": "2021-02"
+    },
+    "mainLine": {
+     "value": "2~3호. 2.5호가 무난하다.",
+     "grade": "B",
+     "sources": [
+      "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13998",
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=3780"
+     ],
+     "date": "2021-02"
+    },
+    "leader": {
+     "value": "가까운 바다 1.2~1.7호, 먼바다나 큰 씨알은 2~2.5호. 길이는 3m 안팎.",
+     "grade": "B",
+     "sources": [
+      "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13998",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1243",
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=3780"
+     ],
+     "date": "2021-02"
+    },
+    "hook": {
+     "value": "감성돔바늘 2~3호(크릴). 깐새우를 쓰면 4~5호.",
+     "grade": "B",
+     "sources": [
+      "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13998"
+     ],
+     "date": "2021-02"
+    },
+    "depthSet": {
+     "value": "봉돌로 바닥을 재고 바닥에서 50cm~1m 띄운다. 입질이 없으면 50cm씩 깊게, 자꾸 걸리면 50cm 얕게.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15316"
+     ],
+     "date": "2022-05"
+    },
+    "hold": {
+     "value": "뒷줄을 자주 살짝 잡아 미끼를 띄운다. 바닥에 걸리는 자리도 이렇게 넘긴다.",
+     "grade": "B",
+     "sources": [
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15316"
+     ],
+     "date": "2022-05"
+    },
+    "rod": {
+     "value": "1호 5.3m가 기본. 큰 씨알이나 거친 자리는 1.5호.",
+     "grade": "B",
+     "sources": [
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=3780",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1243"
+     ],
+     "date": "2009-03"
+    }
+   },
+   "chum": {
+    "mix": {
+     "value": "크릴 5장에 감성돔 집어제 2봉, 압맥 1~2봉. 잡어가 많으면 옥수수를 더한다.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14099",
+      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341"
+     ],
+     "date": "2021-03"
+    },
+    "amount": {
+     "value": "6~7시간에 크릴 4~5장. 사람과 상황에 따라 3~10장까지 차이가 난다.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14099",
+      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341"
+     ],
+     "date": "2021-03"
+    },
+    "interval": {
+     "value": "동트기 20~30분 전에 넉넉히 뿌려 두고, 낚시하는 동안 끊기지 않게 조금씩 꾸준히.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14099",
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+      "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837"
+     ],
+     "date": "2021-03"
+    },
+    "baitfish": {
+     "value": "잡어가 못 따먹는 미끼(손톱만 한 게, 민물새우, 옥수수)로 바꾸고, 무거운 채비로 잡어층을 빨리 지난다.",
+     "grade": "B",
+     "sources": [
+      "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341",
+      "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100"
+     ],
+     "date": "2019-01-16"
+    },
+    "bait": {
+     "value": "크릴이 기본. 잡어가 많으면 깐새우·게·민물새우·옥수수.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13998",
+      "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341"
+     ],
+     "date": "2021-02"
+    }
+   }
+  },
+  "bengeo": {
+   "habit": {
+    "value": "갯바위와 여 주변에 붙어 사는 붙박이. 해초도 먹으며, 중하층에 있다가 먹이를 보면 떠오른다.",
+    "grade": "B",
+    "sources": [
+     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+     "https://www.fishbase.se/summary/Girella-punctata.html",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205"
+    ],
+    "date": "2026-12-25"
+   },
+   "idTip": {
+    "value": "아가미뚜껑 테두리에 검은 띠가 없으면 벵에돔, 있으면 긴꼬리. 벵에돔은 비늘이 크고 이빨이 부드러우며 꼬리 끝이 덜 파였다. 꼬리 모양만으로는 헷갈리니 아가미를 본다.",
+    "grade": "B",
+    "sources": [
+     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+    ],
+    "date": "2026-12-25"
+   },
+   "migration": {
+    "value": "멀리 옮기지 않는 붙박이다. 제주는 산란 무렵인 4~5월에 갯바위에서 뜸해지고, 겨울 해거름에는 얕은 여밭까지 들어온다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
+     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94"
+    ],
+    "date": "2026-12-25"
+   },
+   "tempRange": {
+    "value": {
+     "min": 16,
+     "max": 20,
+     "note": "16~18℃에서 가장 활발. 동해는 18~19℃에 절정. 11℃ 이하와 27℃ 이상은 거의 안 먹고, 25℃를 넘으면 낮 입질이 끊긴다."
+    },
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1814",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11743",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797"
+    ],
+    "date": "2018-06"
+   },
+   "months": {
+    "value": [
+     2,
+     2,
+     1,
+     1,
+     2,
+     3,
+     3,
+     2,
+     2,
+     2,
+     2,
+     2
+    ],
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11743",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205"
+    ],
+    "date": "2026-08"
+   },
+   "monthsUlleung": {
+    "value": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     2,
+     2,
+     2,
+     1,
+     0
+    ],
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=4981",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3943"
+    ],
+    "date": "2012-08"
+   },
+   "sizeSeason": {
+    "value": "12~3월. 45cm가 넘는 큰 벵에돔은 겨울에 잘 낚인다. 남해 먼바다는 1~2월, 제주는 2~3월.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205"
+    ],
+    "date": "2026-08"
+   },
+   "countSeason": {
+    "value": "6~7월 장마철.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+    ],
+    "date": "2026-08"
+   },
+   "layer": {
+    "value": "중하층에 있다가 밑밥에 떠오른다. 보통 3~8m, 겨울에는 6m 아래 중하층까지 노린다.",
+    "grade": "B",
+    "sources": [
+     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+     "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561"
+    ],
+    "date": "2026-12-25"
+   },
+   "mainMethod": {
+    "value": "0찌 전유동(제로조법). 가벼운 채비를 밑밥과 함께 천천히 가라앉힌다. 겨울에는 막대찌 반유동도 쓴다.",
+    "grade": "B",
+    "sources": [
+     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+     "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100",
+     "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561"
+    ],
+    "date": "2026-12-25"
+   },
+   "rig": {
+    "floatType": {
+     "value": "전유동 구멍찌. 물 위까지 떠오르면 목줄찌로 바꾼다.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100",
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933"
+     ],
+     "date": "2026-08"
+    },
+    "buoyancy": {
+     "value": "0호 기본, 더 천천히 가라앉힐 때 00호. 파도나 조류가 있으면 G2, 너울·급류·겨울 깊은 곳은 B.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933"
+     ],
+     "date": "2026-08"
+    },
+    "sinker": {
+     "value": "무봉돌로 시작하고, 안 내려가면 목줄에 G5~G2 좁쌀봉돌.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13998",
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933"
+     ],
+     "date": "2026-08"
+    },
+    "mainLine": {
+     "value": "2~3호. 예민하게 하려면 1.7호.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933",
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561"
+     ],
+     "date": "2026-08"
+    },
+    "leader": {
+     "value": "30cm 이하 1.2~1.5호, 35~40cm 1.5~2호, 45cm 넘으면 2.5~3호. 길이 3~4m.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933",
+      "https://www.badatime.com/gearing/5"
+     ],
+     "date": "2026-08"
+    },
+    "hook": {
+     "value": "벵에돔바늘 6~7호. 작은 씨알은 5호, 큰 씨알은 8~9호.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933"
+     ],
+     "date": "2026-08"
+    },
+    "depthSet": {
+     "value": "두 발(약 3.5m)에서 시작해 반 발씩 깊게. 8m보다 깊게 줄 일은 드물고, 떠오르면 다시 얕게.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+     ],
+     "date": "2026-08"
+    },
+    "hold": {
+     "value": "원줄을 조류 반대쪽으로 살짝 끌거나 팽팽하게 잡아 준다. 잡아 줄 때 입질이 잘 든다. 조류가 셀수록 약하게.",
+     "grade": "B",
+     "sources": [
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+     ],
+     "date": "2026-08"
+    },
+    "rod": {
+     "value": "1호 5.3m가 기본(30~40cm). 40cm가 넘으면 1.2~1.5호.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://www.badatime.com/gearing/5",
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561"
+     ],
+     "date": "2026-08"
+    }
+   },
+   "chum": {
+    "mix": {
+     "value": "크릴 3kg(약 2장)에 벵에돔 집어제 1봉. 빵가루를 섞을 때는 빵가루와 집어제를 1:1로.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1312",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3943"
+     ],
+     "date": "2012-08"
+    },
+    "amount": null,
+    "interval": {
+     "value": "조금씩 자주. 한 번 던질 때마다 2~4주걱을 나눠 준다.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561"
+     ],
+     "date": "2026-08"
+    },
+    "baitfish": {
+     "value": "발밑에 밑밥 3~4주걱으로 잡어를 묶어 두고, 멀리 던진 찌 둘레에는 1주걱만 준다.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+     ],
+     "date": "2026-12-25"
+    },
+    "bait": {
+     "value": "작은 크릴이 기본. 빵가루 경단도 듣고, 겨울 내만은 홍갯지렁이.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1312",
+      "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561",
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933"
+     ],
+     "date": "2026-12-25"
+    }
+   }
+  },
+  "ginkkori": {
+   "habit": {
+    "value": "무리 지어 옮겨 다니는 회유성. 조류가 흐르는 본류 언저리에서 먹고, 수면 가까이까지 빠르게 떠오른다.",
+    "grade": "B",
+    "sources": [
+     "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797"
+    ],
+    "date": "2026-10-18"
+   },
+   "idTip": {
+    "value": "아가미뚜껑 테두리가 검으면 긴꼬리벵에돔. 비늘이 작고 촘촘하며 몸이 날씬하고 꼬리가 깊게 파였다. 이빨이 톱니처럼 딱딱해 목줄이 잘 끊긴다.",
+    "grade": "B",
+    "sources": [
+     "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94",
+     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+    ],
+    "date": "2026-12-25"
+   },
+   "migration": {
+    "value": "난류를 따라 여름~가을에 남해 먼 섬과 울릉도까지 퍼지고, 물이 차가워지면 제주로 몰린다. 남해 먼 섬에서는 11월 중순께 빠진다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=4981"
+    ],
+    "date": "2026-08"
+   },
+   "tempRange": {
+    "value": {
+     "min": 20,
+     "max": 26,
+     "note": "제주도 해양수산연구원은 24℃ 전후를 최적으로 본다. 20℃가 넘으면 겨울에도 위층에서 입질한다. 26℃는 벵에돔류 전체의 서식 상한."
+    },
+    "grade": "C",
+    "sources": [
+     "https://jeju.go.kr/jori/news/report.htm?act=view&seq=1524456",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=4510",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797"
+    ],
+    "date": "2025-09-08"
+   },
+   "months": {
+    "value": [
+     2,
+     2,
+     1,
+     0,
+     1,
+     2,
+     3,
+     2,
+     3,
+     3,
+     2,
+     2
+    ],
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+    ],
+    "date": "2026-08"
+   },
+   "monthsUlleung": {
+    "value": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     2,
+     2,
+     2,
+     2,
+     2,
+     1,
+     0
+    ],
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=4981",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+    ],
+    "date": "2026-08"
+   },
+   "sizeSeason": {
+    "value": "남해 먼바다는 9~10월(35~45cm), 제주는 12~1월(45~50cm).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+    ],
+    "date": "2026-08"
+   },
+   "countSeason": {
+    "value": "6월 말~7월 장마철.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+    ],
+    "date": "2026-08"
+   },
+   "layer": {
+    "value": "위층. 활발하면 수면 1~2m까지 뜨고, 해거름에는 1.5~2.5m를 노린다.",
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=4510"
+    ],
+    "date": null
+   },
+   "mainMethod": {
+    "value": "0찌 전유동으로 조류를 태워 흘린다. 밑밥에 떠오른 무리를 위층에서 받아 낸다.",
+    "grade": "B",
+    "sources": [
+     "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205"
+    ],
+    "date": "2026-10-18"
+   },
+   "rig": {
+    "floatType": {
+     "value": "전유동 구멍찌. 급류에는 비스듬히 흐르는 기울찌, 밤에는 전지찌.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+     ],
+     "date": "2026-08"
+    },
+    "buoyancy": {
+     "value": "0~00호. 급류는 G2~B, 밤낚시는 B.",
+     "grade": "B",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94"
+     ],
+     "date": "2026-10-18"
+    },
+    "sinker": {
+     "value": "G5~G8 좁쌀봉돌을 목줄에 나눠 단다.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+     ],
+     "date": null
+    },
+    "mainLine": {
+     "value": "2~3호. 큰 씨알을 노리면 4호.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+     ],
+     "date": "2026-08"
+    },
+    "leader": {
+     "value": "30~40cm급 1.7~2호, 끝에 2.5~3호를 2m 덧대면 덜 끊긴다. 45cm가 넘으면 4~5호.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+     ],
+     "date": "2026-08"
+    },
+    "hook": {
+     "value": "긴꼬리벵에돔 전용바늘 7~9호.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+     ],
+     "date": null
+    },
+    "depthSet": {
+     "value": "찌 밑 1.5~2.5m로 얕게 준다(대체로 1.5~4m). 한낮에 멀리 노릴 때만 더 깊게.",
+     "grade": "C",
+     "sources": [
+      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+     ],
+     "date": "2026-08"
+    },
+    "hold": {
+     "value": "살짝 잡아 입질을 받는다. 입질하면 베일을 연 채 대를 천천히 세우며 닫아 충격을 줄인다.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+     ],
+     "date": "2026-08"
+    },
+    "rod": {
+     "value": "1.5~1.75호. 45cm가 넘는 급은 1.7~2호.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+     ],
+     "date": "2026-08"
+    }
+   },
+   "chum": {
+    "mix": {
+     "value": "크릴 5장에 집어제 1봉, 빵가루 2봉. 빵가루는 천천히 가라앉고 넓게 퍼진다.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1312"
+     ],
+     "date": "2010-11"
+    },
+    "amount": {
+     "value": "오전 낚시에 크릴 4장과 집어제 2봉.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+     ],
+     "date": null
+    },
+    "interval": {
+     "value": "던지기 전 3주걱, 던진 뒤 3주걱, 그 뒤로 1m 간격으로 4주걱을 이어 준다(본류).",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+     ],
+     "date": null
+    },
+    "baitfish": {
+     "value": "낮에는 발밑에만 밑밥을 줘 잡어를 묶고 멀리 노린다. 해거름에 잡어가 빠지면 밑밥을 아주 조금만.",
+     "grade": "B",
+     "sources": [
+      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
+      "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94"
+     ],
+     "date": "2026-10-18"
+    },
+    "bait": {
+     "value": "크릴이 기본. 빵가루와 청갯지렁이도 쓴다.",
+     "grade": "B",
+     "sources": [
+      "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94",
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+     ],
+     "date": "2026-10-18"
+    }
+   }
+  },
+  "chamdom": {
+   "habit": {
+    "value": "수심 10~50m의 암초와 거친 바닥에 주로 산다. 새우부터 멸치 같은 작은 물고기까지 가리지 않고 먹는다.",
+    "grade": "B",
+    "sources": [
+     "https://www.fishbase.se/summary/Pagrus-major.html",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292"
+    ],
+    "date": null
+   },
+   "idTip": {
+    "value": "붉은 몸에 파란 점이 흩어져 있고, 꼬리지느러미 뒤 가장자리가 검다.",
+    "grade": "A",
+    "sources": [
+     "https://www.mbris.kr/pub/marine/tsearch/tsearchDetail.do?spcTxnId=270000012524"
+    ],
+    "date": null
+   },
+   "migration": {
+    "value": "겨울에는 남해와 제주의 깊은 곳에서 지내고, 봄에 물이 따뜻해지면 산란하러 얕은 연안으로 들어온다.",
+    "grade": "B",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=4866",
+     "https://www.fishbase.se/summary/Pagrus-major.html"
+    ],
+    "date": null
+   },
+   "tempRange": {
+    "value": {
+     "min": 15,
+     "max": 28,
+     "note": "15℃를 넘으면 위층까지 올라와 활발하다. 10℃ 안팎이면 먹이활동이 줄고 8℃가 저온 한계. 산란은 17~21℃."
+    },
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=4866",
+     "http://oak.go.kr/central/journallist/journaldetail.do?article_seq=14316",
+     "https://koreascience.kr/article/JAKO200810103441792.page"
+    ],
+    "date": null
+   },
+   "months": {
+    "value": [
+     1,
+     1,
+     1,
+     2,
+     3,
+     3,
+     2,
+     2,
+     3,
+     3,
+     3,
+     2
+    ],
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292"
+    ],
+    "date": "2026-10"
+   },
+   "monthsUlleung": null,
+   "sizeSeason": {
+    "value": "4~6월 산란기. 남해에서 큰 씨알이 가장 잘 나온다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+    ],
+    "date": "2026-10"
+   },
+   "countSeason": {
+    "value": "7~8월 밤낚시와 9~11월.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+    ],
+    "date": "2026-10"
+   },
+   "layer": {
+    "value": "초반에는 바닥층(10~16m). 밑밥이 들어가면 중층까지 뜨고, 가을 밤에는 위층에서도 문다.",
+    "grade": "B",
+    "sources": [
+     "https://www.badatime.com/gearing/6",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+    ],
+    "date": "2026-10"
+   },
+   "mainMethod": {
+    "value": "본류를 태워 멀리 흘리는 고부력 반유동. 물이 따뜻하고 맑으면 전유동.",
+    "grade": "B",
+    "sources": [
+     "https://www.badatime.com/gearing/6",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292"
+    ],
+    "date": "2026-10"
+   },
+   "rig": {
+    "floatType": {
+     "value": "고부력 구멍찌 반유동. 조류가 느리고 고기가 떴을 때는 전유동.",
+     "grade": "B",
+     "sources": [
+      "https://www.badatime.com/gearing/6",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+     ],
+     "date": "2026-10"
+    },
+    "buoyancy": {
+     "value": "2~3호. 얕거나 느리면 1.5호, 급류는 4~5호. 전유동은 B~3B.",
+     "grade": "B",
+     "sources": [
+      "https://www.badatime.com/gearing/6",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+     ],
+     "date": "2026-10"
+    },
+    "sinker": {
+     "value": "찌와 같은 호수의 수중찌나 수중봉돌(3호찌에 -3호). 목줄에는 B 하나.",
+     "grade": "B",
+     "sources": [
+      "https://www.badatime.com/gearing/6",
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292"
+     ],
+     "date": null
+    },
+    "mainLine": {
+     "value": "4~5호. 멀리 흘리므로 200m쯤 감는다.",
+     "grade": "B",
+     "sources": [
+      "https://www.badatime.com/gearing/6",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+     ],
+     "date": "2026-10"
+    },
+    "leader": {
+     "value": "3~5호. 원줄보다 한 단계 가늘게. 길이 3.5~4m.",
+     "grade": "B",
+     "sources": [
+      "https://www.badatime.com/gearing/6",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+     ],
+     "date": "2026-10"
+    },
+    "hook": {
+     "value": "참돔바늘 10~12호. 작은 씨알은 8~9호.",
+     "grade": "B",
+     "sources": [
+      "https://www.badatime.com/gearing/6",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820",
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292"
+     ],
+     "date": "2026-10"
+    },
+    "depthSet": {
+     "value": "바닥 수심에서 시작. 입질이 없으면 한 발씩 깊게, 걸리면 다시 얕게. 본류는 실제 수심보다 5m쯤 더 준다.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+     ],
+     "date": "2026-10"
+    },
+    "hold": {
+     "value": "흘리는 동안 자주 잡아 미끼를 움직인다. 움직이는 미끼에 잘 덤빈다.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820",
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292"
+     ],
+     "date": "2026-10"
+    },
+    "rod": {
+     "value": "2호가 기본. 거친 자리나 밤낚시는 2.5~3호, 가까운 바다의 잔 씨알은 1~1.5호.",
+     "grade": "B",
+     "sources": [
+      "https://www.badatime.com/gearing/6",
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+     ],
+     "date": "2026-10"
+    }
+   },
+   "chum": {
+    "mix": {
+     "value": "발밑에서 조류가 뻗어 나가면 크릴만으로 충분하다. 본류가 멀면 집어제를 많이 섞어 멀리 던진다.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+     ],
+     "date": "2026-10"
+    },
+    "amount": {
+     "value": "오전 낚시에 크릴 10장 이상. 감성돔의 두 배쯤.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+     ],
+     "date": "2026-10"
+    },
+    "interval": {
+     "value": "조류 위쪽에 일정한 간격으로 끊기지 않게 뿌린다.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292"
+     ],
+     "date": null
+    },
+    "baitfish": null,
+    "bait": {
+     "value": "낮에는 크릴, 밤에는 청갯지렁이 3~4마리.",
+     "grade": "C",
+     "sources": [
+      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+     ],
+     "date": "2021-11"
+    }
+   }
+  },
+  "doldom": {
+   "habit": {
+    "value": "연안 암초에 붙어 산다. 새 부리처럼 단단한 이빨로 성게·소라·조개·게를 깨 먹는 육식성.",
+    "grade": "B",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116",
+     "https://www.fishbase.se/summary/Oplegnathus-fasciatus.html"
+    ],
+    "date": "2012-08-09"
+   },
+   "idTip": {
+    "value": "이빨이 붙어 새 부리 모양이다. 닮은 강담돔은 몸에 검은 반점이 빽빽해 구별된다.",
+    "grade": "C",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+     "https://www.mbris.kr/pub/marine/tsearch/tsearchDetail.do?spcTxnId=270000012287"
+    ],
+    "date": "2009-07-06"
+   },
+   "migration": {
+    "value": "겨울에는 갯바위에서 떨어진 깊은 곳에 머물고, 초여름 산란기에 얕은 직벽까지 붙는다. 가을부터 다시 깊어진다.",
+    "grade": "B",
+    "sources": [
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+    ],
+    "date": "2024-07"
+   },
+   "tempRange": {
+    "value": {
+     "min": 20,
+     "max": null,
+     "note": "20℃ 이상이 알맞다. 18℃ 가까이 오르면 갯바위로 붙기 시작한다. 상한은 근거를 못 찾음."
+    },
+    "grade": "B",
+    "sources": [
+     "https://oak.go.kr/central/journallist/journaldetail.do?article_seq=16218",
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116"
+    ],
+    "date": "2012-08-09"
+   },
+   "months": {
+    "value": [
+     0,
+     0,
+     0,
+     0,
+     1,
+     3,
+     3,
+     2,
+     3,
+     3,
+     1,
+     0
+    ],
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116"
+    ],
+    "date": "2024-07"
+   },
+   "monthsUlleung": null,
+   "sizeSeason": {
+    "value": "6~8월 산란기. 얕은 직벽으로 굵은 씨알이 붙는다.",
+    "grade": "B",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+    ],
+    "date": "2024-07"
+   },
+   "countSeason": {
+    "value": "6~7월과 9~10월.",
+    "grade": "B",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+    ],
+    "date": "2024-07"
+   },
+   "layer": {
+    "value": "수심 10~15m의 직벽과 수중여. 초여름에는 8~12m 중층까지 뜨고, 활성이 낮으면 20m 안팎.",
+    "grade": "B",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681"
+    ],
+    "date": "2024-07"
+   },
+   "mainMethod": {
+    "value": "원투낚시와 민장대 맥낚시. 산란기인 초여름~장마에는 민장대, 한여름~가을에는 원투.",
+    "grade": "B",
+    "sources": [
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+     "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+    ],
+    "date": "2024-07"
+   },
+   "rig": {
+    "floatType": {
+     "value": "주력은 찌 없는 원투·맥낚시. 찌낚시는 밑밥으로 띄워 노릴 때 구멍찌로 한다.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+      "https://www.badatime.com/gearing/7",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+     ],
+     "date": "2024-07"
+    },
+    "buoyancy": {
+     "value": "찌낚시를 할 때만. 고기가 떴으면 3B 안팎, 깊고 빠른 곳은 2~3호.",
+     "grade": "C",
+     "sources": [
+      "https://www.badatime.com/gearing/7",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+     ],
+     "date": "2021-11"
+    },
+    "sinker": {
+     "value": "원투는 25~50호로 자료마다 다르다. 조류가 셀수록 무겁게. 민장대는 구멍봉돌 10호.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2176"
+     ],
+     "date": "2024-07"
+    },
+    "mainLine": {
+     "value": "원투 16~18호(초보는 18호). 민장대는 카본 8~12호.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2176",
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116"
+     ],
+     "date": "2024-07"
+    },
+    "leader": {
+     "value": "원투는 10~14호(케블라 등) 40cm~1m, 바닥이 거칠면 와이어. 민장대는 6~10호 50cm~1m.",
+     "grade": "C",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2176",
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116"
+     ],
+     "date": "2024-07"
+    },
+    "hook": {
+     "value": "돌돔바늘 12~13호. 소라·게고둥은 14~15호, 민장대에 참갯지렁이는 10~12호.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116"
+     ],
+     "date": "2024-07"
+    },
+    "depthSet": {
+     "value": "봉돌을 바닥에 완전히 앉히고 원줄을 팽팽하게 감아 기다린다.",
+     "grade": "C",
+     "sources": [
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+     ],
+     "date": "2009-07-06"
+    },
+    "hold": {
+     "value": "토독거리는 예신에는 손대지 않는다. 대가 허리까지 확실히 휠 때 챈다.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+     ],
+     "date": "2024-07"
+    },
+    "rod": {
+     "value": "원투는 5~5.4m 돌돔 전용대. 맥낚시는 10~11m 돌돔 민장대.",
+     "grade": "B",
+     "sources": [
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681",
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2176"
+     ],
+     "date": "2024-07"
+    }
+   },
+   "chum": {
+    "mix": {
+     "value": "찌낚시에서만 자료가 있다. 천천히 가라앉는 가벼운 밑밥으로 고기를 띄운다.",
+     "grade": "C",
+     "sources": [
+      "https://www.badatime.com/gearing/7"
+     ],
+     "date": null
+    },
+    "amount": null,
+    "interval": null,
+    "baitfish": {
+     "value": "참갯지렁이 대신 껍데기가 단단한 성게를 쓴다. 잡어가 설치면 성게도 5분마다 확인한다.",
+     "grade": "B",
+     "sources": [
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116"
+     ],
+     "date": "2012-08-09"
+    },
+    "bait": {
+     "value": "초여름에는 참갯지렁이, 잡어가 많은 한여름부터는 성게(말똥성게). 소라·게고둥·오분자기도 쓴다.",
+     "grade": "B",
+     "sources": [
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20120810.22029003116",
+      "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18681"
+     ],
+     "date": "2024-07"
+    }
+   }
+  }
+ },
+ "situations": {
+  "fastCurrent": {
+   "value": "센 본류 가운데를 피하고 속도가 죽는 언저리를 노린다. 전유동보다 무거운 반유동으로 바꾸고 찌와 봉돌 호수를 올린다.",
+   "grade": "B",
+   "sources": [
+    "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791",
+    "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100",
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
+   ],
+   "date": "2021-11"
+  },
+  "slowCurrent": {
+   "value": "조류가 살아 있는 본류 쪽이나 먼 곳으로 던진다. 찌는 3B 이하, 봉돌도 가볍게 줄인다.",
+   "grade": "B",
+   "sources": [
+    "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14196",
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791"
+   ],
+   "date": "2021-04"
+  },
+  "stopCurrent": {
+   "value": "고기 움직임이 크게 줄어드는 시간. 밑밥으로 모으며 기다렸다가 조류가 다시 움직이기 시작하면 바로 집중한다.",
+   "grade": "B",
+   "sources": [
+    "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14196",
+    "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+   ],
+   "date": "2021-04"
+  },
+  "wind": {
+   "value": "초릿대를 수면 가까이 낮춰 원줄이 바람을 덜 받게 한다. 바람이 조류와 반대면 봉돌보다 물을 잘 타는 큰 수중찌가 낫다.",
+   "grade": "C",
+   "sources": [
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9415",
+    "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=3780"
+   ],
+   "date": "2016-03"
+  },
+  "swell": {
+   "value": "찌가 자꾸 잠기지 않게 부력에 여유를 둔다. 너울이 길면 구멍찌보다 막대찌가 채비를 덜 흔든다.",
+   "grade": "C",
+   "sources": [
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13998",
+    "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=3780"
+   ],
+   "date": "2021-02"
+  },
+  "baitfish": {
+   "value": "발밑에 밑밥을 먼저 줘 잡어를 묶고 멀리 노린다. 그래도 따먹히면 게·민물새우·옥수수처럼 잡어에 강한 미끼로 바꾼다.",
+   "grade": "B",
+   "sources": [
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+    "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+    "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+    "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341"
+   ],
+   "date": "2026-12-25"
+  },
+  "snag": {
+   "value": "찌매듭을 50cm 내려 얕게 한다. 걸리는 자리 앞에서 뒷줄을 잡아 미끼를 띄워 넘긴다. 잠길찌도 밑걸림이 적다.",
+   "grade": "B",
+   "sources": [
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15316",
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858",
+    "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+    "https://www.badatime.com/gearing/3"
+   ],
+   "date": "2022-05"
+  }
+ },
+ "tidePhases": {
+  "springTide": {
+   "value": "조류가 빠르고 물이 탁하다. 얕은 여밭과 물 맑은 경남 쪽이 유리하고, 서해·전남은 지나치게 탁해지기 쉽다.",
+   "grade": "B",
+   "sources": [
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14196",
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791",
+    "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+   ],
+   "date": "2021-04"
+  },
+  "neapTide": {
+   "value": "물이 맑고 조류가 약하다. 뻘물이 가라앉는 서해·전남이 유리하고 경남은 경계심이 커진다. 실제로는 1~2물이 가장 느리고 3물부터 살아난다.",
+   "grade": "B",
+   "sources": [
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14196",
+    "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431"
+   ],
+   "date": "2021-04"
+  },
+  "earlyFlood": {
+   "value": "멈췄던 조류가 다시 움직여 입질이 붙기 쉽다. 얕은 여밭은 아직 물이 낮으니 밑밥으로 모으는 시간.",
+   "grade": "B",
+   "sources": [
+    "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+    "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341",
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791"
+   ],
+   "date": "2009-07-06"
+  },
+  "midFlood": {
+   "value": "얕은 여밭은 이때부터 입질이 살아난다. 본류가 센 곶부리는 채비가 잘 안 내려가니 언저리를 노리거나 쉰다.",
+   "grade": "C",
+   "sources": [
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791"
+   ],
+   "date": null
+  },
+  "highSlack": {
+   "value": "만조 앞뒤로 조류가 느려지는 물돌이. 셌던 본류 자리는 이때가 기회다.",
+   "grade": "B",
+   "sources": [
+    "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20090213.22016192916",
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791"
+   ],
+   "date": "2009-02-12"
+  },
+  "earlyEbb": {
+   "value": "만조 뒤 조류가 다시 흐르며 입질이 이어진다. 깊은 직벽은 발밑부터 노린다.",
+   "grade": "B",
+   "sources": [
+    "https://innak.kr/bbs/board.php?bo_table=esbegin&wr_id=431",
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791",
+    "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341"
+   ],
+   "date": "2009-07-06"
+  },
+  "lastEbb": {
+   "value": "얕은 여밭은 중썰물을 지나면 입질이 뜸해진다. 간조 무렵에는 밑밥을 넉넉히 줘 다음 들물에 고기를 모은다.",
+   "grade": "C",
+   "sources": [
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10791"
+   ],
+   "date": null
+  }
+ },
+ "floatChoice": {
+  "jeonyudong": {
+   "value": "찌매듭 없이 모든 수심을 천천히 훑는 채비. 벵에돔처럼 떠서 무는 고기에 알맞다. 바람·파도·센 조류에는 잘 안 내려간다.",
+   "grade": "B",
+   "sources": [
+    "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100",
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10585",
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
+   ],
+   "date": "2026-08"
+  },
+  "banyudong": {
+   "value": "찌매듭으로 수심을 정하는 채비. 바닥층을 노리는 감성돔·참돔의 기본. 깊거나 조류가 세도 빨리 내려간다.",
+   "grade": "B",
+   "sources": [
+    "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100",
+    "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10585",
+    "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
+    "https://www.badatime.com/gearing/6"
+   ],
+   "date": "2019-01-16"
+  },
+  "jamsu": {
+   "value": "잠길찌는 찌가 아주 천천히 가라앉게 맞춘 채비로, 물이 차고 입질이 약할 때 쓴다. 수심은 노리는 곳보다 50cm쯤 얕게. 갯바위에서는 잠수찌보다 다루기 쉽다.",
+   "grade": "B",
+   "sources": [
+    "https://www.badatime.com/gearing/3",
+    "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1243",
+    "https://m.fishingseasons.co.kr/news_Detail.asp?menub=1&b_no=90820"
+   ],
+   "date": "2026-10"
+  }
+ },
+ "safety": {
+  "waveLimit": {
+   "value": "갯바위만 따로 정한 파고 기준은 찾지 못했다. 낚시어선은 파고 2m 또는 풍속 12m/s 이상 예보면 출항이 제한되고, 기상특보 때는 해경이 갯바위 낚시를 하지 말라고 안내한다.",
+   "grade": "A",
+   "sources": [
+    "https://law.go.kr/LSW/lsRvsDocListP.do?chrClsCd=010202&lsId=011692&lsRvsGubun=all",
+    "https://www.kcg.go.kr/yeosucgs/na/ntt/selectNttInfo.do?nttSn=40523",
+    "https://www.kcg.go.kr/jejucgs/na/ntt/selectNttInfo.do?nttSn=28291&mi=2419"
+   ],
+   "date": "2022-09-15"
+  },
+  "swell": {
+   "value": "너울은 잔잔한 바다에서 갑자기 큰 물결로 오고, 방파제 등에 부딪히며 크게 세진다. 특보가 풀릴 때까지 갯바위에 나가지 않는다.",
+   "grade": "A",
+   "sources": [
+    "https://www.mois.go.kr/frt/bbs/type002/commonSelectBoardArticle.do?bbsId=BBSMSTR_000000000530&nttId=118119",
+    "https://www.kcg.go.kr/sacheoncgs/na/ntt/selectNttInfo.do?nttSn=51311",
+    "https://www.weather.go.kr/busan/html/news/notice_view.jsp?pageNo=89&articleno=3000&boardId=press2"
+   ],
+   "date": "2025-06-04"
+  },
+  "isolation": {
+   "value": "물에 잠긴 흔적이 있는 갯바위에는 자리 잡지 않는다. 만조 시각을 먼저 확인한다. 밀물은 갯벌에서 시속 7~15km로, 걸음보다 2~3배 빠르다.",
+   "grade": "A",
+   "sources": [
+    "https://www.kcg.go.kr/jejucgs/na/ntt/selectNttInfo.do?nttSn=28291&mi=2419",
+    "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=22&docSeq=11290&menuSeq=1009",
+    "https://www.kcg.go.kr/kcg/na/ntt/selectNttInfo.do?nttSn=22502"
+   ],
+   "date": "2021-02-25"
+  },
+  "gear": {
+   "value": "몸에 맞는 구명조끼와 미끄럼 방지 신발은 필수. 혼자 가지 말고, 가는 곳과 돌아올 시각을 가족에게 알린다. 밤을 새우면 보조배터리도 챙긴다.",
+   "grade": "A",
+   "sources": [
+    "https://www.mof.go.kr/doc/ko/selectDoc.do?bbsSeq=22&docSeq=11290&menuSeq=1009",
+    "https://m.korea.kr/multi/visualNewsView.do?newsId=148905085"
+   ],
+   "date": "2022-08-24"
+  }
+ }
+}

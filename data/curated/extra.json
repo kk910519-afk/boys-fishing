@@ -1,0 +1,611 @@
+[
+ {
+  "officialId": "105",
+  "region": "chuja",
+  "displayName": "오리똥여 부근",
+  "aliases": [
+   "오리똥여"
+  ],
+  "access": "boat",
+  "matchNote": "해수부 무인도서 목록의 오리똥여(신양리)가 공공데이터 좌표에서 남쪽 약 150m다. 좌표 자체는 하추자도 남쪽 끝 해안에서 약 40m 앞바다에 찍혀 있다. 방송도 신양리항 앞 여로 소개했다. 아래 내용은 오리똥여 기준이다.",
+  "fields": {
+   "bottom": {
+    "value": "오리똥여 쪽에서 망여골까지 이어지는 하추자도 남쪽 해안은 여밭이다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627"
+    ],
+    "date": "2012-02"
+   },
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": {
+    "value": "하추자도 신양리항 앞에 있는 여다. 이 여로 나가는 배의 출항지는 자료에서 특정하지 못했다. 본섬 여객선은 제주–추자–완도 송림블루오션호(진도 노선은 2026-12-31 종료 보도).",
+    "grade": "C",
+    "sources": [
+     "http://m.fishingtv.kr/FSTV/program/vod?pidx=9461",
+     "https://www.segye.com/newsView/20261104518167",
+     "https://www.jnilbo.com/news/articleView.html?idxno=90000089239"
+    ],
+    "date": "2026-12-03"
+   },
+   "landing": {
+    "value": "오리똥여에 이틀 연속 내려 낚시한 방송 기록이 있다(2020년 2월). 여의 어느 쪽에 내리는지는 확인 못함.",
+    "grade": "C",
+    "sources": [
+     "http://m.fishingtv.kr/FSTV/program/vod?pidx=9461"
+    ],
+    "date": "2020-02-17"
+   },
+   "withdraw": null,
+   "hazard": {
+    "value": "오리똥여가 왼쪽으로 보이는 근처 본섬 해안은 가파른 절벽 중간의 좁은 길로 내려간다고 한다. 이 포인트로 가는 길인지는 확인 못했으니 걸어서 찾아가지 않는다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11475"
+    ],
+    "date": "2018-02"
+   },
+   "restriction": {
+    "value": "해수부 목록에서 '이용가능' 무인도서라 낚시가 허용된다. 제주도 낚시통제구역의 현행 고시는 확인 못함.",
+    "grade": "A",
+    "sources": [
+     "https://uii.mof.go.kr/UII/mn/map/view.do?uiiIndxNo=4162",
+     "https://uii.mof.go.kr/UII/mn/intro/guide/view.do"
+    ],
+    "date": "2026-12-31"
+   },
+   "species": {
+    "value": "감성돔(방송)과 80cm급 참돔(낚시춘추) 기록이 있다.",
+    "grade": "C",
+    "sources": [
+     "http://m.fishingtv.kr/FSTV/program/vod?pidx=9461",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11654"
+    ],
+    "date": "2020-02-17"
+   },
+   "season": {
+    "value": "감성돔은 한겨울 저수온기(2020년 2월 방송), 참돔은 4월 초(2018년 기사) 기록이 있다.",
+    "grade": "C",
+    "sources": [
+     "http://m.fishingtv.kr/FSTV/program/vod?pidx=9461",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11654"
+    ],
+    "date": "2020-02-17"
+   },
+   "size": {
+    "value": "감성돔 채비에 80cm급 참돔이 한 마리 나왔다(2018년 봄).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11654"
+    ],
+    "date": "2018-05"
+   },
+   "tide": {
+    "value": "기다리던 썰물 때 큰 감성돔 입질을 받은 방송 기록이 있다.",
+    "grade": "C",
+    "sources": [
+     "http://m.fishingtv.kr/FSTV/program/vod?pidx=9461"
+    ],
+    "date": "2020-02-17"
+   },
+   "drift": {
+    "value": "본류에 태워 흘리는 낚시로 감성돔을 노렸다(방송). 조류가 흐르는 방향은 확인 못함.",
+    "grade": "C",
+    "sources": [
+     "http://m.fishingtv.kr/FSTV/program/vod?pidx=9461"
+    ],
+    "date": "2020-02-03"
+   },
+   "depth": null,
+   "rig": {
+    "value": "섬 전체 일반: 여밭 감성돔은 0.5호 반유동에 원줄 2.5호, 목줄 2호. 채비 수심은 7m에서 시작해 밑걸림을 보며 맞춘다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627"
+    ],
+    "date": "2012-02"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 크릴 3kg에 집어제 1봉. 바람이 세면 집어제를 늘려 뭉쳐서 멀리 던진다. 압맥은 많이 넣지 않는다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627"
+    ],
+    "date": "2012-02"
+   },
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "975",
+  "region": "chuja",
+  "displayName": "이섬(검둥여 쪽)",
+  "aliases": [
+   "이도",
+   "이섬 검등여"
+  ],
+  "access": "boat",
+  "matchNote": "공공데이터 좌표가 지도 해안선 기준 이섬(해수부 이름 이도, 영흥리 산66)에서 약 7m, 검둥여는 동쪽 약 240m다. 낚시춘추의 '이섬 검등여'와 맞는다고 보았다. 북동쪽 좌표 33.985, 126.341의 다른 검둥여와 혼동하지 않는다.",
+  "fields": {
+   "bottom": null,
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": {
+    "value": "하추자도 묵리 낚싯배가 이섬에 내려준 기록이 있다(2012년 12월). 본섬 여객선은 제주–추자–완도 송림블루오션호(진도 노선은 2026-12-31 종료 보도).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3465",
+     "https://www.segye.com/newsView/20261104518167",
+     "https://www.jnilbo.com/news/articleView.html?idxno=90000089239"
+    ],
+    "date": "2026-12-03"
+   },
+   "landing": null,
+   "withdraw": null,
+   "hazard": null,
+   "restriction": {
+    "value": "해수부 목록에서 이섬(이도)은 '이용가능' 무인도서라 낚시가 허용된다. 제주도 낚시통제구역의 현행 고시는 확인 못함.",
+    "grade": "A",
+    "sources": [
+     "https://uii.mof.go.kr/UII/mn/map/view.do?uiiIndxNo=1642",
+     "https://uii.mof.go.kr/UII/mn/intro/guide/view.do"
+    ],
+    "date": "2026-12-31"
+   },
+   "species": {
+    "value": "감성돔. 2014년 11월 낚시대회 때 '이섬 검등여'에서 여러 마리 낚였다. 섬 주변에서는 봄에 농어도 낚였다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=8358",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3781"
+    ],
+    "date": "2015-01"
+   },
+   "season": {
+    "value": "섬 전체 일반: 이섬 감성돔은 11월 하순부터 12월 말까지 기록이 있다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=8358",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10490",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11475",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3465"
+    ],
+    "date": "2018-02"
+   },
+   "size": {
+    "value": "섬 전체 일반: 2017년 12월 이섬 등 상추자권 섬에서 저마다 4~10마리를 낚았고 35~38cm가 많았다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11475"
+    ],
+    "date": "2018-02"
+   },
+   "tide": null,
+   "drift": null,
+   "depth": {
+    "value": "섬 전체 일반: 이섬은 얕은 여밭보다 약간 깊은 곳으로 꼽힌다. 이 자리의 수치는 확인 못함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10490"
+    ],
+    "date": "2017-01"
+   },
+   "rig": {
+    "value": "섬 전체 일반: 1월 말까지 감성돔은 찌밑수심 8~9m에 맞추고 그 깊이의 수중턱이나 수중여를 노린다. 더 얕은 자리는 바닥에 맞춘다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11475"
+    ],
+    "date": "2018-02"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 크릴 3kg에 집어제 1봉. 바람이 세면 집어제를 늘려 뭉쳐서 멀리 던진다. 압맥은 많이 넣지 않는다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627"
+    ],
+    "date": "2012-02"
+   },
+   "headwind": {
+    "value": "섬 전체 일반: 북서풍. 강하게 불면 배가 이섬 등 상추자권 섬으로 나가지 못한 날이 있었다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3465"
+    ],
+    "date": "2013-02"
+   }
+  }
+ },
+ {
+  "officialId": "642",
+  "region": "chuja",
+  "displayName": "청석",
+  "aliases": [
+   "청석 갯바위",
+   "상추자도 청석 갯바위"
+  ],
+  "access": "walk",
+  "matchNote": "낚시춘추가 청석을 상추자도 북쪽 끝의 다무래미·새말과 한데 묶고 목개 용둠벙과도 함께 적어, 다무래미와 목개 사이인 공공데이터 좌표와 맞는다. 공공데이터에 청석이 두 곳(642, 646, 약 150m 간격)이라 정확한 경계는 불확실하다.",
+  "fields": {
+   "bottom": {
+    "value": "새말·다무래미 일대와 함께 여밭으로 꼽힌다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=8358"
+    ],
+    "date": "2015-01"
+   },
+   "footing": null,
+   "parking": null,
+   "path": {
+    "value": "상추자도 본섬 자리다. 추자도는 커서 포인트 사이 이동에 차가 필요하다. 차 세울 곳, 갯바위로 내려가는 길, 걷는 시간은 확인 못함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9786"
+    ],
+    "date": "2016-06"
+   },
+   "seat": null,
+   "port": {
+    "value": "본섬 여객선은 제주–추자–완도 송림블루오션호(진도 노선은 2026-12-31 종료 보도).",
+    "grade": "C",
+    "sources": [
+     "https://www.segye.com/newsView/20261104518167",
+     "https://www.jnilbo.com/news/articleView.html?idxno=90000089239"
+    ],
+    "date": "2026-12-03"
+   },
+   "landing": null,
+   "withdraw": null,
+   "hazard": {
+    "value": "섬 전체 일반: 2017년 12월 남서풍 주의보 때 본섬 서쪽 해안에 큰 너울이 밀려들었다. 이 자리도 서쪽 해안이다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11475"
+    ],
+    "date": "2018-02"
+   },
+   "restriction": {
+    "value": "2015년 확정된 제주도 낚시통제구역 10곳에 이 자리는 없다. 이후 고시는 확인 못함. 바로 북쪽 다무래미는 준보전 무인도서라 낚시 금지이니 썰물에 길이 나도 건너가 낚시하지 않는다.",
+    "grade": "C",
+    "sources": [
+     "http://www.newsje.com/news/articleView.html?idxno=64980",
+     "https://www.headlinejeju.co.kr/news/articleView.html?idxno=244372",
+     "https://uii.mof.go.kr/UII/mn/map/view.do?uiiIndxNo=1835",
+     "https://uii.mof.go.kr/UII/mn/intro/guide/view.do"
+    ],
+    "date": "2026-12-31"
+   },
+   "species": {
+    "value": "감성돔이 주 대상이다. 봄에 볼락을 노리고 찾은 기록도 있으나 그날 조과는 없었다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3465",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=8358",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9786"
+    ],
+    "date": "2016-06"
+   },
+   "season": {
+    "value": "11월 초순, 감성돔 철이 열릴 때 다무래미와 함께 먼저 낚이는 자리로 꼽힌다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3465",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=8358"
+    ],
+    "date": "2015-01"
+   },
+   "size": {
+    "value": "2014년 11월 청석을 포함한 본섬 여밭에서 30~40cm급이 한 사람에 3~4마리꼴로 낚였다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=8358"
+    ],
+    "date": "2015-01"
+   },
+   "tide": {
+    "value": "섬 전체 일반: 추자도의 얕은 여밭은 대개 들물 자리다. 사리 무렵 들물에 물색까지 흐리면 확률이 높다고 한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627"
+    ],
+    "date": "2012-02"
+   },
+   "drift": null,
+   "depth": {
+    "value": "자료가 엇갈린다. 얕은 여밭이라는 글(2012년)과 본섬에서는 깊은 편이라는 글(2016년)이 있다. 수치는 확인 못함.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9786"
+    ],
+    "date": "2016-06"
+   },
+   "rig": {
+    "value": "섬 전체 일반: 여밭 감성돔은 0.5호 반유동에 원줄 2.5호, 목줄 2호. 채비 수심은 7m에서 시작해 밑걸림을 보며 맞춘다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627"
+    ],
+    "date": "2012-02"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 크릴 3kg에 집어제 1봉. 바람이 세면 집어제를 늘려 뭉쳐서 멀리 던진다. 압맥은 많이 넣지 않는다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=2627"
+    ],
+    "date": "2012-02"
+   },
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "515",
+  "region": "yeosu",
+  "displayName": "연도 대바위",
+  "aliases": [
+   "소리도 대바위"
+  ],
+  "access": "boat",
+  "matchNote": "연도와 소리도는 같은 섬이다. 경상일보와 낚시춘추가 덕포마을 쪽 대바위로 적었고, 공공데이터 좌표(34.4127, 127.7889)도 덕포 갯바위에서 남서쪽 약 840m 연도 해안이라 맞는다.",
+  "fields": {
+   "bottom": {
+    "value": "직벽 갯바위다. 바로 옆 용문신터 홈통 쪽에는 수중여와 수중턱이 많다고 한다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053",
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "footing": {
+    "value": "대바위에서 용문신터 홈통 입구 쪽 1번 자리는 2명이 낚시할 수 있다고 한다. 높이와 미끄러움은 확인 못함.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "parking": null,
+   "path": null,
+   "seat": {
+    "value": "대바위 옆 용문신터 홈통에 자리가 둘 있다. 1번은 홈통 입구, 2번은 홈통 쪽이다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "port": {
+    "value": "섬 전체 일반: 여수 국동항에서 낚싯배로 1시간쯤 걸렸다(2019년). 연도 역포마을 민박집 낚싯배도 갯바위로 나갔다(2016년).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12315",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2019-04"
+   },
+   "landing": null,
+   "withdraw": {
+    "value": "섬 전체 일반: 2019년 기사의 국동항 배는 밤에 나가 낮 12시에 철수했다. 시각은 배마다 다르니 타기 전에 확인한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12315"
+    ],
+    "date": "2019-04"
+   },
+   "hazard": {
+    "value": "발밑부터 깊은 직벽이다. 바로 옆 용문신터 홈통은 9~11물에 물살이 너무 세다고 한다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053",
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "restriction": {
+    "value": "섬 전체 일반: 연도는 다도해해상국립공원 금오도지구에 든다. 공원 갯바위는 야영·취사 금지. 출입금지 휴식구간은 기간마다 바뀌며 이 자리가 드는지는 확인 못함. 출조 전 공원사무소에 확인.",
+    "grade": "C",
+    "sources": [
+     "https://encykorea.aks.ac.kr/Article/E0013421",
+     "https://www.ytn.co.kr/_ln/0134_202610101553052924"
+    ],
+    "date": "2026-10-10"
+   },
+   "species": {
+    "value": "감성돔과 참돔은 서로 다른 자료 두 곳이 꼽는다. 여름 돌돔은 한 자료에서만 확인했다.",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292"
+    ],
+    "date": "2016-01-27"
+   },
+   "season": {
+    "value": "감성돔은 1월 중순에도 낚였다(2013년). 참돔은 5월부터, 여름에는 돌돔과 참돔이 낚인다고 한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1292",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2016-01-27"
+   },
+   "size": {
+    "value": "섬 전체 일반: 감성돔 평균 35~45cm, 2월까지 50cm 넘는 것도 낚인다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2016-01-27"
+   },
+   "tide": {
+    "value": "조금물때에 권하는 자리다. 바로 옆 용문신터 홈통은 3~8물이 좋다는 글도 있으니 배에 확인한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450",
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "drift": null,
+   "depth": {
+    "value": "발밑이 10m를 넘고 깊은 곳은 20m가 넘는다고 한다. 다른 기사도 급심 자리로 꼽는다(기준면 모름).",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450"
+    ],
+    "date": "2016-01-27"
+   },
+   "rig": {
+    "value": "섬 전체 일반: 조류에 따라 5B~1.5호 반유동을 쓴다. 금오열도의 20m 안팎 깊은 자리에서는 2~3호 찌로 무겁게 쓴다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 미끼와 밑밥은 크릴을 쓴다. 섬에서는 팔지 않으니 미리 준비해 간다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9422",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2016-03"
+   },
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "262",
+  "region": "yeosu",
+  "displayName": "연도 소룡단",
+  "aliases": [
+   "소리도 소룡단"
+  ],
+  "access": "boat",
+  "matchNote": "연도와 소리도는 같은 섬이다. 경상일보는 소리도 등대 아래 남쪽, 바낚포는 소리도 남쪽 소룡단으로 적었고, 공공데이터 좌표(34.4084, 127.8058)도 연도 남쪽 끝 해안이라 맞는다. 남해에 쓸 곳이 없어 더 고른 자리다.",
+  "fields": {
+   "bottom": null,
+   "footing": {
+    "value": "1~3번 자리 사이를 옮겨 다닐 수 있다고 한다. 높이와 미끄러움은 확인 못함.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "parking": null,
+   "path": null,
+   "seat": {
+    "value": "1·2·3번 자리로 부른다. 각 번호의 정확한 위치는 확인 못함.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point"
+    ],
+    "date": "2016-02-16"
+   },
+   "port": {
+    "value": "섬 전체 일반: 여수 국동항에서 낚싯배로 1시간쯤 걸렸다(2019년). 연도 역포마을 민박집 낚싯배도 갯바위로 나갔다(2016년).",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12315",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2019-04"
+   },
+   "landing": null,
+   "withdraw": {
+    "value": "섬 전체 일반: 2019년 기사의 국동항 배는 밤에 나가 낮 12시에 철수했다. 시각은 배마다 다르니 타기 전에 확인한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=12315"
+    ],
+    "date": "2019-04"
+   },
+   "hazard": null,
+   "restriction": {
+    "value": "섬 전체 일반: 연도는 다도해해상국립공원 금오도지구에 든다. 공원 갯바위는 야영·취사 금지. 출입금지 휴식구간은 기간마다 바뀌며 이 자리가 드는지는 확인 못함. 출조 전 공원사무소에 확인.",
+    "grade": "C",
+    "sources": [
+     "https://encykorea.aks.ac.kr/Article/E0013421",
+     "https://www.ytn.co.kr/_ln/0134_202610101553052924"
+    ],
+    "date": "2026-10-10"
+   },
+   "species": {
+    "value": "감성돔 자리로 이름났다. 섬 전체로는 참돔·벵에돔·돌돔도 낚인다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "season": {
+    "value": "섬 전체 일반: 가을부터 초겨울까지 참돔·벵에돔·감성돔·돌돔이 낚이고, 겨울 내내 감성돔 씨알이 굵다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10342"
+    ],
+    "date": "2016-11"
+   },
+   "size": {
+    "value": "예전에 60cm급 감성돔이 올라온 자리라고 한다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2016-01-27"
+   },
+   "tide": {
+    "value": "1·2번은 들물, 3번은 썰물 자리다. 등대 밑 일대는 조금물때에 권한다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3450"
+    ],
+    "date": "2016-02-16"
+   },
+   "drift": null,
+   "depth": {
+    "value": "주변이 10m 안팎이라고 한다(기준면 모름).",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2016-01-27"
+   },
+   "rig": {
+    "value": "1·2번은 찌낚시와 민장대가 모두 된다고 한다. 섬 전체로는 5B~1.5호 반유동이나 G2~2B 전유동을 쓴다.",
+    "grade": "C",
+    "sources": [
+     "http://www.banakpo.co.kr/bbs/webView.do?navigator_gubun=phone&bbs_seq=4308&view_bbs_gubun=point",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2016-02-16"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 미끼와 밑밥은 크릴을 쓴다. 섬에서는 팔지 않으니 미리 준비해 간다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9422",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=533053"
+    ],
+    "date": "2016-03"
+   },
+   "headwind": null
+  }
+ }
+]

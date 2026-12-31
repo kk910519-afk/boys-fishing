@@ -1,0 +1,774 @@
+[
+ {
+  "officialId": "208",
+  "displayName": "여차 남쪽끝 갯바위(천장산 아래)",
+  "aliases": [
+   "여차 갯바위",
+   "천장산 아래 갯바위"
+  ],
+  "access": "boat",
+  "matchNote": "공공데이터 좌표가 지도에서 여차마을 동쪽 천장산 남쪽 해안 끝이고, 경상일보가 여차권 갯바위를 '천장산 아래, 다대권과 이어지는 곳'으로 설명함",
+  "fields": {
+   "bottom": {
+    "value": "간출여와 수중여가 많고 수심 기복이 심한 자리들",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=568076"
+    ],
+    "date": "2018-01-24"
+   },
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": {
+    "value": "간조 때 갯바위 근처 드러난 여에 올라 하는 여치기가 많다고 함. 자리 이름은 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=568076"
+    ],
+    "date": "2018-01-24"
+   },
+   "port": {
+    "value": "여차마을 방파제. 다대마을에서도 낚싯배가 나감",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=568076"
+    ],
+    "date": "2018-01-24"
+   },
+   "landing": {
+    "value": "천장산 아래 갯바위. 정확한 접안 자리는 자료 없음. 소다포도는 2011년 출입금지 섬으로 발표돼 내리는 자리로 잡지 말 것",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "http://www.gndomin.com/news/articleView.html?idxno=7152"
+    ],
+    "date": "2018-01-24"
+   },
+   "withdraw": null,
+   "hazard": {
+    "value": "조류가 세고 수심이 깊음. 여치기 자리는 물이 들면 잠기는 간출여라 물때 확인과 이른 철수가 필요",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=568076"
+    ],
+    "date": "2018-01-24"
+   },
+   "restriction": {
+    "value": "한려해상국립공원이라 갯바위 야영·취사 금지. 여차 앞 대병대도 본섬과 소병대도 일부는 하선 불가. 이 자리의 출입통제·생태휴식제 공고는 찾지 못했으니 출항 전 국립공원에 확인",
+    "grade": "B",
+    "sources": [
+     "https://www.ytn.co.kr/_ln/0103_202610091709456326",
+     "https://www.gnnews.co.kr/news/articleView.html?idxno=642760",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18595",
+     "http://www.gndomin.com/news/articleView.html?idxno=7152",
+     "https://law.go.kr/LSW/flDownload.do?bylClsCd=&flSeq=132774693"
+    ],
+    "date": "2026-10-09"
+   },
+   "species": {
+    "value": "감성돔이 주 대상. 여차권에서 벵에돔, 참돔도 낚인다고 소개됨",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=89894",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=89841"
+    ],
+    "date": "2025-08"
+   },
+   "season": {
+    "value": "감성돔은 11월부터 1월 사이가 제철로 소개됨",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=568076",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "size": {
+    "value": "감성돔 30~40cm급, 하루 2~5마리 안팎. 한겨울에는 50cm급도 나온다고 함",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949"
+    ],
+    "date": "2018-01-24"
+   },
+   "tide": {
+    "value": "들물에 몰리는 다대권과 달리 썰물에도 입질이 잦고, 간조 무렵 낚시도 많이 함",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=568076"
+    ],
+    "date": "2018-01-24"
+   },
+   "drift": {
+    "value": "수중여 부근, 조류가 만나는 곳, 조류가 멈추는 곳을 집중해서 노림. 조류 방향은 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949",
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=568076"
+    ],
+    "date": "2018-01-24"
+   },
+   "depth": null,
+   "rig": {
+    "value": "1호 안팎 구멍찌(상황 따라 5B~2호), 순강 수중찌, 목줄 1.5~1.7호, 감성돔 바늘 2~3호",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949"
+    ],
+    "date": "2018-01-24"
+   },
+   "chum": {
+    "value": "넉넉히 준비해 5~10분 간격으로 꾸준히. 잡어가 많으면 어분 계열 집어제는 피함",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=627949"
+    ],
+    "date": "2018-01-24"
+   },
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "540",
+  "displayName": "여차몽돌해수욕장 갯바위",
+  "aliases": [
+   "여차몽돌해변 갯바위",
+   "여차방파제 옆 갯바위"
+  ],
+  "access": "walk",
+  "matchNote": "좌표가 여차몽돌해변 위이고, 낚시춘추가 여차방파제·몽돌해변과 이어진 갯바위를 걸어가는 낚시터로 소개함",
+  "fields": {
+   "bottom": {
+    "value": "몽돌해변과 이어진 갯바위. 방파제 바깥쪽 수중여는 테트라포드에 묻혔다고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "footing": null,
+   "parking": {
+    "value": "여차방파제까지 차가 들어가는 곳으로 소개됨. 내비 주소 남부면 다포리 52-5. 정식 주차장 여부는 확인 안 됨",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15986",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2023-02"
+   },
+   "path": {
+    "value": "여차몽돌해변에서 이어진 갯바위로 걸어 들어감. 걷는 시간은 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "seat": {
+    "value": "방파제 안쪽, 방파제와 이어진 갯바위, 몽돌해변",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15986"
+    ],
+    "date": "2023-02"
+   },
+   "port": null,
+   "landing": null,
+   "withdraw": null,
+   "hazard": {
+    "value": "여차방파제 테트라포드는 매우 커서 오르기 힘들고 위험해 권하지 않는다고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15986"
+    ],
+    "date": "2023-02"
+   },
+   "restriction": {
+    "value": "한려해상국립공원이라 갯바위 야영·취사 금지. 2027-04-22부터 법정 어항구역은 원칙적으로 낚시 금지(과태료)라 방파제 쪽은 지정 여부 확인 필요. 갯바위 통제 공고는 찾지 못함",
+    "grade": "C",
+    "sources": [
+     "https://www.ytn.co.kr/_ln/0103_202610091709456326",
+     "https://www.gnnews.co.kr/news/articleView.html?idxno=642760",
+     "https://www.gibnews.kr/news/articleView.html?idxno=61889",
+     "https://law.go.kr/LSW/flDownload.do?bylClsCd=&flSeq=132774693"
+    ],
+    "date": "2026-12"
+   },
+   "species": {
+    "value": "감성돔, 볼락. 여차권 도보 갯바위에서 벵에돔도 낚인다고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15986",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=89894"
+    ],
+    "date": "2025-08"
+   },
+   "season": {
+    "value": "겨울에 감성돔·볼락이 되는 연안 낚시터로 소개됨",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15986"
+    ],
+    "date": "2023-02"
+   },
+   "size": {
+    "value": "여차방파제 쪽 감성돔은 씨알이 작은 편으로 소개됨",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=568076"
+    ],
+    "date": "2016-11-30"
+   },
+   "tide": {
+    "value": "섬 전체 일반: 남해 동부는 만조 전후가 좋고, 간조 전후에는 바닥이 드러나거나 조과가 떨어지는 곳이 많다고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15986"
+    ],
+    "date": "2023-02"
+   },
+   "drift": null,
+   "depth": {
+    "value": "방파제 초입 5m 안팎, 멀리 던지면 10m 이상",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "rig": {
+    "value": "몽돌해변은 원투낚시가 맞음. 볼락은 해변에서 던질찌로 멀리, 방파제 옆 갯바위는 지그헤드",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15986"
+    ],
+    "date": "2023-02"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "866",
+  "displayName": "해금강 도세치 끝",
+  "aliases": [
+   "해금강 갯바위"
+  ],
+  "access": "boat",
+  "matchNote": "좌표가 지도에서 해금강마을 동쪽 본섬 끝으로 해금강(갈곶도)·사자바위와 마주봄. '도세치' 이름은 열어 본 기사 본문에 없어 해금강 갯바위 일대 자료로 채움",
+  "fields": {
+   "bottom": null,
+   "footing": {
+    "value": "섬 전체 일반: 해금강 갯바위는 몰등여, 지네여 등 몇 곳 말고는 대부분 발판이 불편하다고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387"
+    ],
+    "date": "2018-01"
+   },
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": {
+    "value": "해금강 선착장(남부면 갈곶리). 포인트까지 배로 5~10분",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "landing": {
+    "value": "섬 전체 일반: 해금강은 선착장 좌우의 본섬 갯바위에 주로 내림. 도세치 끝의 접안 자리는 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "withdraw": {
+    "value": "섬 전체 일반: 해금강은 가까워 출조와 철수가 수시로 이뤄진다고 함. 막배 시각은 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387"
+    ],
+    "date": "2024-01"
+   },
+   "hazard": {
+    "value": "섬 전체 일반: 해금강은 조류가 빠르고 방향이 수시로 바뀜. 밤낚시는 주변 지형을 먼저 살피고, 낮은 자리는 너울 때 하선을 피할 것",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=3462"
+    ],
+    "date": "2024-01"
+   },
+   "restriction": {
+    "value": "맞은편 해금강(갈곶도·갈도)은 국립공원 통제로 상륙·낚시 금지. 본섬 갯바위도 야영·취사 금지. 이 자리의 통제·생태휴식제 공고는 찾지 못했으니 출항 전 국립공원에 확인",
+    "grade": "B",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165",
+     "http://www.gndomin.com/news/articleView.html?idxno=7152",
+     "https://www.ytn.co.kr/_ln/0103_202610091709456326",
+     "https://www.gnnews.co.kr/news/articleView.html?idxno=642760",
+     "https://law.go.kr/LSW/flDownload.do?bylClsCd=&flSeq=132774693"
+    ],
+    "date": "2024-01"
+   },
+   "species": {
+    "value": "섬 전체 일반: 해금강 갯바위에서 감성돔, 참돔, 벵에돔. 밤에는 볼락, 고등어",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387"
+    ],
+    "date": "2024-01"
+   },
+   "season": {
+    "value": "섬 전체 일반: 해금강 감성돔은 11월 초~2월 말, 본격 시기는 12월 이후. 참돔·벵에돔은 겨울에도 낚임",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "size": {
+    "value": "섬 전체 일반: 해금강 감성돔은 겨울에 40~50cm급이 섞임. 50cm 넘는 고기도 확인됨",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387"
+    ],
+    "date": "2024-01"
+   },
+   "tide": {
+    "value": "섬 전체 일반: 해금강은 사리 전후에 큰 감성돔이 잘 붙음. 먼바다 바람으로 뻘물이 들면 조과가 떨어짐",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "drift": {
+    "value": "섬 전체 일반: 본섬과 해금강(갈도) 사이에서 센 조류가 받히는 곳은 낚시가 어려움. 수심이 깊어지는 턱 주변을 노림",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "depth": {
+    "value": "사자바위를 마주보는 본섬 갯바위 일대가 13~15m로 깊다고 함. 도세치 끝으로 특정한 값은 아님",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387"
+    ],
+    "date": "2018-01"
+   },
+   "rig": {
+    "value": "섬 전체 일반: 해금강 감성돔은 2호 이상 고부력 반유동을 많이 씀. 해를 마주보는 자리라 막대찌도 즐겨 씀",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=11387",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 해금강은 잡어가 많아 밑밥을 넉넉히 준비해 묶어 두거나, 해 뜨기 전에 승부하라고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "851",
+  "displayName": "서이말 갯바위 일대",
+  "aliases": [
+   "서이말",
+   "서이말등대 갯바위"
+  ],
+  "access": "boat",
+  "matchNote": "좌표가 서이말등대 북북동쪽 약 400m 해안(지도 어림). 인낚 출조기와 해경 구조 보도가 같은 이름의 서이말(등대 인근) 갯바위를 다룸",
+  "fields": {
+   "bottom": {
+    "value": "등대 인근 고립 사고 지점은 수심이 얕고 암반이 많았음",
+    "grade": "C",
+    "sources": [
+     "https://www.gibnews.kr/news/articleView.html?idxno=61541"
+    ],
+    "date": "2026-11-16"
+   },
+   "footing": {
+    "value": "가파른 직벽과 갯바위가 이어짐",
+    "grade": "C",
+    "sources": [
+     "https://www.sidae.com/article/2026111612453145580"
+    ],
+    "date": "2026-11-16"
+   },
+   "parking": {
+    "value": "서이말등대 근처에 넓은 주차장이 있다는 방문기. 갯바위로 내려가는 길이 있다는 자료는 못 찾음",
+    "grade": "C",
+    "sources": [
+     "https://www.welfarehello.com/community/hometownNews/f3055def-2d0a-4c72-b3d3-ec7c18388030"
+    ],
+    "date": null
+   },
+   "path": {
+    "value": "U2기지 입구~서이말등대 3.8km가 공원 탐방로로 고시됨. 등대에서 갯바위로 내려가는 길은 확인되지 않음",
+    "grade": "A",
+    "sources": [
+     "https://law.go.kr/LSW/flDownload.do?bylClsCd=&flSeq=132774693"
+    ],
+    "date": "2023-08-30"
+   },
+   "seat": null,
+   "port": {
+    "value": "구조라 쪽 낚싯배(2025년 5월 출조기의 낚시점이 구조라에 있음). 배 타는 부두는 예약 때 확인",
+    "grade": "C",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=C01_2022&wr_id=11842"
+    ],
+    "date": "2025-05-19"
+   },
+   "landing": null,
+   "withdraw": {
+    "value": "2025년 5월 평일 출조 사례는 04시 첫배, 14시 철수. 현재 시각은 확인 필요",
+    "grade": "C",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=C01_2022&wr_id=11842"
+    ],
+    "date": "2025-05-19"
+   },
+   "hazard": {
+    "value": "2026-11-15 등대 인근 갯바위에서 오전에 들어간 낚시인이 물이 차 고립돼 구조됨. 얕아서 구조정이 바로 못 붙음. 조류도 빠른 구역",
+    "grade": "C",
+    "sources": [
+     "https://www.gibnews.kr/news/articleView.html?idxno=61541",
+     "https://www.sidae.com/article/2026111612453145580"
+    ],
+    "date": "2026-11-16"
+   },
+   "restriction": {
+    "value": "국립공원이라 갯바위 야영·취사 금지. 북쪽 U2 원유기지 방파제는 상륙 금지(2009년 보도). 등대길에 경비초소, 근처에 군부대·국방연구소. 이 갯바위의 통제 공고는 찾지 못함",
+    "grade": "C",
+    "sources": [
+     "https://www.ytn.co.kr/_ln/0103_202610091709456326",
+     "https://www.gnnews.co.kr/news/articleView.html?idxno=642760",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1458",
+     "https://www.welfarehello.com/community/hometownNews/f3055def-2d0a-4c72-b3d3-ec7c18388030",
+     "https://law.go.kr/LSW/flDownload.do?bylClsCd=&flSeq=132774693"
+    ],
+    "date": "2026-10-09"
+   },
+   "species": {
+    "value": "벵에돔(2025년 5월 조과), 감성돔",
+    "grade": "C",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=C01_2022&wr_id=11842",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10340",
+     "https://www.sidae.com/article/2026111612453145580"
+    ],
+    "date": "2026-11-16"
+   },
+   "season": {
+    "value": "감성돔은 찬바람이 부는 겨울에 서이말권이 좋아진다고 함. 벵에돔은 5월 하순 조과가 확인됨",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10340",
+     "https://innak.kr/bbs/board.php?bo_table=C01_2022&wr_id=11842"
+    ],
+    "date": "2025-05-19"
+   },
+   "size": {
+    "value": "겨울 감성돔은 마릿수가 줄고 40cm 이상을 기대. 벵에돔은 5월에 30cm급",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=10340",
+     "https://innak.kr/bbs/board.php?bo_table=C01_2022&wr_id=11842"
+    ],
+    "date": "2025-05-19"
+   },
+   "tide": null,
+   "drift": null,
+   "depth": {
+    "value": "5월 벵에돔 입질 수심 2m. 바닥 수심은 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=C01_2022&wr_id=11842"
+    ],
+    "date": "2025-05-19"
+   },
+   "rig": {
+    "value": "벵에돔은 G2 찌에 빵가루 미끼로 얕게 노린 사례",
+    "grade": "C",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=C01_2022&wr_id=11842"
+    ],
+    "date": "2025-05-19"
+   },
+   "chum": {
+    "value": "벵에돔에 빵가루 밑밥을 씀. 해 뜬 뒤 두어 시간 꾸준히 뿌리고서야 모였다고 함",
+    "grade": "C",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=C01_2022&wr_id=11842"
+    ],
+    "date": "2025-05-19"
+   },
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "856",
+  "displayName": "양지암 북바위",
+  "aliases": [
+   "양지암 갯바위",
+   "능포 양지암"
+  ],
+  "access": "boat",
+  "matchNote": "좌표가 거제 동쪽 끝 양지암 곶 끝부분. 낚시춘추가 양지암을 '동쪽으로 길게 뻗은 지형, 끝에 등대'로 설명함. 옥림(거제대학 밑) 북바위와는 다른 곳",
+  "fields": {
+   "bottom": {
+    "value": "섬 전체 일반: 양지암 일대는 곳곳에 간출여가 있고, 고구마바위 주변은 30m 거리까지 여밭",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "footing": {
+    "value": "섬 전체 일반: 양지암 고구마바위는 바위가 둥글어 미끄럼 주의. 북바위 발판은 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": {
+    "value": "능포항",
+    "grade": "B",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960",
+     "https://innak.kr/bbs/board.php?bo_table=bhotfisherrock2016&wr_id=20834"
+    ],
+    "date": "2016-12-31"
+   },
+   "landing": null,
+   "withdraw": {
+    "value": "2016년 능포 낚시점 안내는 평일 첫배 05시, 철수 18시. 현재 시각은 확인 필요",
+    "grade": "C",
+    "sources": [
+     "https://innak.kr/bbs/board.php?bo_table=bhotfisherrock2016&wr_id=20834"
+    ],
+    "date": "2016-12-31"
+   },
+   "hazard": {
+    "value": "섬 전체 일반: 양지암은 난바다를 바로 받아 너울이 다른 곳보다 강하다고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "restriction": {
+    "value": "양지암등대 길목은 군부대가 있어 출입이 제한되는 구역. 2004년부터 옆 오솔길로 등대 출입 가능, 이용은 일출~일몰로 안내(2019). 갯바위 하선 제한 공고는 찾지 못했으니 능포 낚싯배에 확인",
+    "grade": "C",
+    "sources": [
+     "https://www.mimint.co.kr/bbs/view.asp?strBoardID=place&bbstype=050&bidx=299",
+     "https://tour.geoje.go.kr/board/view.do?boardId=BBS_0000005&menuCd=DOM_000008507004000000&paging=ok&startPage=10&dataSid=305707355"
+    ],
+    "date": "2019-04-17"
+   },
+   "species": {
+    "value": "섬 전체 일반: 양지암 일대에서 벵에돔, 감성돔",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960",
+     "https://innak.kr/bbs/board.php?bo_table=bhotfisherrock2016&wr_id=20834"
+    ],
+    "date": "2016-12-31"
+   },
+   "season": {
+    "value": "섬 전체 일반: 양지암 벵에돔은 6월 초가 시즌 초반, 장마 전후가 절정이라고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "size": {
+    "value": "섬 전체 일반: 양지암 벵에돔은 6월 초 20~25cm가 많고 마릿수가 좋았음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "tide": {
+    "value": "섬 전체 일반: 양지암 6월 출조에서 만조 전까지 벵에돔 활성이 좋았고, 만조 무렵과 날물 초에 뜸해짐",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "drift": {
+    "value": "섬 전체 일반: 양지암 고구마바위에서는 갯바위에 부딪쳐 나가는 조류의 경계에 밑밥을 넣어 벵에돔을 띄움",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "depth": {
+    "value": "섬 전체 일반: 양지암 고구마바위 앞 30m까지 5~8m. 북바위 수심은 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "rig": {
+    "value": "섬 전체 일반: 양지암 벵에돔은 제로찌 계열이나 목줄찌, 목줄 1.2호. 빵가루 미끼로 씨알을 고름",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 양지암 벵에돔은 빵가루와 집어제를 섞어 가벼운 것과 멀리 던질 차진 것을 반씩 준비",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   },
+   "headwind": {
+    "value": "섬 전체 일반: 양지암은 거제 동쪽 끝이라 동풍에 약함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=9960"
+    ],
+    "date": "2016-07"
+   }
+  }
+ },
+ {
+  "officialId": "565",
+  "displayName": "망치마을 곶부리",
+  "aliases": [
+   "망치몽돌해변 남쪽 끝",
+   "망치항 콧부리"
+  ],
+  "access": "walk",
+  "matchNote": "좌표가 망치몽돌해변 남쪽 끝 곶부리. 낚시춘추의 망치항선착장 '콧부리 일대', 힐링포인트의 '망치해변 끝자락'과 같은 해안이나 정확히 같은 자리인지는 불확실",
+  "fields": {
+   "bottom": {
+    "value": "망치항 선착장 주변은 해초밭과 그 둘레의 수중여",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "footing": {
+    "value": "옆 망치몽돌해변은 몽돌이 굵어 걷기 불편함. 곶부리 갯바위 발판은 자료 없음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "parking": {
+    "value": "망치항선착장 내비 주소는 일운면 망치리 434-11. 곶부리까지의 길과 정식 주차장은 확인 안 됨",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "path": null,
+   "seat": {
+    "value": "선착장 주변 해초밭과 수중여, 콧부리 일대",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "port": null,
+   "landing": null,
+   "withdraw": null,
+   "hazard": null,
+   "restriction": {
+    "value": "2023-08-30 고시로 망치리 산75-5 일원이 한려해상국립공원에서 해제됨. 이 곶부리가 공원 안인지는 고시만으로 확인 못 함",
+    "grade": "A",
+    "sources": [
+     "https://law.go.kr/LSW/flDownload.do?bylClsCd=&flSeq=132774693"
+    ],
+    "date": "2023-08-30"
+   },
+   "species": {
+    "value": "감성돔. 망치해변 끝에서 2023년 4월 말 원투낚시에 돌돔이 나온 사례 있음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385",
+     "https://www.hlpoint.kr/fishing/%EB%8F%8C%EB%8F%94-%EA%B0%90%EC%84%B1%EB%8F%94-%EB%82%9A%EC%8B%9C-%EA%B0%88%EB%A7%8C%ED%95%9C-%EA%B3%B3-%EA%B1%B0%EC%A0%9C%EB%8F%84-%EB%A7%9D%EC%B9%98%ED%95%B4%EB%B3%80-%EB%B0%9C%ED%8C%90%EC%A2%8B%EA%B3%A0/"
+    ],
+    "date": "2023-05-08"
+   },
+   "season": {
+    "value": "감성돔은 가을~겨울. 특히 10~11월에 망치·학동·양화 구간이 좋다고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=18165"
+    ],
+    "date": "2024-01"
+   },
+   "size": null,
+   "tide": null,
+   "drift": null,
+   "depth": {
+    "value": "망치항 일대 7m 안팎, 콧부리에서 멀리 던지면 10m 넘는 곳도 있음",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "rig": {
+    "value": "옆 망치몽돌해변 기준: 2호 막대찌로 최대한 멀리. 파도치는 날 감성돔 확률이 높다고 함",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=13385"
+    ],
+    "date": "2020-06"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ }
+]

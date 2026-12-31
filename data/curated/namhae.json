@@ -1,0 +1,552 @@
+[
+ {
+  "officialId": "543",
+  "displayName": "가천 갯바위(다랭이마을 아래)",
+  "aliases": [
+   "다랭이마을 갯바위",
+   "가천마을 갯바위"
+  ],
+  "access": "both",
+  "matchNote": "남해군 관광지도의 가천 암수바위(34.7266, 127.8940)에서 동쪽 약 500m 해안이다. 경상일보가 '다랭이마을 아래 바닷가에 길게 이어진 가천 갯바위'로 소개한 곳과 이름·위치가 맞는다.",
+  "fields": {
+   "bottom": {
+    "value": "얕은 여밭. 수중여가 많아 밑걸림이 잦다.",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2015-10-28"
+   },
+   "footing": null,
+   "parking": {
+    "value": "다랭이마을 관광 주차장. 제1주차장(관광안내소 부근) 소형 30대·대형 5대, 제2주차장(도로변) 소형 30대·대형 15대.",
+    "grade": "A",
+    "sources": [
+     "https://www.namhae.go.kr/tour/00007/00013/00049.web"
+    ],
+    "date": null
+   },
+   "path": {
+    "value": "걸어서 10분 안팎이라는 2015년 기사가 있으나 들머리 위치는 나와 있지 않다. 지금은 낚시통제구역이라 낚시하러 들어가면 안 된다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685"
+    ],
+    "date": "2015-10-28"
+   },
+   "seat": {
+    "value": "다랭이마을 아래 삼각바위(삼각여), 줄여 높은자리, 똥여, 복쟁이소굴(머구리자리)이 이름난 자리로 소개됐다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2010-05"
+   },
+   "port": {
+    "value": "남면 항촌(향촌)포구와 상주면 벽련(백련)포구에서 낚싯배가 다녔다. 통제구역 지정 뒤에도 이 자리에 내려 주는지는 확인하지 못했다.",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2015-10-28"
+   },
+   "landing": {
+    "value": "복쟁이소굴(머구리자리)은 썰물 때만 올라설 수 있는 간출여다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2010-05"
+   },
+   "withdraw": {
+    "value": "2015년 기사로는 낚싯배가 오전 5시~오후 5·6시에 다니고 수시로 철수할 수 있었다. 썰물 때만 서는 간출여 자리는 들물에 잠기므로 먼저 철수해야 한다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2015-10-28"
+   },
+   "hazard": {
+    "value": "남해군은 이 구간을 포함한 통제구역 5곳이 군에서 안전사고가 가장 잦은 곳이라 통제구역으로 지정했다고 설명했다.",
+    "grade": "A",
+    "sources": [
+     "https://www.namhae.go.kr/mayor/board/View.do?gcode=1008&idx=120263&pageCd=MY1302000000&siteGubun=mayor&cpage=60"
+    ],
+    "date": "2017-02-13"
+   },
+   "restriction": {
+    "value": "남해군 낚시통제구역 '홍현~가천마을 갯바위 주변'에 들어 갯바위 낚시가 금지된다(2016-08-01 시행, 당시 과태료 1차 20만~3차 80만원). 군은 2027년에도 단속원을 둔다. 최신 범위는 군 해양발전과에 확인.",
+    "grade": "A",
+    "sources": [
+     "https://www.namhae.go.kr/mayor/board/View.do?gcode=1008&idx=120263&pageCd=MY1302000000&siteGubun=mayor&cpage=60",
+     "https://www.namhae.go.kr/depart/board/View.do?pageCd=DE0101020000&idx=280434&gcode=1652&siteGubun=depart",
+     "http://www.nhtimes.co.kr/news/articleView.html?idxno=35501"
+    ],
+    "date": "2026-12-07"
+   },
+   "species": {
+    "value": "감성돔이 주 대상이라는 데 여러 자료가 일치한다. 잡어로 복어·망상어·학공치가 많다는 기사가 있다.",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "http://www.nhmirae.com/article.php?aid=6077380631",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2024-11-08"
+   },
+   "season": {
+    "value": "감성돔은 가을~겨울. 9월 초 시작해 10월부터 이듬해 1월까지가 본격 시기라는 기사가 있다.",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "http://www.nhmirae.com/article.php?aid=6077380631"
+    ],
+    "date": "2024-11-08"
+   },
+   "size": {
+    "value": "감성돔 9월 30cm급, 10월 이후 35~45cm, 첫서리 뒤 11월부터 40cm 이상이 주로 낚인다고 한다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685"
+    ],
+    "date": "2015-10-28"
+   },
+   "tide": {
+    "value": "오후 4시 이후 들물 시간대에 감성돔 입질이 몰린다고 한다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685"
+    ],
+    "date": "2015-10-28"
+   },
+   "drift": {
+    "value": "가까운 수중여 사이 골과 30~40m 먼 곳을 노린다. 조류 방향은 자료에 없다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685"
+    ],
+    "date": "2015-10-28"
+   },
+   "depth": {
+    "value": "발앞은 2~5m로 얕다. 한 자료는 깊은 곳도 10m 안팎이라고 한다.",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2015-10-28"
+   },
+   "rig": {
+    "value": "얕은 여 사이는 0~3B 저부력 채비가 통한다는 데 두 자료가 일치한다. 30~40m 먼 곳은 1~3호 막대찌로 원투한다는 기사도 있다.",
+    "grade": "B",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2015-10-28"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "750",
+  "displayName": "가천 갯바위 서쪽(레이다기지)",
+  "aliases": [
+   "가천 갯바위(레이다기지)"
+  ],
+  "access": "unknown",
+  "matchNote": "남해군 관광지도의 가천 암수바위에서 서쪽 약 1.5km, 가천~항촌 사이 해안이다. '레이다기지'로 부른 공개자료는 없고, 낚시춘추가 다룬 해안의집 아래 자리와 같은 곳인지도 확인하지 못했다.",
+  "fields": {
+   "bottom": {
+    "value": "섬 전체 일반: 가천 일대 갯바위는 수중여가 많아 밑걸림이 잦다. 이 좌표는 공공데이터 수심이 13m를 넘어 그대로 맞는지는 모른다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90170"
+    ],
+    "date": "2026-01"
+   },
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": {
+    "value": "섬 전체 일반: 가천권 갯바위는 남면 항촌(향촌)포구와 상주면 벽련(백련)포구에서 낚싯배가 다녔다. 이 자리로 가는지는 확인하지 못했다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=521685",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2015-10-28"
+   },
+   "landing": null,
+   "withdraw": null,
+   "hazard": null,
+   "restriction": {
+    "value": "낚시통제구역 '남면 홍현~가천마을 갯바위 주변'의 서쪽 가까이다. 이 좌표가 구역 안인지는 공개자료로 확인되지 않는다. 군이 2027년에도 단속하므로 출조 전 해양발전과에 확인해야 한다.",
+    "grade": "A",
+    "sources": [
+     "https://www.namhae.go.kr/mayor/board/View.do?gcode=1008&idx=120263&pageCd=MY1302000000&siteGubun=mayor&cpage=60",
+     "https://www.namhae.go.kr/depart/board/View.do?pageCd=DE0101020000&idx=280434&gcode=1652&siteGubun=depart"
+    ],
+    "date": "2026-12-07"
+   },
+   "species": {
+    "value": "섬 전체 일반: 가천~항촌 사이 갯바위는 감성돔 자리로 알려졌다. 잡어로 용치놀래기·복어·쥐노래미·농어가 많다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90124",
+     "http://www.nhmirae.com/article.php?aid=6077380631"
+    ],
+    "date": "2025-12"
+   },
+   "season": {
+    "value": "섬 전체 일반: 가천~항촌 사이 감성돔은 11월~이듬해 1월이 중심이다. 2010년에는 4월 초까지 이어졌다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90124",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=838"
+    ],
+    "date": "2025-12"
+   },
+   "size": {
+    "value": "섬 전체 일반: 가천~항촌 사이에서는 11월~이듬해 1월 40~50cm급 감성돔이 나온다고 한다. 2025년 10월 30일 취재 때는 30~40cm급이 낚였다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90124"
+    ],
+    "date": "2025-12"
+   },
+   "tide": {
+    "value": "섬 전체 일반: 가천~항촌 사이는 중들물~중썰물이 좋다고 한다. 끝들물에 입질이 시작돼 초썰물에 굵은 씨알이 낚인다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90124"
+    ],
+    "date": "2025-12"
+   },
+   "drift": {
+    "value": "섬 전체 일반: 해안의집 아래 자리에서는 수중여 바깥을 멀리 노리고, 썰물이 바깥으로 빠질 때는 채비를 멀리 흘린다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90170",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90124"
+    ],
+    "date": "2026-01"
+   },
+   "depth": null,
+   "rig": {
+    "value": "섬 전체 일반: 가천~항촌 사이에서는 2호 안팎 막대찌로 40m쯤 원투한다. 잡어가 많아 옥수수·경단 같은 미끼를 함께 챙긴다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90170",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90124"
+    ],
+    "date": "2026-01"
+   },
+   "chum": {
+    "value": "섬 전체 일반: 가천~항촌 사이는 잡어가 심해 밑밥을 던진 곳보다 훨씬 멀리 채비를 던진다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90124"
+    ],
+    "date": "2025-12"
+   },
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "554",
+  "displayName": "유구마을 해안 갯바위",
+  "aliases": [
+   "유구 갯바위"
+  ],
+  "access": "unknown",
+  "matchNote": "낚시춘추의 유구방파제(남면 평산리)와 마을 이름이 같다. 갯바위 자체를 다룬 자료는 없고 방파제와의 거리도 확인하지 못해, 방파제 내용은 '인근 유구방파제 기준'으로 따로 표시했다.",
+  "fields": {
+   "bottom": {
+    "value": "섬 전체 일반: 남면 해안은 바닥이 대부분 암초다.",
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671"
+    ],
+    "date": "2020"
+   },
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": null,
+   "landing": null,
+   "withdraw": null,
+   "hazard": null,
+   "restriction": {
+    "value": "남해군이 밝힌 낚시통제구역 5곳에 유구는 없다. 다만 낚시춘추는 남면 갯바위 대부분이 낚시금지라고 적었다(2020·2023년). 현장 안내판과 군 해양발전과 확인이 필요하다.",
+    "grade": "C",
+    "sources": [
+     "https://www.namhae.go.kr/mayor/board/View.do?gcode=1008&idx=120263&pageCd=MY1302000000&siteGubun=mayor&cpage=60",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=15986"
+    ],
+    "date": "2023-02"
+   },
+   "species": {
+    "value": "인근 유구방파제 기준: 가을부터 볼락·갈치·감성돔이 붙고 갑오징어와 농어도 낚인다. 갯바위 자료는 없다.",
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671"
+    ],
+    "date": "2020"
+   },
+   "season": {
+    "value": "인근 유구방파제 기준: 감성돔은 가을부터 붙기 시작한다.",
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671"
+    ],
+    "date": "2020"
+   },
+   "size": null,
+   "tide": {
+    "value": "인근 유구방파제 기준: 들물·썰물 조류가 잘 받는 편이다.",
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671"
+    ],
+    "date": "2020"
+   },
+   "drift": null,
+   "depth": {
+    "value": "인근 유구방파제 기준: 외항 3m 안팎, 끝에서 먼 곳은 5~6m.",
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671"
+    ],
+    "date": "2020"
+   },
+   "rig": {
+    "value": "섬 전체 일반: 남면 감성돔 낚시에는 1호 막대찌를 많이 쓴다. 조류가 빠르고 발판이 낮아 먼 찌가 잘 안 보이는 곳이 많아서다.",
+    "grade": "C",
+    "sources": [
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671"
+    ],
+    "date": "2020"
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "190",
+  "displayName": "예계마을 해안 갯바위",
+  "aliases": [
+   "여계마을 해안 갯바위"
+  ],
+  "access": "unknown",
+  "matchNote": "공공데이터의 '여계'는 낚시춘추가 다룬 남해군 서면 서상리 '예계마을'의 다른 표기로 보인다. 갯바위 자체 자료는 없어 마을 앞 방파제 내용은 '인근 예계방파제 기준'으로 표시했다.",
+  "fields": {
+   "bottom": null,
+   "footing": null,
+   "parking": {
+    "value": "인근 예계방파제 기준: 방파제 입구가 넓어 차를 대기 편하다고 한다. 갯바위 들머리는 확인하지 못했다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=426"
+    ],
+    "date": "2011-04"
+   },
+   "path": null,
+   "seat": null,
+   "port": null,
+   "landing": null,
+   "withdraw": null,
+   "hazard": null,
+   "restriction": {
+    "value": "남해군이 밝힌 2016년 지정 낚시통제구역 5곳에 서면은 없다. 그 뒤 추가 지정이 있었는지는 확인하지 못했다.",
+    "grade": "A",
+    "sources": [
+     "https://www.namhae.go.kr/mayor/board/View.do?gcode=1008&idx=120263&pageCd=MY1302000000&siteGubun=mayor&cpage=60"
+    ],
+    "date": "2017-02-13"
+   },
+   "species": {
+    "value": "인근 예계방파제 기준: 감성돔·도다리·갑오징어·볼락. 갯바위 자료는 없다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=426"
+    ],
+    "date": "2011-04"
+   },
+   "season": {
+    "value": "인근 예계방파제 기준: 감성돔은 늦여름~늦가을, 볼락은 10월~이듬해 5월.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=426"
+    ],
+    "date": "2011-04"
+   },
+   "size": null,
+   "tide": null,
+   "drift": null,
+   "depth": {
+    "value": "인근 예계방파제 기준: 가까운 곳 3m 안팎, 10m 넘게 던지면 7~8m.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=426"
+    ],
+    "date": "2011-04"
+   },
+   "rig": null,
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "553",
+  "displayName": "수원늘 등대",
+  "aliases": [],
+  "access": "unknown",
+  "matchNote": "남해군 관광지도의 남해대교 유람선 자리에서 동쪽 약 1.7km, 남해 충렬사에서 약 1.4km인 설천면 쪽 해안이다. '수원늘' 이름으로 쓴 낚시 자료는 없어 남해대교 인근 일반 내용만 적었다.",
+  "fields": {
+   "bottom": null,
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": {
+    "value": "섬 전체 일반: 남해대교 인근 섬 갯바위는 하동 노량포구와 남해 갈화포구에서 낚싯배가 다닌다. 이 자리로 가는지는 확인하지 못했다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1673"
+    ],
+    "date": null
+   },
+   "landing": null,
+   "withdraw": null,
+   "hazard": {
+    "value": "섬 전체 일반: 남해대교가 놓인 노량해협은 물살이 거세다. 초여름 오후에는 남풍·서풍이 너울과 함께 강해질 때가 있다.",
+    "grade": "C",
+    "sources": [
+     "https://www.namhae.go.kr/tour/00007/00013/00045.web",
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1673"
+    ],
+    "date": null
+   },
+   "restriction": {
+    "value": "2016년 3월 보도에는 설천면 왕지마을이 낚시통제 후보로 나왔지만, 군이 밝힌 최종 지정 5곳에 설천면은 없다. 그 뒤 추가 지정과 국립공원 구역 여부는 확인하지 못했다.",
+    "grade": "C",
+    "sources": [
+     "https://www.ksilbo.co.kr/news/articleView.html?idxno=538598",
+     "https://www.namhae.go.kr/mayor/board/View.do?gcode=1008&idx=120263&pageCd=MY1302000000&siteGubun=mayor&cpage=60"
+    ],
+    "date": "2017-02-13"
+   },
+   "species": {
+    "value": "섬 전체 일반: 고현면·설천면 일대는 감성돔이 많은 곳으로 소개됐다. 이 자리만 다룬 자료는 없다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1673"
+    ],
+    "date": null
+   },
+   "season": {
+    "value": "섬 전체 일반: 남해대교 인근 감성돔은 5월 말쯤 시작해 6월 중순~7월에 잘 낚인다고 한다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1673"
+    ],
+    "date": null
+   },
+   "size": {
+    "value": "섬 전체 일반: 남해대교 인근은 6월 중순~7월에 35~45cm 감성돔이 잘 낚인다고 한다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1673"
+    ],
+    "date": null
+   },
+   "tide": {
+    "value": "섬 전체 일반: 남해대교 인근은 조류가 세서 들물·썰물보다 물살이 느려지는 물돌이 때 입질이 몰린다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1673"
+    ],
+    "date": null
+   },
+   "drift": null,
+   "depth": {
+    "value": "섬 전체 일반: 남해대교 인근 섬 갯바위는 간조 3~4m, 만조 6~7m인 곳이 많다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1673"
+    ],
+    "date": null
+   },
+   "rig": {
+    "value": "섬 전체 일반: 남해대교 인근은 얕아도 조류가 세서 1호 이상 막대찌나 구멍찌를 쓴다. 목줄은 2.5~3m로 짧게 하고 뒷줄을 팽팽히 잡아 흘린다.",
+    "grade": "C",
+    "sources": [
+     "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1673"
+    ],
+    "date": null
+   },
+   "chum": null,
+   "headwind": null
+  }
+ },
+ {
+  "officialId": "257",
+  "displayName": "모상개 돌섬",
+  "aliases": [],
+  "access": "unknown",
+  "matchNote": "이름의 '모상개'가 한국관광공사 자료의 창선면 모상개 해변(약 300m)과 같다. 돌섬만 다룬 공개자료는 없어 같은 창선면 장포항 일대 자료만 따로 표시해 적었다.",
+  "fields": {
+   "bottom": null,
+   "footing": null,
+   "parking": null,
+   "path": null,
+   "seat": null,
+   "port": {
+    "value": "장포항 일대 기준: 창선면 진동리 장포항에서 주말이면 낚시인을 갯바위로 태워 나르는 배가 다닌다. 이 돌섬에 내려 주는지는 확인하지 못했다.",
+    "grade": "A",
+    "sources": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=9309589b-2670-4ff5-9fc1-6114573bd500",
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=6c3daaec-0805-4d9b-b6db-ada59ac42701"
+    ],
+    "date": null
+   },
+   "landing": null,
+   "withdraw": null,
+   "hazard": null,
+   "restriction": {
+    "value": "남해군이 밝힌 2016년 지정 낚시통제구역 5곳에 창선면은 없다. 그 뒤 추가 지정이 있었는지는 확인하지 못했다.",
+    "grade": "A",
+    "sources": [
+     "https://www.namhae.go.kr/mayor/board/View.do?gcode=1008&idx=120263&pageCd=MY1302000000&siteGubun=mayor&cpage=60"
+    ],
+    "date": "2017-02-13"
+   },
+   "species": {
+    "value": "장포항 일대 갯바위 기준: 감성돔·볼락·열기가 낚인다. 돌섬만 다룬 자료는 없다.",
+    "grade": "A",
+    "sources": [
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=9309589b-2670-4ff5-9fc1-6114573bd500",
+     "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=6c3daaec-0805-4d9b-b6db-ada59ac42701"
+    ],
+    "date": null
+   },
+   "season": null,
+   "size": null,
+   "tide": null,
+   "drift": null,
+   "depth": null,
+   "rig": null,
+   "chum": null,
+   "headwind": null
+  }
+ }
+]

@@ -73,6 +73,11 @@ describe('적재', () => {
   it('지역마다 상세 6곳 이상, 칸 19개, 채운 칸은 등급과 출처가 있다', () => { for (const r of REGIONS) expect(spots.filter(s => s.region === r.id).length).toBeGreaterThanOrEqual(6); for (const s of spots) { const f = Object.entries(s.fields); expect(f).toHaveLength(19); for (const [k, v] of f) if (v) { expect(['A', 'B', 'C']).toContain(v.grade); expect(v.sources.length, `${s.displayName} ${k}`).toBeGreaterThan(0); if (v.grade === 'B') expect(new Set(v.sources).size).toBeGreaterThan(1) } } })
   it('상세 지역 포인트가 해안선(12m 단순화) 안쪽 30m 넘게 들어간 것이 없다', () => { for (const r of REGIONS) { const c = J<number[][]>(`public/data/coast-${r.id}.json`).map(decodeRing); for (const p of points.filter(x => x.region === r.id)) for (const q of c) if (inRing([p.lat, p.lon], q)) { const edge = q.reduce((m, a, i) => { const b = q[(i + 1) % q.length], kx = 111.32 * Math.cos((p.lat * Math.PI) / 180), ax = (a[1] - p.lon) * kx, ay = (a[0] - p.lat) * 110.95, bx = (b[1] - p.lon) * kx, by = (b[0] - p.lat) * 110.95, l = (bx - ax) ** 2 + (by - ay) ** 2, k = l ? Math.max(0, Math.min(1, -(ax * (bx - ax) + ay * (by - ay)) / l)) : 0; return Math.min(m, Math.hypot(ax + k * (bx - ax), ay + k * (by - ay))) }, 9); expect(edge * 1000, `${p.id} ${p.name}`).toBeLessThan(30) } } })
 })
+describe('출처', () => {
+  const all = () => JSON.stringify([J('public/data/guide.json'), J('public/data/spots.json'), J('public/data/regs.json')])
+  it('자동 접속이 막혀 확인할 수 없는 나무위키를 근거로 쓰지 않는다', () => { expect(all()).not.toContain('namu.wiki') })
+  it('어항구역 관련 내용은 싣지 않는다(DECISIONS.md의 사용자 결정)', () => { expect(all()).not.toMatch(/어항구역|법정 어항|어촌·어항법/) })
+})
 describe('조석과 하늘', () => {
   const press = J<{ name: string; date: string; time: string; josi: string; pred: [string, number][] }[]>('data/verify/press-2025-11.json')
   it('1시간 값에서 찾은 고조가 국립해양조사원 공표 시각과 10분 안에 맞는다', () => { for (const x of press) { const s = x.pred.map(([t, h]) => [Date.parse(t.replace(' ', 'T') + ':00+09:00'), h] as const), want = Date.parse(`${x.date}T${x.time}:00+09:00`) + (parseInt(x.josi) || 0) * 6e4, e = hourlyExtremes(s[0][0], s.map(q => q[1])).filter(q => q.type === 'high').sort((a, b) => Math.abs(a.t - want) - Math.abs(b.t - want))[0]; expect(Math.abs(e.t - want) / 6e4, `${x.name} ${kstHm(e.t)} / ${x.time}`).toBeLessThanOrEqual(10) } })

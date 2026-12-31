@@ -477,13 +477,12 @@
     "date": "2020-01"
    },
    "restriction": {
-    "value": "감성돔은 5월 금어기(어기면 과태료 80만 원). 2027-04-22부터 법정 어항에서 수산동식물 포획이 금지된다. 낚시도 해당하는지, 서고지가 법정 어항인지는 확인 못 함.",
-    "grade": "C",
+    "value": "감성돔은 5월 금어기(어기면 과태료 80만 원).",
+    "grade": "A",
     "sources": [
-     "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156565450",
-     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=91006"
+     "https://m.korea.kr/briefing/pressReleaseView.do?newsId=156565450"
     ],
-    "date": "2027-01"
+    "date": "2023-05-01"
    },
    "species": {
     "value": "감성돔, 벵에돔, 참돔. 밤에는 참돔과 농어가 낚인다.",

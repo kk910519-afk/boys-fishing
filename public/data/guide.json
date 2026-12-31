@@ -235,34 +235,33 @@
   },
   "bengeo": {
    "habit": {
-    "value": "갯바위와 여 주변에 붙어 사는 붙박이. 해초도 먹으며, 중하층에 있다가 먹이를 보면 떠오른다.",
+    "value": "갯바위와 여 주변에 붙어 사는 붙박이. 겨울에는 해초도 뜯어 먹는다. 여름에는 밑밥에 잘 떠오르고, 물이 찬 겨울에는 중하층에 머문다.",
     "grade": "B",
     "sources": [
-     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
      "https://www.fishbase.se/summary/Girella-punctata.html",
-     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205"
+     "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
     ],
-    "date": "2026-12-25"
+    "date": "2026-08"
    },
    "idTip": {
     "value": "아가미뚜껑 테두리에 검은 띠가 없으면 벵에돔, 있으면 긴꼬리. 벵에돔은 비늘이 크고 이빨이 부드러우며 꼬리 끝이 덜 파였다. 꼬리 모양만으로는 헷갈리니 아가미를 본다.",
-    "grade": "B",
+    "grade": "C",
     "sources": [
-     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797",
      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
     ],
-    "date": "2026-12-25"
+    "date": "2026-08"
    },
    "migration": {
     "value": "멀리 옮기지 않는 붙박이다. 제주는 산란 무렵인 4~5월에 갯바위에서 뜸해지고, 겨울 해거름에는 얕은 여밭까지 들어온다.",
     "grade": "C",
     "sources": [
      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797",
-     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
-     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94"
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205"
     ],
-    "date": "2026-12-25"
+    "date": null
    },
    "tempRange": {
     "value": {
@@ -341,25 +340,23 @@
     "date": "2026-08"
    },
    "layer": {
-    "value": "중하층에 있다가 밑밥에 떠오른다. 보통 3~8m, 겨울에는 6m 아래 중하층까지 노린다.",
+    "value": "밑밥에 잘 떠오르면 3~5m, 겨울에는 6~7m 아래 중하층까지 노린다.",
     "grade": "B",
     "sources": [
-     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561"
     ],
-    "date": "2026-12-25"
+    "date": "2026-08"
    },
    "mainMethod": {
     "value": "0찌 전유동(제로조법). 가벼운 채비를 밑밥과 함께 천천히 가라앉힌다. 겨울에는 막대찌 반유동도 쓴다.",
     "grade": "B",
     "sources": [
-     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
-     "https://www.innak.kr/bbs/board.php?bo_table=esmiddle&wr_id=1100",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858",
      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561"
     ],
-    "date": "2026-12-25"
+    "date": "2026-08"
    },
    "rig": {
     "floatType": {
@@ -470,48 +467,45 @@
     },
     "baitfish": {
      "value": "발밑에 밑밥 3~4주걱으로 잡어를 묶어 두고, 멀리 던진 찌 둘레에는 1주걱만 준다.",
-     "grade": "B",
+     "grade": "C",
      "sources": [
       "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
-      "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
       "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=14858"
      ],
-     "date": "2026-12-25"
+     "date": "2026-08"
     },
     "bait": {
      "value": "작은 크릴이 기본. 빵가루 경단도 듣고, 겨울 내만은 홍갯지렁이.",
      "grade": "B",
      "sources": [
       "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=1312",
-      "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
-      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561",
-      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933"
+      "https://innak.kr/bbs/board.php?bo_table=Q01_best&wr_id=6933",
+      "https://innak.kr/bbs/board.php?bo_table=estechnic&wr_id=8561"
      ],
-     "date": "2026-12-25"
+     "date": null
     }
    }
   },
   "ginkkori": {
    "habit": {
-    "value": "무리 지어 옮겨 다니는 회유성. 조류가 흐르는 본류 언저리에서 먹고, 수면 가까이까지 빠르게 떠오른다.",
+    "value": "무리 지어 옮겨 다니는 회유성. 본류 언저리를 좋아하고, 표층부터 깊은 곳까지 오르내린다.",
     "grade": "B",
     "sources": [
-     "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94",
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20140808.22029184258",
      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797"
     ],
-    "date": "2026-10-18"
+    "date": "2014-08-07"
    },
    "idTip": {
     "value": "아가미뚜껑 테두리가 검으면 긴꼬리벵에돔. 비늘이 작고 촘촘하며 몸이 날씬하고 꼬리가 깊게 파였다. 이빨이 톱니처럼 딱딱해 목줄이 잘 끊긴다.",
-    "grade": "B",
+    "grade": "C",
     "sources": [
-     "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94",
-     "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=1797",
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
     ],
-    "date": "2026-12-25"
+    "date": "2026-08"
    },
    "migration": {
     "value": "난류를 따라 여름~가을에 남해 먼 섬과 울릉도까지 퍼지고, 물이 차가워지면 제주로 몰린다. 남해 먼 섬에서는 11월 중순께 빠진다.",
@@ -610,14 +604,14 @@
     "date": null
    },
    "mainMethod": {
-    "value": "0찌 전유동으로 조류를 태워 흘린다. 밑밥에 떠오른 무리를 위층에서 받아 낸다.",
+    "value": "0찌 전유동으로 조류를 태워 흘린다. 위층부터 시작해 입질이 없으면 점점 깊게 내린다.",
     "grade": "B",
     "sources": [
-     "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94",
+     "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20140808.22029184258",
      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292",
      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205"
     ],
-    "date": "2026-10-18"
+    "date": "2014-08-07"
    },
    "rig": {
     "floatType": {
@@ -633,11 +627,11 @@
      "value": "0~00호. 급류는 G2~B, 밤낚시는 B.",
      "grade": "B",
      "sources": [
+      "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=1600&key=20140808.22029184258",
       "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292",
-      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
-      "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94"
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670"
      ],
-     "date": "2026-10-18"
+     "date": "2026-08"
     },
     "sinker": {
      "value": "G5~G8 좁쌀봉돌을 목줄에 나눠 단다.",
@@ -727,21 +721,20 @@
     },
     "baitfish": {
      "value": "낮에는 발밑에만 밑밥을 줘 잡어를 묶고 멀리 노린다. 해거름에 잡어가 빠지면 밑밥을 아주 조금만.",
-     "grade": "B",
+     "grade": "C",
      "sources": [
-      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205",
-      "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94"
+      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=1205"
      ],
-     "date": "2026-10-18"
+     "date": null
     },
     "bait": {
-     "value": "크릴이 기본. 빵가루와 청갯지렁이도 쓴다.",
-     "grade": "B",
+     "value": "크릴이 기본. 밤에는 청갯지렁이도 쓴다.",
+     "grade": "C",
      "sources": [
-      "https://namu.wiki/w/%EA%B8%B4%EA%BC%AC%EB%A6%AC%EB%B2%B5%EC%97%90%EB%8F%94",
-      "http://fishingseasons.co.kr/contents_view_detail.asp?b_no=10292"
+      "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
+      "http://klfishing.com/talk_new/bbs/board.php?bo_table=fishing_lecture_3&wr_id=394"
      ],
-     "date": "2026-10-18"
+     "date": "2026-08"
     }
    }
   },
@@ -1255,11 +1248,10 @@
    "grade": "B",
    "sources": [
     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=90670",
-    "https://namu.wiki/w/%EB%B2%B5%EC%97%90%EB%8F%94",
     "http://www.kookje.co.kr/news2011/asp/newsbody.asp?code=2300&key=20101008.22021203837",
     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=10341"
    ],
-   "date": "2026-12-25"
+   "date": "2026-08"
   },
   "snag": {
    "value": "찌매듭을 50cm 내려 얕게 한다. 걸리는 자리 앞에서 뒷줄을 잡아 미끼를 띄워 넘긴다. 잠길찌도 밑걸림이 적다.",

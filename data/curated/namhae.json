@@ -266,24 +266,60 @@
    "유구 갯바위"
   ],
   "access": "unknown",
-  "matchNote": "낚시춘추의 유구방파제(남면 평산리)와 마을 이름이 같다. 갯바위 자체를 다룬 자료는 없고 방파제와의 거리도 확인하지 못해, 방파제 내용은 '인근 유구방파제 기준'으로 따로 표시했다.",
+  "matchNote": "낚시춘추의 유구방파제(남면 평산리)와 마을 이름이 같다. 2009년 기사에 \"방파제 왼쪽 갯바위\"가 나오지만 이 좌표와 같은 자리인지는 확인하지 못해, 모두 인근 기준으로 따로 표시했다. 그 기사는 유구를 서면으로 적었으나 가는 길 설명은 남면 평산 방면이다.",
   "fields": {
    "bottom": {
-    "value": "섬 전체 일반: 남면 해안은 바닥이 대부분 암초다.",
+    "value": "인근 유구방파제 기준: 왼쪽 갯바위에서 수중여밭이 뻗어 있다. 남면 해안은 바닥이 대부분 암초다.",
     "grade": "C",
     "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=913",
      "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671"
     ],
     "date": "2020"
    },
-   "footing": null,
-   "parking": null,
-   "path": null,
+   "footing": {
+    "value": "인근 유구방파제 왼쪽 갯바위 기준: 지대가 낮다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=913"
+    ],
+    "date": "2009-01"
+   },
+   "parking": {
+    "value": "인근 유구방파제 기준: 진입로와 주차 여건이 좋다고 한다. 갯바위 들머리는 확인하지 못했다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=913"
+    ],
+    "date": "2009-01"
+   },
+   "path": {
+    "value": "인근 유구방파제 기준: 방파제 왼쪽 갯바위로 걸어 들어갈 수 있다고 한다. 지금도 되는지는 확인하지 못했다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=913"
+    ],
+    "date": "2009-01"
+   },
    "seat": null,
    "port": null,
    "landing": null,
-   "withdraw": null,
-   "hazard": null,
+   "withdraw": {
+    "value": "인근 유구방파제 왼쪽 갯바위 기준: 지대가 낮아 중들물이 지나기 전에 나와야 한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=913"
+    ],
+    "date": "2009-01"
+   },
+   "hazard": {
+    "value": "인근 유구방파제 왼쪽 갯바위 기준: 중들물이 지나면 나와야 할 만큼 지대가 낮아 들물 고립에 주의한다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=913"
+    ],
+    "date": "2009-01"
+   },
    "restriction": {
     "value": "남해군이 밝힌 낚시통제구역 5곳에 유구는 없다. 다만 낚시춘추는 남면 갯바위 대부분이 낚시금지라고 적었다(2020·2023년). 현장 안내판과 군 해양발전과 확인이 필요하다.",
     "grade": "C",
@@ -295,10 +331,11 @@
     "date": "2023-02"
    },
    "species": {
-    "value": "인근 유구방파제 기준: 가을부터 볼락·갈치·감성돔이 붙고 갑오징어와 농어도 낚인다. 갯바위 자료는 없다.",
+    "value": "인근 유구방파제 기준: 가을부터 볼락·갈치·감성돔이 붙고 갑오징어와 농어도 낚인다. 방파제 왼쪽 갯바위는 여름에 어린 농어, 늦가을부터 볼락·쥐노래미.",
     "grade": "C",
     "sources": [
-     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671"
+     "https://fishingseasons.co.kr/contents_view_detail.asp?b_no=13671",
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=913"
     ],
     "date": "2020"
    },
@@ -359,7 +396,14 @@
     ],
     "date": "2011-04"
    },
-   "path": null,
+   "path": {
+    "value": "인근 예계방파제 기준: 서면 서상리 예계마을 입석에서 내리막길을 따라가면 방파제에 닿는다. 갯바위로 이어지는 길은 확인하지 못했다.",
+    "grade": "C",
+    "sources": [
+     "https://m.fishingseasons.co.kr/news_Detail.asp?b_no=426"
+    ],
+    "date": "2011-04"
+   },
    "seat": null,
    "port": null,
    "landing": null,
